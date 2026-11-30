@@ -34,6 +34,7 @@
 [ext_resource type="AudioStream" uid="uid://cwap4irwt087p" path="res://Assets/Sounds/SONG/radio01.mp3" id="20_y7hfm"]
 [ext_resource type="Texture2D" uid="uid://swjwu6tm0441" path="res://Assets/Textures/Leather00.png" id="21_i3cx6"]
 [ext_resource type="PackedScene" uid="uid://clx5dv4nefan1" path="res://Core/Props/general/barrel_00.tscn" id="21_n6f6c"]
+[ext_resource type="PackedScene" uid="uid://hjyyrk7lo06x" path="res://Core/Props/general/mannequin.tscn" id="21_otms5"]
 [ext_resource type="PackedScene" uid="uid://cngiyskyvv4tb" path="res://Core/Actors/NPC/Enviroment/examine_NPC_snd.tscn" id="22_7d7ur"]
 [ext_resource type="Texture2D" uid="uid://do4knmee0xpkn" path="res://Assets/Textures/WallTex00b.png" id="22_17vbh"]
 [ext_resource type="Script" uid="uid://drxuwd7ehkdku" path="res://Core/Actors/NPC/Enviroment/act_item.gd" id="23_3u0eh"]
@@ -50,8 +51,8 @@
 [ext_resource type="Script" uid="uid://er82nqagrm22" path="res://Core/Scene/01-hotel/scripts/event_01.gd" id="41_rsgxe"]
 [ext_resource type="Texture2D" uid="uid://b0tsbgwhdfc2r" path="res://Assets/Sprites/SmokeTex00.png" id="42_qk0cc"]
 [ext_resource type="Script" uid="uid://bnea3xdhcp7my" path="res://Core/System/sfx_common.gd" id="43_3jbj5"]
-[ext_resource type="AudioStream" uid="uid://dlk2tpvrqh1or" path="res://Assets/Sounds/SFX/snd_locked01.wav" id="44_8xnsb"]
 [ext_resource type="PackedScene" uid="uid://cifoa1413chdy" path="res://Core/Actors/NPC/Enviroment/examine_NPC.tscn" id="49_fe1d3"]
+[ext_resource type="AudioStream" uid="uid://crlsllbxj7x71" path="res://Assets/Sounds/VOICE/snd_hare00.wav" id="52_jrwfi"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_hsi6s"]
 albedo_texture = ExtResource("4_n5f65")
@@ -756,7 +757,7 @@ specular_mode = 1
 albedo_texture = ExtResource("7_417v8")
 metallic_specular = 0.0
 
-[sub_resource type="ArrayMesh" id="ArrayMesh_cdchy"]
+[sub_resource type="ArrayMesh" id="ArrayMesh_fdc14"]
 _surfaces = [{
 "aabb": AABB(-1.5, -1, 0, 3, 2, 0.162378),
 "format": 34896613377,
@@ -808,7 +809,7 @@ _surfaces = [{
 "vertex_data": PackedByteArray("AAAAAAAAqK4AAAAAAACorv//AAAAAKiu//8AAAAAqK4S/fb6//8AgBL99vr//6iuEv32+v//qK7sAvb6//8AgOwC9vr//6iu7AL2+v//qK4S/QgF//8AgBL9CAX//6iuEv0IBf//qK7sAggF//8AgOwCCAX//6iu7AIIBf//qK4AAP//AACorgAA//8AAKiu/////wAAqK7/////AACorgAA/3//f///AAD/f/9/AAD/f///////f/9/AAD/f///////f/9/////f///AAD/f/9/AAD/f///AAD/f/9///////9//3///////3//fwAA")
 }]
 blend_shape_mode = 0
-shadow_mesh = SubResource("ArrayMesh_cdchy")
+shadow_mesh = SubResource("ArrayMesh_fdc14")
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_lqp2n"]
 albedo_texture = ExtResource("30_fe1d3")
@@ -1433,13 +1434,12 @@ transform = Transform3D(-1.5, 0, 2.2649371e-07, 0, 1.5, 0, -2.2649371e-07, 0, -1
 [node name="man02" parent="room_locked" unique_id=116576235 instance=ExtResource("13_ob7wn")]
 transform = Transform3D(1.5, 0, -3.576279e-07, 0, 1.5, 0, 3.576279e-07, 0, 1.5, 6, 0, 2.2394562)
 
-[node name="man03" parent="room_locked" unique_id=687282967 instance=ExtResource("13_ob7wn")]
-transform = Transform3D(1.5, 0, -3.5762793e-07, 0, 1.5, 0, 3.5762793e-07, 0, 1.5, -5.4, 0, 46.428394)
+[node name="mannequin" parent="room_locked" unique_id=142916084 instance=ExtResource("21_otms5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6, 0, 48)
 top_level = true
-cast_shadow = 1
 script = ExtResource("20_3jbj5")
 action = &"look_at_from_position"
-arguments = [Vector3(-8, 0, 47), Vector3(-9, 0, 47), Vector3(0, 1, 0), true]
+arguments = [Vector3(-4, 0, 49.5), Vector3(-5, 0, 49.5), Vector3(0, 1, 0), true]
 
 [node name="man10" parent="room_locked" unique_id=2087530588 instance=ExtResource("13_ob7wn")]
 transform = Transform3D(-1.5, 0, 2.2649371e-07, 0, 1.5, 0, -2.2649371e-07, 0, -1.5, 7, 0, 7.239456)
@@ -1757,14 +1757,14 @@ collision_layer = 0
 collision_mask = 4096
 script = ExtResource("41_rsgxe")
 id = "Hotel_event03"
-actors = [NodePath("xplod"), NodePath("../room_locked/man03")]
+actors = [NodePath("xplod"), NodePath("../room_locked/mannequin")]
 
 [node name="col" type="CollisionShape3D" parent="event03" unique_id=1044393136]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.016052246, 0.74329305, -3.4778519)
 shape = SubResource("BoxShape3D_ltk81")
 
 [node name="xplod" type="GPUParticles3D" parent="event03" unique_id=1151902552]
-transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 3.9296541, 0.88949203, 2.028305)
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 7.914466, 0.88949203, -3.3820038)
 emitting = false
 amount = 6
 lifetime = 4.0
@@ -1775,9 +1775,8 @@ draw_pass_1 = SubResource("QuadMesh_lqp2n")
 script = ExtResource("43_3jbj5")
 
 [node name="snd" type="AudioStreamPlayer3D" parent="event03/xplod" unique_id=2033376058]
-stream = ExtResource("44_8xnsb")
+stream = ExtResource("52_jrwfi")
 unit_size = 8.0
-pitch_scale = 0.9
 
 [node name="examine" parent="." unique_id=1421949486 instance=ExtResource("49_fe1d3")]
 transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, -51.564568, 0, 4.774091)

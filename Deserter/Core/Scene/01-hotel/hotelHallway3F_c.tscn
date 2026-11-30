@@ -248,11 +248,11 @@ _surfaces = [{
 blend_shape_mode = 0
 shadow_mesh = SubResource("ArrayMesh_ogxuc")
 
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_83bpk"]
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_01pq4"]
 albedo_texture = ExtResource("11_xj86d")
 
 [sub_resource type="QuadMesh" id="QuadMesh_tacsu"]
-material = SubResource("StandardMaterial3D_83bpk")
+material = SubResource("StandardMaterial3D_01pq4")
 flip_faces = true
 size = Vector2(1, 2)
 
@@ -361,9 +361,8 @@ volume_db = -7.0
 pitch_scale = 0.9
 autoplay = true
 
-[node name="Room01_02" type="Node3D" parent="." unique_id=144137106]
-
 [node name="collision" type="StaticBody3D" parent="." unique_id=2014478598]
+visible = false
 
 [node name="room" type="CollisionShape3D" parent="collision" unique_id=1275844397]
 transform = Transform3D(-1, -8.742278e-08, 0, 0, 0, -1, 8.742278e-08, -1, 0, 0, 0, 2)
@@ -400,33 +399,6 @@ shape = SubResource("CylinderShape3D_o746u")
 [node name="bed" type="CollisionShape3D" parent="collision" unique_id=364647142]
 transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, -5.251962, 0.4128723, 1.8513336)
 shape = SubResource("BoxShape3D_oafbf")
-
-[node name="hotelbathroomL" parent="." unique_id=235636298 instance=ExtResource("3_je14o")]
-transform = Transform3D(1, 7.642742e-15, -1.7484555e-07, 0, 1, 4.371139e-08, 1.7484555e-07, -4.371139e-08, 1, -5.9999995, 0, -3)
-
-[node name="hotelbathroomR" parent="." unique_id=1821560524 instance=ExtResource("3_je14o")]
-transform = Transform3D(1, 7.642742e-15, -1.7484555e-07, 0, 1, 4.371139e-08, 1.7484555e-07, -4.371139e-08, 1, 6.0000005, 0, -3)
-
-[node name="toiletMesh" parent="hotelbathroomR" index="0" unique_id=324110741]
-transform = Transform3D(1.5, 0, 0, 0, 1, 6.556708e-08, 0, -4.371139e-08, 1.5, 0.4168105, 0.013155103, -2.1751995)
-
-[node name="sinkMesh" parent="hotelbathroomR" index="1" unique_id=1976167704]
-transform = Transform3D(0.93000007, 0, 0, 0, 0.93000007, 4.0651592e-08, 0, -4.0651592e-08, 0.93000007, 1.4616046, -0.17519939, -1.9320183)
-
-[node name="bathtubMesh" parent="hotelbathroomR" index="2" unique_id=1873474902]
-transform = Transform3D(1, 4.371139e-08, 1.0658141e-14, -4.371139e-08, 1, -3.5527137e-15, -1.0658141e-14, 3.5527137e-15, 1, -1.2, 0, -0.5)
-
-[node name="curtain_rod" parent="hotelbathroomR" index="3" unique_id=375160630]
-transform = Transform3D(-5.922891e-08, -1, 4.37114e-08, 0, -4.37114e-08, -1, 1.355, -4.3711395e-08, 3.5527137e-15, -0.2985077, 8.742279e-08, 0)
-
-[node name="curtain_norod" parent="hotelbathroomR" index="4" unique_id=1621171488]
-transform = Transform3D(-2.6226836e-08, -1.2, 4.371139e-08, 0, -5.2453675e-08, -1, 0.6, -5.245367e-08, 3.5527137e-15, -0.2985077, 1.3110593e-07, -0.64941216)
-
-[node name="toilet" parent="hotelbathroomR/collisions" parent_id_path=PackedInt32Array(1821560524, 1025233909) index="0" unique_id=1934155096]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.9795761, 0.38568115, -1.6485558)
-
-[node name="bath" parent="hotelbathroomR/collisions" parent_id_path=PackedInt32Array(1821560524, 1025233909) index="1" unique_id=1636433385]
-transform = Transform3D(0.99999297, -1.6402475e-10, -0.003752449, 1.6402475e-10, 1, -3.090861e-13, 0.003752449, -3.090861e-13, 0.99999297, -1.2831197, 0.4999999, -0.5002842)
 
 [node name="mesh" type="Node3D" parent="." unique_id=2106532697]
 
@@ -564,6 +536,33 @@ lower_fade = 0.00394171
 distance_fade_begin = 15.0
 cull_mask = 32
 
+[node name="hotelbathroomL" parent="mesh" unique_id=235636298 instance=ExtResource("3_je14o")]
+transform = Transform3D(1, 7.642742e-15, -1.7484555e-07, 0, 1, 4.371139e-08, 1.7484555e-07, -4.371139e-08, 1, -5.9999995, 0, -3)
+
+[node name="hotelbathroomR" parent="mesh" unique_id=1821560524 instance=ExtResource("3_je14o")]
+transform = Transform3D(1, 7.642742e-15, -1.7484555e-07, 0, 1, 4.371139e-08, 1.7484555e-07, -4.371139e-08, 1, 6.0000005, 0, -3)
+
+[node name="toiletMesh" parent="mesh/hotelbathroomR" index="0" unique_id=324110741]
+transform = Transform3D(1.5, 0, 0, 0, 1, 6.556708e-08, 0, -4.371139e-08, 1.5, 0.4168105, 0.013155103, -2.1751995)
+
+[node name="sinkMesh" parent="mesh/hotelbathroomR" index="1" unique_id=1976167704]
+transform = Transform3D(0.93000007, 0, 0, 0, 0.93000007, 4.0651592e-08, 0, -4.0651592e-08, 0.93000007, 1.4616046, -0.17519939, -1.9320183)
+
+[node name="bathtubMesh" parent="mesh/hotelbathroomR" index="2" unique_id=1873474902]
+transform = Transform3D(1, 4.371139e-08, 1.0658141e-14, -4.371139e-08, 1, -3.5527137e-15, -1.0658141e-14, 3.5527137e-15, 1, -1.2, 0, -0.5)
+
+[node name="curtain_rod" parent="mesh/hotelbathroomR" index="3" unique_id=375160630]
+transform = Transform3D(-5.922891e-08, -1, 4.37114e-08, 0, -4.37114e-08, -1, 1.355, -4.3711395e-08, 3.5527137e-15, -0.2985077, 8.742279e-08, 0)
+
+[node name="curtain_norod" parent="mesh/hotelbathroomR" index="4" unique_id=1621171488]
+transform = Transform3D(-2.6226836e-08, -1.2, 4.371139e-08, 0, -5.2453675e-08, -1, 0.6, -5.245367e-08, 3.5527137e-15, -0.2985077, 1.3110593e-07, -0.64941216)
+
+[node name="toilet" parent="mesh/hotelbathroomR/collisions" parent_id_path=PackedInt32Array(1821560524, 1025233909) index="0" unique_id=1934155096]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.9795761, 0.38568115, -1.6485558)
+
+[node name="bath" parent="mesh/hotelbathroomR/collisions" parent_id_path=PackedInt32Array(1821560524, 1025233909) index="1" unique_id=1636433385]
+transform = Transform3D(0.99999297, -1.6402475e-10, -0.003752449, 1.6402475e-10, 1, -3.090861e-13, 0.003752449, -3.090861e-13, 0.99999297, -1.2831197, 0.4999999, -0.5002842)
+
 [node name="Room01out" parent="." unique_id=1435068364 instance=ExtResource("23_bcbgt")]
 transform = Transform3D(-1.0000001, 0, -8.7422784e-08, 0, 1, 0, 8.7422784e-08, 0, -1.0000001, 12, 0, -5)
 top_level = true
@@ -585,4 +584,4 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.6601706, 0, -2.3524132)
 [node name="item_bullets7" parent="." unique_id=1410417916 instance=ExtResource("25_241ei")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.625324, 0, -2.3524132)
 
-[editable path="hotelbathroomR"]
+[editable path="mesh/hotelbathroomR"]
