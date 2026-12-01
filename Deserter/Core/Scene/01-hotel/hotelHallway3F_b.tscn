@@ -71,6 +71,7 @@ albedo_texture = ExtResource("5_ndqoe")
 resource_name = "CarpetMat"
 cull_mode = 2
 albedo_texture = ExtResource("6_o746u")
+metallic_specular = 0.0
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_dpwbq"]
 resource_name = "TileMat02"

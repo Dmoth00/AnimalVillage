@@ -53,6 +53,7 @@
 [ext_resource type="Script" uid="uid://bnea3xdhcp7my" path="res://Core/System/sfx_common.gd" id="43_3jbj5"]
 [ext_resource type="PackedScene" uid="uid://cifoa1413chdy" path="res://Core/Actors/NPC/Enviroment/examine_NPC.tscn" id="49_fe1d3"]
 [ext_resource type="AudioStream" uid="uid://crlsllbxj7x71" path="res://Assets/Sounds/VOICE/snd_hare00.wav" id="52_jrwfi"]
+[ext_resource type="PackedScene" uid="uid://c507kkemfblh5" path="res://Core/Actors/PickUps/item_bullets3.tscn" id="54_jrwfi"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_hsi6s"]
 albedo_texture = ExtResource("4_n5f65")
@@ -1805,6 +1806,12 @@ unit_size = 8.0
 [node name="examine" parent="." unique_id=1421949486 instance=ExtResource("49_fe1d3")]
 transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, -51.564568, 0, 4.774091)
 texts = Array[String](["An official looking memo. It's wet and hard to read.", "\"The unfortunate accidental drowning of an intruder who apparently entered the pool in the middle of the night\"...", "\"Rumours of foul play to be summarily supressed\"...", "\"The intruder's cadaver doesn't match any of our guests  and remains unidentified\"... ", "\"The Hotel urges police to move quickly to close the case\"..."])
+
+[node name="item_bullets1" parent="." unique_id=62833065 instance=ExtResource("54_jrwfi")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -43.5, 0, 7.5)
+
+[node name="item_bullets2" parent="." unique_id=1954846960 instance=ExtResource("54_jrwfi")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -50.5, 0, 4.5)
 
 [connection signal="body_entered" from="event03" to="event03" method="_on_body_entered"]
 

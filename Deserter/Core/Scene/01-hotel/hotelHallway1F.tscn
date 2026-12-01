@@ -628,6 +628,16 @@ transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 14.1
 newPosition = Vector3(22.5, 0, -12)
 newMap = "uid://0alspbalo4gn"
 
+[node name="room03" parent="exits" unique_id=1966163320 instance=ExtResource("3_fwy6a")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 5.5, 0, -14.1)
+newPosition = Vector3(12, 0, -23.5)
+newMap = "uid://0alspbalo4gn"
+
+[node name="room04" parent="exits" unique_id=441115779 instance=ExtResource("3_fwy6a")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, -6.5, 0, -14.1)
+newPosition = Vector3(-12, 0, -23.5)
+newMap = "uid://0alspbalo4gn"
+
 [node name="enemy" type="Node3D" parent="." unique_id=857120012]
 
 [node name="Bubble00" parent="enemy" unique_id=1588116756 instance=ExtResource("16_l5e4a")]
