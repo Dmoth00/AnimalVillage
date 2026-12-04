@@ -365,7 +365,7 @@ cull_mode = 2
 albedo_texture = ExtResource("13_hkysj")
 roughness = 0.5
 
-[sub_resource type="ArrayMesh" id="ArrayMesh_4q477"]
+[sub_resource type="ArrayMesh" id="ArrayMesh_440g2"]
 _surfaces = [{
 "aabb": AABB(-2.00157, 0, -0.5, 4.00157, 3.2, 1),
 "format": 34896613377,
@@ -395,7 +395,7 @@ _surfaces = [{
 "vertex_data": PackedByteArray("5wD/z/7//7/nAP/P/v+qKucA/9f+//+/5wD/1/7/VNXnAP/PAAAAAOcA/88AAKoq5wD/1wAAAADnAP/XAABU1Ub+/8/+//+/Rv7/z/7/qipG/v/X/v//v0b+/9f+/1TVRv7/zwAAAABG/v/PAACqKkb+/9cAAAAARv7/1wAAVNV/BgAA/v/+f38GAAD+//8/GQAAAP7//n8ZAAAA/v//P38GAAAAAAAAfwYAAAAA/z8ZAAAAAAAAABkAAAAAAP8/fwb//////n9/Bv//////PxkA//////5/GQD//////z9/Bv//AAAAAH8G//8AAP8/GQD//wAAAAAZAP//AAD/PwAAAAD+//+/AAAAAAAA/78AAP//////vwAA//8AAP+//v8AAP7//n/+/wAA/v//P5n5AAD+//5/mfkAAP7//z/+/wAAAAAAAP7/AAAAAP8/mfkAAAAAAACZ+QAAAAD/P/////////5//////////z+Z+f/////+f5n5//////8//////wAAAAD/////AAD/P5n5//8AAAAAmfn//wAA/z/+/wAA/v//v/7/AAAAAP+//v///////7//////AAD/v+cA/3/+//+/5wD/f/7/qirnAP+H/v//v+cA/4f+/1TV5wD/fwAAAADnAP9/AACqKucA/4cAAAAA5wD/hwAAVNVG/v9//v//v0b+/3/+/6oqRv7/h/7//79G/v+H/v9U1Ub+/38AAAAARv7/fwAAqipG/v+HAAAAAEb+/4cAAFTV5wD/L/7//7/nAP8v/v+qKucA/zf+//+/5wD/N/7/VNXnAP8vAAAAAOcA/y8AAKoq5wD/NwAAAADnAP83AABU1Ub+/y/+//+/Rv7/L/7/qipG/v83/v//v0b+/zf+/1TVRv7/LwAAAABG/v8vAACqKkb+/zcAAAAARv7/NwAAVNX/////qipU1f////+qqqqq/7//v6oqVNX/v/+/qqqqqv////+qKlTV/////6qqqqr/v/+/qipU1f+//7+qqqqq/3///wAA/3//f///AAD/f////38AAP9/////fwAA/3//f///////f/9///////9/////f////3////9/////f/9/////f////3////9/////f///AAD/f/9///8AAP9/////fwAA/3////9/AAD/f/9///////9//3///////3////9/////f////3////9//3////9/////f////3////////+qKlTV/////6qqqqr/v/+/qipU1f+//7+qqqqq/////6oqVNX/////qqqqqv+//7+qKlTV/7//v6qqqqr/////qipU1f////+qqqqq/7//v6oqVNX/v/+/qqqqqv////+qKlTV/////6qqqqr/v/+/qipU1f+//7+qqqqq")
 }]
 blend_shape_mode = 0
-shadow_mesh = SubResource("ArrayMesh_4q477")
+shadow_mesh = SubResource("ArrayMesh_440g2")
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_y6h1p"]
 resource_name = "BarrelMat"
@@ -1221,6 +1221,12 @@ transform = Transform3D(1.3113416e-07, 0, -1, 0, 1, 0, 1, 0, 1.3113416e-07, -15,
 visible = false
 newPosition = Vector3(4.5, 0, 0)
 newMap = "uid://ei7nvc2382i"
+
+[node name="Cafe" parent="exit" unique_id=668090005 instance=ExtResource("15_hkysj")]
+transform = Transform3D(-2.1855693e-07, 0, 1, 0, 1, 0, -1, 0, -2.1855693e-07, 14, 0, -6.5)
+visible = false
+newPosition = Vector3(-3.5, 0, -15.5)
+newMap = "uid://omrhotdb5n4h"
 
 [connection signal="body_entered" from="CameraTrigger" to="CameraTrigger" method="_on_body_entered"]
 [connection signal="body_exited" from="CameraTrigger" to="CameraTrigger" method="_on_body_exited"]

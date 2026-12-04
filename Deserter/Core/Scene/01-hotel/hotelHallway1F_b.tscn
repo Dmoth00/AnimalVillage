@@ -41,6 +41,7 @@
 [ext_resource type="Texture2D" uid="uid://ct7btdrw0xqq5" path="res://Assets/Textures/mattressTex00.png" id="33_3v6ac"]
 [ext_resource type="Texture2D" uid="uid://cp6kpt0ess18i" path="res://Assets/Textures/BedsheetTex.png" id="34_awqsi"]
 [ext_resource type="Texture2D" uid="uid://dqlc7myjvsinq" path="res://Assets/Textures/GrateTex00.png" id="37_3v6ac"]
+[ext_resource type="AudioStream" uid="uid://boq5qiay7jonv" path="res://Assets/Sounds/SFX/snd_ladder00a.wav" id="41_awqsi"]
 [ext_resource type="PackedScene" uid="uid://co2t7cswm0c77" path="res://Core/Actors/Enemy/zombo.tscn" id="42_awqsi"]
 [ext_resource type="PackedScene" uid="uid://cfqydlne05vkt" path="res://Core/Actors/Enemy/bubble.tscn" id="43_fqfjl"]
 
@@ -1118,6 +1119,9 @@ height = 4.1139526
 height = 1.0
 radius = 0.57666016
 
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_fqfjl"]
+radius = 1.0
+
 [node name="Hotel1F" type="Node3D" unique_id=1613485242]
 
 [node name="Env" type="WorldEnvironment" parent="." unique_id=1386254940]
@@ -1464,7 +1468,6 @@ mesh = SubResource("QuadMesh_yn5w5")
 surface_material_override/0 = SubResource("StandardMaterial3D_721vi")
 
 [node name="cols" type="StaticBody3D" parent="." unique_id=777473030]
-visible = false
 
 [node name="room01" type="CollisionShape3D" parent="cols" unique_id=1391935303]
 transform = Transform3D(1, -1.7484555e-07, 0, 0, 0, -1, 1.7484555e-07, 1, 0, 29, 0, 9)
@@ -1542,9 +1545,13 @@ shape = SubResource("BoxShape3D_nyluw")
 transform = Transform3D(-4.371139e-08, 1, 0, -1, -4.371139e-08, 0, 0, 0, 1, 31.476776, 0.4377092, -27)
 shape = SubResource("CapsuleShape3D_imumk")
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="cols" unique_id=777363003]
+[node name="knockedOver" type="CollisionShape3D" parent="cols" unique_id=777363003]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.880368, 0.5206361, -35.172497)
 shape = SubResource("CylinderShape3D_0jx4r")
+
+[node name="ladder" type="CollisionShape3D" parent="cols" unique_id=1911130621]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 31.523563, 0, -30.983665)
+shape = SubResource("CylinderShape3D_fqfjl")
 
 [node name="items" type="Node3D" parent="." unique_id=356350080]
 
@@ -1589,6 +1596,14 @@ transform = Transform3D(1, 0, 1.7484555e-07, 0, 1, 0, -1.7484555e-07, 0, 1, -12,
 top_level = true
 newPosition = Vector3(-6.5, 0, -13.5)
 newMap = "uid://bbjaeh85axrbd"
+
+[node name="ladder" parent="exits" unique_id=2036456237 instance=ExtResource("26_yieju")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 31.5, 0, -30.5)
+newPosition = Vector3(0, 0, -17.5)
+newMap = "uid://omrhotdb5n4h"
+sound = ExtResource("41_awqsi")
+playBefore = true
+timeToWarp = 1.0
 
 [node name="enemies" type="Node3D" parent="." unique_id=960090495]
 

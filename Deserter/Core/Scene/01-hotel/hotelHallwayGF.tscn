@@ -1380,6 +1380,16 @@ transform = Transform3D(-1, 0, 8.74228e-08, 0, 1, 0, -8.74228e-08, 0, -1, -6.5, 
 newPosition = Vector3(-6.5, 0, 5.5)
 newMap = "uid://c4fgy3vob0sfu"
 
+[node name="CafeA" parent="exits" unique_id=716182806 instance=ExtResource("20_q6kxe")]
+transform = Transform3D(1.3113419e-07, 0, 1, 0, 1, 0, -1, 0, 1.3113419e-07, 14, 0, -6.5)
+newPosition = Vector3(-3.5, 0, 3.5)
+newMap = "uid://omrhotdb5n4h"
+
+[node name="CafeB" parent="exits" unique_id=1751812707 instance=ExtResource("20_q6kxe")]
+transform = Transform3D(1.1920929e-07, 1.13133405e-08, 1, 1.4894286e-09, 1, -1.131334e-08, -1, 1.4894286e-09, 1.1920929e-07, 14, 0, 5.5)
+newPosition = Vector3(-3.5, 0, 3.5)
+newMap = "uid://omrhotdb5n4h"
+
 [node name="Outside" parent="exits" unique_id=288691465 instance=ExtResource("5_ax4qg")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.49264956, 0.2968771, 27.997292)
 newPosition = Vector3(0, 0, -5.5)
