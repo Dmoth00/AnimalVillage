@@ -505,6 +505,7 @@ skeleton = NodePath("")
 surface_material_override/0 = SubResource("StandardMaterial3D_vnkl0")
 
 [node name="cols" type="StaticBody3D" parent="." unique_id=1538001571]
+visible = false
 
 [node name="room" type="CollisionShape3D" parent="cols" unique_id=1080580395]
 shape = SubResource("ConcavePolygonShape3D_856wv")
@@ -523,7 +524,7 @@ shape = SubResource("BoxShape3D_6cnx5")
 
 [node name="intoGF" parent="." unique_id=444387764 instance=ExtResource("12_6cnx5")]
 transform = Transform3D(-1.0000001, 0, -8.7422784e-08, 0, 1, 0, 8.7422784e-08, 0, -1.0000001, 0, 0, -6)
-newPosition = Vector3(-0.5, 0, 37.5)
+newPosition = Vector3(-0.5, 0, 27.5)
 newMap = "uid://js26c8umnqjr"
 
 [node name="CameraTrigger" type="Area3D" parent="." unique_id=1182428808]

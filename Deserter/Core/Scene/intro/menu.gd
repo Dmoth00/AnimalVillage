@@ -25,7 +25,7 @@ func _process(delta: float) -> void:
 		2: 
 			fader.modulate.a=min(1,fader.modulate.a+2*delta)
 			bgm.volume_db-=delta*80
-			if t>1.0: _next(next)
+			if t>1.0: gvars.new_game()
 			
 		
 	pass

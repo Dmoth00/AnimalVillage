@@ -244,6 +244,8 @@ func _death():
 	fl=true
 	flashlight()
 	gDetect.get_parent().unsee_all()
+	var cam= get_tree().get_first_node_in_group("Camera")
+	cam.fade_out(4.0)
 	death_timer.start(5.0)
 
 func _hurt(other : Node3D):
@@ -309,7 +311,9 @@ func _on_awake_timer() -> void:
 	vul_timer.start(0.25)
 	flashlight()
 
-func _on_death_timer() -> void: gvars.reset()
+func _on_death_timer() -> void:
+	gvars.day_forward()
+	gvars.new_game()
 
 #hey this one just exists cause I didn't wanna make a compound animation or an animation tree
 func _recover() -> void: anim.play("CharAnim_Recover")

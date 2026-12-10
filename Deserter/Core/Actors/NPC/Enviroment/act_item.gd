@@ -6,6 +6,8 @@ extends Area3D
 var talking = false
 @onready var id : String
 
+signal act_now 
+
 func _ready() -> void:
 	id=str(name)+itemID
 
@@ -16,6 +18,7 @@ func act(player : CharacterBody3D) -> void:
 	if !gvars.event_list.has(id):
 		gvars.event_list.append(id)
 		gvars.items.append(itemID)
+		act_now.emit()
 		get_tree().get_first_node_in_group("TXT").act(texts1)
 	else:
 		get_tree().get_first_node_in_group("TXT").act(texts2)

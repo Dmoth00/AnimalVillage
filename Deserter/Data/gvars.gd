@@ -37,11 +37,11 @@ func _ready():
 #this initializes the game
 func var_init():
 	
-	blood = 5.0
-	bloodMax = 6.0
+	blood = 1.0
+	bloodMax = 5.0
 	bloodBag = 5.0
 	gun = chamber
-	bullets = 18
+	bullets = 12
 	hatred = 0.0
 	pcontrol = true
 	
@@ -86,3 +86,19 @@ func day_forward():
 		night=false
 		day+=1
 	else: night=true
+
+func new_game():
+	if blood<=0.0: blood = 1.0
+	var n=load("uid://dv24knma3xncf")
+	get_tree().change_scene_to_packed(n)
+
+func top_off():
+	if blood<bloodMax and bloodBag>0.0:
+		var transfer=bloodMax-blood
+		if transfer>bloodBag:
+			blood+=bloodBag
+			bloodBag=0
+		else:
+			blood+=transfer
+			bloodBag-=transfer
+		pass

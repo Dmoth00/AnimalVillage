@@ -2083,6 +2083,7 @@ script = ExtResource("4_58l47")
 
 [node name="eyesArea" type="Area3D" parent="ButcherArm/Skeleton3D" unique_id=1935341207]
 transform = Transform3D(0.9999999, 0, 0, 0, 1, 0, 0, 0, 0.9999999, 0, 0, 0)
+visible = false
 collision_layer = 0
 collision_mask = 4096
 
@@ -2099,6 +2100,15 @@ autoplay = &"ButcherStand"
 [node name="col" type="CollisionShape3D" parent="wallColider" unique_id=1061608547]
 transform = Transform3D(0.9999908, 0, 0, 0, 1, 0, 0, 0, 0.9999908, 0, 0.9944315, 0)
 shape = SubResource("CapsuleShape3D_5ilfx")
+
+[node name="Light" type="SpotLight3D" parent="." unique_id=793665387]
+transform = Transform3D(-0.5, 0.8660255, 3.7855177e-08, 0, -4.371139e-08, 1, 0.8660255, 0.5, 2.1855694e-08, 0.46642017, 6.6698885, -0.6675129)
+light_color = Color(1, 0.050000012, 0, 1)
+light_indirect_energy = 0.0
+light_volumetric_fog_energy = 0.0
+light_bake_mode = 0
+spot_range = 8.585643
+spot_angle = 38.679764
 
 [connection signal="body_entered" from="ButcherArm/Skeleton3D/eyesArea" to="ButcherArm/Skeleton3D/lookAt" method="_on_eyes_area_body_entered"]
 [connection signal="body_exited" from="ButcherArm/Skeleton3D/eyesArea" to="ButcherArm/Skeleton3D/lookAt" method="_on_eyes_area_body_exited"]

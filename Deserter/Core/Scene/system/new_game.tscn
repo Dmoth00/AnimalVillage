@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://dv24knma3xncf"]
+
+[ext_resource type="PackedScene" uid="uid://se806ctw63n1" path="res://Core/Scene/system/start_room.tscn" id="1_nses3"]
+[ext_resource type="PackedScene" uid="uid://be5ebusbps3xr" path="res://Core/Actors/Player/gp_player.tscn" id="2_pmk3p"]
+
+[node name="GameMaster" type="Node3D" unique_id=1205923905 groups=["GM"]]
+
+[node name="StartRoom" parent="." unique_id=605346277 instance=ExtResource("1_nses3")]
+
+[node name="gp_player" parent="." unique_id=1925675755 instance=ExtResource("2_pmk3p")]

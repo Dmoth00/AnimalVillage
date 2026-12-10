@@ -66,6 +66,7 @@ func _process(delta: float) -> void:
 				match stopper:
 					4:
 						stopper=6
+						gvars.top_off()
 						gvars.day_forward()
 						gvars.kill_list.clear()
 						dayChanger.act()
