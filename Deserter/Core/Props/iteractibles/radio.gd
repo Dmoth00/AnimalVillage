@@ -9,10 +9,16 @@ extends StaticBody3D
 var t = 0.0
 
 #id for death & ressurection
-@onready var id : String
-
+@onready var id = str(get_path())
 
 func _ready() -> void:
+	
+	if gvars.event_list.has(id):
+		var a=load("uid://b5dohok0vuqro").instantiate()
+		a.transform=transform
+		get_parent().add_child.call_deferred(a)
+		call_deferred("queue_free")
+	
 	radio.stream=stream
 	if stream!=null: radio.play()
 
@@ -21,6 +27,7 @@ func _process(delta: float) -> void:
 		t+=delta
 		if t>0.5: t=0
 		light.scale=Vector3.ONE*t
+
 
 func _hurt(dmg : float):
 	if dmg>0.0:

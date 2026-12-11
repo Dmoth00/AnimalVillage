@@ -157,7 +157,7 @@ section_length = 0.25
 section_segments = 4
 curve = SubResource("Curve_lncwm")
 
-[node name="Radio" type="StaticBody3D" unique_id=471549432 groups=["Id", "Mortal"]]
+[node name="Radio" type="StaticBody3D" unique_id=471549432 groups=["Mortal"]]
 collision_mask = 0
 script = ExtResource("1_xnfba")
 
