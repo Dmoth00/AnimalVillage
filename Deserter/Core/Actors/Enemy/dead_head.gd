@@ -10,8 +10,8 @@ var knockdown = true
 
 func _hurt(_dmg : float):
 	health -= 1
-	gvars.hatred+=randf_range(0.1,0.3)
-	gvars.bloodBag+=(1+gvars.hatred)*0.1
+	gvars.hatred+=randf_range(0.2,0.4)
+	gvars.bloodBag+=0.01+gvars.hatred/200
 	var bld=get_node("bloodSFX").duplicate()
 	get_parent().add_child(bld)
 	bld.global_position=global_position

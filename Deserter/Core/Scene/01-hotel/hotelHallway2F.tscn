@@ -25,6 +25,7 @@
 [ext_resource type="PackedScene" uid="uid://bofdbi8pb8vhl" path="res://Core/Props/general/shadowman.tscn" id="13_ob7wn"]
 [ext_resource type="PackedScene" uid="uid://do2eey476nql3" path="res://Core/Scene/01-hotel/hotelSubscenes/hotelbathroomL.tscn" id="14_0bkq5"]
 [ext_resource type="Texture2D" uid="uid://cxwutjuh7vqk4" path="res://Assets/Textures/WoodEdge00.png" id="15_lqp2n"]
+[ext_resource type="Texture2D" uid="uid://cyyej324kf0sh" path="res://Assets/Textures/WallTex00b_a.png" id="17_fnavw"]
 [ext_resource type="PackedScene" uid="uid://dqhlqtit3fx7t" path="res://Core/Props/gore/blood_00.tscn" id="18_2i3b2"]
 [ext_resource type="PackedScene" uid="uid://ctu8liuuy3hip" path="res://Core/Props/iteractibles/radio.tscn" id="19_2i3b2"]
 [ext_resource type="PackedScene" uid="uid://diydqciwuurwy" path="res://Core/Props/gore/blood_01.tscn" id="19_y7hfm"]
@@ -51,6 +52,7 @@
 [ext_resource type="Script" uid="uid://er82nqagrm22" path="res://Core/Scene/01-hotel/scripts/event_01.gd" id="41_rsgxe"]
 [ext_resource type="Texture2D" uid="uid://b0tsbgwhdfc2r" path="res://Assets/Sprites/SmokeTex00.png" id="42_qk0cc"]
 [ext_resource type="Script" uid="uid://bnea3xdhcp7my" path="res://Core/System/sfx_common.gd" id="43_3jbj5"]
+[ext_resource type="Texture2D" uid="uid://bi1bw4ee6msk2" path="res://Assets/Sprites/stencils/arrowTex00.png" id="49_fdc14"]
 [ext_resource type="PackedScene" uid="uid://cifoa1413chdy" path="res://Core/Actors/NPC/Enviroment/examine_NPC.tscn" id="49_fe1d3"]
 [ext_resource type="AudioStream" uid="uid://crlsllbxj7x71" path="res://Assets/Sounds/VOICE/snd_hare00.wav" id="52_jrwfi"]
 [ext_resource type="PackedScene" uid="uid://c507kkemfblh5" path="res://Core/Actors/PickUps/item_bullets3.tscn" id="54_jrwfi"]
@@ -272,6 +274,26 @@ _surfaces = [{
 }]
 blend_shape_mode = 0
 shadow_mesh = SubResource("ArrayMesh_ogxuc")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_e2f7a"]
+albedo_texture = ExtResource("22_17vbh")
+uv1_scale = Vector3(0.5, 1, 1)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_b6pu6"]
+albedo_color = Color(0.88, 0.91199994, 1, 1)
+albedo_texture = ExtResource("23_swto2")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_a7joq"]
+albedo_texture = ExtResource("24_klk5d")
+uv1_scale = Vector3(0.5, 0.5, 1)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_e6n3m"]
+resource_name = "WallMat00a"
+cull_mode = 2
+albedo_texture = ExtResource("17_fnavw")
+metallic_specular = 0.0
+uv1_scale = Vector3(0.5, 1, 1)
+uv1_offset = Vector3(-0.5, 0, 0)
 
 [sub_resource type="Animation" id="Animation_3jbj5"]
 length = 0.001
@@ -565,18 +587,6 @@ _surfaces = [{
 }]
 blend_shape_mode = 0
 shadow_mesh = SubResource("ArrayMesh_qkxqm")
-
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_e2f7a"]
-albedo_texture = ExtResource("22_17vbh")
-uv1_scale = Vector3(0.5, 1, 1)
-
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_b6pu6"]
-albedo_color = Color(0.88, 0.91199994, 1, 1)
-albedo_texture = ExtResource("23_swto2")
-
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_a7joq"]
-albedo_texture = ExtResource("24_klk5d")
-uv1_scale = Vector3(0.5, 0.5, 1)
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_e6j5m"]
 resource_name = "BarrelMat"
@@ -1240,7 +1250,7 @@ mesh = SubResource("QuadMesh_cpmhi")
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.5073504, 0.2968771, 12.9972925)
 newPosition = Vector3(12, 0, 40.5)
 key = "Hotel01"
-unlockDialog = Array[String](["You unlocked it with the [color=yellow]Hotel Room Key[/color]"])
+unlockDialog = Array[String](["You unlocked it with the [color=yellow]Hotel Room Key[/color]."])
 
 [node name="Room01out" parent="exits" unique_id=1857455148 instance=ExtResource("3_5ootq")]
 transform = Transform3D(-1.0000001, 0, -8.7422784e-08, 0, 1, 0, 8.7422784e-08, 0, -1.0000001, 12, 0, 40)
@@ -1289,6 +1299,10 @@ transform = Transform3D(-1, 8.742278e-08, 0, 0, 0, -1, -8.742278e-08, -1, 0, 0, 
 layers = 33
 mesh = SubResource("ArrayMesh_0bkq5")
 skeleton = NodePath("")
+surface_material_override/0 = SubResource("StandardMaterial3D_e2f7a")
+surface_material_override/1 = SubResource("StandardMaterial3D_b6pu6")
+surface_material_override/2 = SubResource("StandardMaterial3D_a7joq")
+surface_material_override/5 = SubResource("StandardMaterial3D_e6n3m")
 
 [node name="door02" type="MeshInstance3D" parent="room_locked" unique_id=2051417883]
 transform = Transform3D(-1, 3.9007837e-08, 7.8237626e-08, 0, 0.8949341, -0.44619766, -8.742278e-08, -0.44619766, -0.8949341, -12, 0.921, 39.6)
@@ -1775,6 +1789,12 @@ stream = ExtResource("20_y7hfm")
 
 [node name="OneWayDoor" parent="Hallway" unique_id=979245015 instance=ExtResource("36_ubl85")]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -0.41830492, 0, 11.5)
+
+[node name="arrow" type="Decal" parent="Hallway" unique_id=1342294786]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.6696544, 0, 11.737799)
+layers = 33
+texture_albedo = ExtResource("49_fdc14")
+cull_mask = 32
 
 [node name="event03" type="Area3D" parent="." unique_id=23131282 node_paths=PackedStringArray("actors") groups=["Id"]]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -12, 0, 45)

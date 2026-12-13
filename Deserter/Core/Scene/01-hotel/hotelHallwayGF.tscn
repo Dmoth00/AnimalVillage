@@ -1570,7 +1570,7 @@ newPosition = Vector3(0, 0, -5.5)
 newMap = "uid://c4gqictyrpua0"
 key = "Hotel02"
 closedDialog = Array[String](["The door is locked.", "A mermaid is carved crudely on the door."])
-unlockDialog = Array[String](["You unlocked it with the [color=yellow]Mermaid Key[/color]"])
+unlockDialog = Array[String](["You unlocked it with the [color=yellow]Mermaid Key[/color]."])
 
 [node name="cols" type="StaticBody3D" parent="." unique_id=1213170144]
 transform = Transform3D(1, 0, 0, 0, 0, -1, 0, 1, 0, 0, 0, 0)

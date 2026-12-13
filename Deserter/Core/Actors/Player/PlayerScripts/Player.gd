@@ -250,7 +250,7 @@ func _death():
 
 func _hurt(other : Node3D):
 	gvars.blood=max(gvars.blood-other.damage,0.0)
-	gvars.hatred+=randf_range(0.1,other.damage+0.1)
+	gvars.hatred+=randf_range(0.1+other.damage,2*other.damage+0.1)
 	print(gvars.blood)
 	snd_hit.play()
 	hit_sfx.restart()

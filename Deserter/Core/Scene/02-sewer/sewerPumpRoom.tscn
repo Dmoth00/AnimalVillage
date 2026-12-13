@@ -27,6 +27,7 @@
 [ext_resource type="PackedScene" uid="uid://cltkr1bsqgxau" path="res://Core/Actors/NPC/Enviroment/door.tscn" id="21_dindt"]
 [ext_resource type="Texture2D" uid="uid://bu2p50452e62a" path="res://Assets/Textures/DoorTex00b.png" id="22_pxp0t"]
 [ext_resource type="AudioStream" uid="uid://i2j5rxfatn8t" path="res://Assets/Sounds/SFX/snd_unlock.wav" id="22_sokfi"]
+[ext_resource type="PackedScene" uid="uid://ctx66gk5ueifc" path="res://Core/Actors/NPC/Enviroment/sign_NPC.tscn" id="28_swpnc"]
 
 [sub_resource type="Environment" id="Environment_nk7x5"]
 background_mode = 1
@@ -1526,5 +1527,9 @@ autoplay = true
 
 [node name="anim" type="AnimationPlayer" parent="water_lever/water" unique_id=1941414999]
 libraries/ = SubResource("AnimationLibrary_lwudr")
+
+[node name="sign" parent="." unique_id=1198047267 instance=ExtResource("28_swpnc")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -2.959, -1.534)
+texts = Array[String](["That's all for now.", "Thank you for playing!"])
 
 [connection signal="timeout" from="water_lever/t" to="water_lever" method="_on_t"]

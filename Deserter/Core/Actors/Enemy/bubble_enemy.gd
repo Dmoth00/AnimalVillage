@@ -27,4 +27,5 @@ func act():
 	call_deferred("queue_free")
 
 func _hurt(_dmg : float):
+	gvars.hatred+=0.1
 	act()
