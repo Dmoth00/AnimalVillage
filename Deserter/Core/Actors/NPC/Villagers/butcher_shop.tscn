@@ -3,9 +3,9 @@
 [ext_resource type="Script" uid="uid://de2bmbxch8nbp" path="res://Core/Actors/NPC/Villagers/villager_talk.gd" id="1_qhi8p"]
 [ext_resource type="AudioStream" uid="uid://d0qv0f8tmw7hp" path="res://Assets/Sounds/VOICE/snd_butcher00.wav" id="2_g53kw"]
 [ext_resource type="PackedScene" uid="uid://f8ye2eaxjsa3" path="res://Assets/Mesh/Enemies/Butcher.blend" id="3_f7xrb"]
+[ext_resource type="Script" uid="uid://daqb2t43ttkve" path="res://Core/Scene/09-elevator/elevator_menu.gd" id="6_g53kw"]
 [ext_resource type="FontFile" uid="uid://fuwdqvbckrpc" path="res://Assets/System/VCR_Font.ttf" id="6_g4052"]
 [ext_resource type="Script" uid="uid://cttrjog15y3se" path="res://Core/Actors/NPC/Villagers/look_at.gd" id="6_nso8p"]
-[ext_resource type="Script" uid="uid://31xg1w2r3d22" path="res://Core/Actors/NPC/Villagers/blood_exchange.gd" id="6_qhi8p"]
 [ext_resource type="Texture2D" uid="uid://cxwutjuh7vqk4" path="res://Assets/Textures/WoodEdge00.png" id="7_l024o"]
 [ext_resource type="AudioStream" uid="uid://cjo684508m8ct" path="res://Assets/Sounds/SFX/snd_reload.wav" id="8_g53kw"]
 
@@ -209,7 +209,7 @@ spot_range = 8.585643
 spot_angle = 38.679764
 
 [node name="blood_exchange" type="CanvasLayer" parent="." unique_id=603376410]
-script = ExtResource("6_qhi8p")
+script = ExtResource("6_g53kw")
 
 [node name="Question" type="Control" parent="blood_exchange" unique_id=1237872465]
 layout_mode = 3

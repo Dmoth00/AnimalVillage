@@ -905,6 +905,45 @@ material = SubResource("StandardMaterial3D_d0wf8")
 flip_faces = true
 size = Vector2(2, 0.6)
 
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_71ofc"]
+resource_name = "Material"
+cull_mode = 2
+albedo_texture = ExtResource("23_in5y5")
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_lr7es"]
+_surfaces = [{
+"aabb": AABB(-0.62610674, -0.04414318, -0.6631829, 1.2709378, 0.103993, 1.2268147),
+"format": 34359742465,
+"index_count": 144,
+"index_data": PackedByteArray("CAAJAAoACQALAAoACAAMAAkACgALAA0ACgANAAgACAAOAAwACAANAA4ADAAPAAkACQAPAAsADAAOAA8ADQALAA8ADQAPAA4AEAARABIAEQATABIAEAAUABEAEgATABUAEgAVABAAEAAWABQAEAAVABYAFAAXABEAEQAXABMAFAAWABcAFQATABcAFQAXABYAAAABAAIAAQADAAIAAAAEAAEAAgADAAUAAgAFAAAAAAAGAAQAAAAFAAYABAAHAAEAAQAHAAMABAAGAAcABQADAAcABQAHAAYAGAAZABoAGQAbABoAGAAcABkAGgAbAB0AGgAdABgAGAAeABwAGAAdAB4AHAAfABkAGQAfABsAHAAeAB8AHQAbAB8AHQAfAB4A"),
+"lods": [0.62506306, PackedByteArray("AAABAAIAAQADAAIAAAAEAAEAAgADAAUAAgAFAAAAAAAGAAQAAAAFAAYABAAHAAEAAQAHAAMABAAGAAcABQADAAcABQAHAAYA")],
+"name": "Material",
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 32,
+"vertex_data": PackedByteArray("iEggvwAAAADQDzs8phMlPwAAAAC4/yA98WcMvwAAAABChY6+8WcMvxUldT1ChY6+qpESPwAAAAD27Lg+iEggvxUldT3QDzs8qpESPxUldT327Lg+phMlPxUldT24/yA9cdTgvnvPNL00hLQ+Nr0CP3vPNL1CVLC+93kLv3vPNL1CEpM993kLv5n23zxCEpM9YxMcP3vPNL1eOIy9cdTgvpn23zw0hLQ+YxMcP5n23zxeOIy9Nr0CP5n23zxCVLC+AAAAvwAAAAAc87m+AAAAPwAAAABbxim/AAAAvwAAAABbxim/AAAAv8TMTD1bxim/AAAAPwAAAAAc87m+AAAAv8TMTD0c87m+AAAAP8TMTD0c87m+AAAAP8TMTD1bxim/HhYbvzWDnrwuShA/HhYbPzWDnrzC+oY+HhYbvzWDnrzC+oY+HhYbv8TMTD3C+oY+HhYbPzWDnrwuShA/HhYbv8TMTD0uShA/HhYbP8TMTD0uShA/HhYbP8TMTD3C+oY+")
+}]
+blend_shape_mode = 0
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_vgv1n"]
+resource_name = "tree00_boards"
+_surfaces = [{
+"aabb": AABB(-0.62610674, -0.04414318, -0.6631829, 1.2709378, 0.103993, 1.2268147),
+"attribute_data": PackedByteArray("AAAAAJqZGT8AAIA/zMzMPgAAAADMzMw+AACAP5qZGT8AAAAAmpkZPwAAgD/MzMw+AACAP5qZGT8AAAAAzMzMPgAAgD+amRk/AACAP8zMzD4AAIA/zMzMPgAAgD+amRk/AAAAAMzMzD4AAAAAmpkZPwAAAACamRk/AAAAAMzMzD4AAIA/zMzMPgAAAADMzMw+AAAAAMzMzD4AAIA/zMzMPgAAAACamRk/AACAP5qZGT8AAIA/mpkZPwAAAACamRk/AAAAAJqZGT8AAIA/zMzMPgAAAADMzMw+AACAP5qZGT8AAAAAmpkZPwAAgD/MzMw+AACAP5qZGT8AAAAAzMzMPgAAgD+amRk/AACAP8zMzD4AAIA/zMzMPgAAgD+amRk/AAAAAMzMzD4AAAAAmpkZPwAAAACamRk/AAAAAMzMzD4AAIA/zMzMPgAAAADMzMw+AAAAAMzMzD4AAIA/zMzMPgAAAACamRk/AACAP5qZGT8AAIA/mpkZPwAAAACamRk/AAAAAJqZGT8AAIA/zMzMPgAAAADMzMw+AACAP5qZGT8AAAAAmpkZPwAAgD/MzMw+AACAP5qZGT8AAAAAzMzMPgAAgD+amRk/AACAP8zMzD4AAIA/zMzMPgAAgD+amRk/AAAAAMzMzD4AAAAAmpkZPwAAAACamRk/AAAAAMzMzD4AAIA/zMzMPgAAAADMzMw+AAAAAMzMzD4AAIA/zMzMPgAAAACamRk/AACAP5qZGT8AAIA/mpkZPwAAAACamRk/AAAAAJqZGT8AAIA/zMzMPgAAAADMzMw+AACAP5qZGT8AAAAAmpkZPwAAgD/MzMw+AACAP5qZGT8AAAAAzMzMPgAAgD+amRk/AACAP8zMzD4AAIA/zMzMPgAAgD+amRk/AAAAAMzMzD4AAAAAmpkZPwAAAACamRk/AAAAAMzMzD4AAIA/zMzMPgAAAADMzMw+AAAAAMzMzD4AAIA/zMzMPgAAAACamRk/AACAP5qZGT8AAIA/mpkZPwAAAACamRk/"),
+"format": 34359742487,
+"index_count": 144,
+"index_data": PackedByteArray("GAAZABoAGAAbABkAHAAdAB4AHAAfAB0AIAAhACIAIAAjACEAJAAlACYAJAAnACUAKAApACoAKAArACkALAAtAC4ALAAvAC0AMAAxADIAMAAzADEANAA1ADYANAA3ADUAOAA5ADoAOAA7ADkAPAA9AD4APAA/AD0AQABBAEIAQABDAEEARABFAEYARABHAEUAAAABAAIAAAADAAEABAAFAAYABAAHAAUACAAJAAoACAALAAkADAANAA4ADAAPAA0AEAARABIAEAATABEAFAAVABYAFAAXABUASABJAEoASABLAEkATABNAE4ATABPAE0AUABRAFIAUABTAFEAVABVAFYAVABXAFUAWABZAFoAWABbAFkAXABdAF4AXABfAF0A"),
+"lods": [0.62506306, PackedByteArray("AAABAAIAAAADAAEABAAFAAYABAAHAAUACAAJAAoACAALAAkADAANAA4ADAAPAA0AEAARABIAEAATABEAFAAVABYAFAAXABUA")],
+"material": SubResource("StandardMaterial3D_71ofc"),
+"name": "Material",
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 96,
+"vertex_data": PackedByteArray("iEggvwAAAADQDzs8phMlPwAAAAC4/yA98WcMvwAAAABChY6+qpESPwAAAAD27Lg+iEggvxUldT3QDzs8phMlPxUldT24/yA9qpESPxUldT327Lg+8WcMvxUldT1ChY6+qpESPwAAAAD27Lg+phMlPxUldT24/yA9phMlPwAAAAC4/yA9qpESPxUldT327Lg+8WcMvwAAAABChY6+iEggvxUldT3QDzs8iEggvwAAAADQDzs88WcMvxUldT1ChY6+phMlPwAAAAC4/yA98WcMvxUldT1ChY6+8WcMvwAAAABChY6+phMlPxUldT24/yA9iEggvwAAAADQDzs8qpESPxUldT327Lg+qpESPwAAAAD27Lg+iEggvxUldT3QDzs8cdTgvnvPNL00hLQ+Nr0CP3vPNL1CVLC+93kLv3vPNL1CEpM9YxMcP3vPNL1eOIy9cdTgvpn23zw0hLQ+Nr0CP5n23zxCVLC+YxMcP5n23zxeOIy993kLv5n23zxCEpM9YxMcP3vPNL1eOIy9Nr0CP5n23zxCVLC+Nr0CP3vPNL1CVLC+YxMcP5n23zxeOIy993kLv3vPNL1CEpM9cdTgvpn23zw0hLQ+cdTgvnvPNL00hLQ+93kLv5n23zxCEpM9Nr0CP3vPNL1CVLC+93kLv5n23zxCEpM993kLv3vPNL1CEpM9Nr0CP5n23zxCVLC+cdTgvnvPNL00hLQ+YxMcP5n23zxeOIy9YxMcP3vPNL1eOIy9cdTgvpn23zw0hLQ+AAAAvwAAAAAc87m+AAAAPwAAAABbxim/AAAAvwAAAABbxim/AAAAPwAAAAAc87m+AAAAv8TMTD0c87m+AAAAP8TMTD1bxim/AAAAP8TMTD0c87m+AAAAv8TMTD1bxim/AAAAPwAAAAAc87m+AAAAP8TMTD1bxim/AAAAPwAAAABbxim/AAAAP8TMTD0c87m+AAAAvwAAAABbxim/AAAAv8TMTD0c87m+AAAAvwAAAAAc87m+AAAAv8TMTD1bxim/AAAAPwAAAABbxim/AAAAv8TMTD1bxim/AAAAvwAAAABbxim/AAAAP8TMTD1bxim/AAAAvwAAAAAc87m+AAAAP8TMTD0c87m+AAAAPwAAAAAc87m+AAAAv8TMTD0c87m+HhYbvzWDnrwuShA/HhYbPzWDnrzC+oY+HhYbvzWDnrzC+oY+HhYbPzWDnrwuShA/HhYbv8TMTD0uShA/HhYbP8TMTD3C+oY+HhYbP8TMTD0uShA/HhYbv8TMTD3C+oY+HhYbPzWDnrwuShA/HhYbP8TMTD3C+oY+HhYbPzWDnrzC+oY+HhYbP8TMTD0uShA/HhYbvzWDnrzC+oY+HhYbv8TMTD0uShA/HhYbvzWDnrwuShA/HhYbv8TMTD3C+oY+HhYbPzWDnrzC+oY+HhYbv8TMTD3C+oY+HhYbvzWDnrzC+oY+HhYbP8TMTD3C+oY+HhYbvzWDnrwuShA/HhYbP8TMTD0uShA/HhYbPzWDnrwuShA/HhYbv8TMTD0uShA//38AAMDk/z//fwAAYOP/P/9/AAAU5f8//38AABXj/z//f///wOT/v/9///9g4/+//3///xXj/7//f///FOX/v4bo/3////8/huj/f////z+G6P9/////P4bo/3////8/AAALm////z8AAAub////PwAAC5v///8/AAALm////z///xTl////P///FOX///8///8U5f///z///xTl////PxZj/3////8/FmP/f////z8WY/9/////PxZj/3////8//38AAP//qi3/fwAA///mLf9/AAD//7Qt/38AAP//3C3/f/////9U0v9//////xjS/3//////ItL/f/////9K0v//yaH///8////Jof///z///8mh////P///yaH///8/AyP/f////z8DI/9/////PwMj/3////8/AyP/f////z8AAMzb////PwAAzNv///8/AADM2////z8AAMzb////P6qk/3////8/qqT/f////z+qpP9/////P6qk/3////8//38AAP///z//fwAA////P/9/AAD///8//38AAP///z//f///////v/9///////+//3///////7//f///////v////3////+/////f////7////9/////v////3////+/AAD/f////78AAP9/////vwAA/3////+/AAD/f////7//////////P/////////8//////////z//////////P/9//3////8//3//f////z//f/9/////P/9//3////8//38AAP///z//fwAA////P/9/AAD///8//38AAP///z//f///////v/9///////+//3///////7//f///////v////3////+/////f////7////9/////v////3////+/AAD/f////78AAP9/////vwAA/3////+/AAD/f////7//////////P/////////8//////////z//////////P/9//3////8//3//f////z//f/9/////P/9//3////8/")
+}]
+blend_shape_mode = 0
+shadow_mesh = SubResource("ArrayMesh_lr7es")
+
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_ptgr5"]
 albedo_texture = ExtResource("29_mphxj")
 
@@ -1191,6 +1230,19 @@ mesh = SubResource("QuadMesh_vo1lt")
 transform = Transform3D(-4.371139e-08, -0.44775906, -0.89415425, 0, 0.89415425, -0.44775906, 1, -1.957217e-08, -3.9084725e-08, -13.778702, 1.5623903, -2.2181375)
 mesh = SubResource("QuadMesh_7fg86")
 
+[node name="window4" type="MeshInstance3D" parent="meshes" unique_id=1152787457]
+transform = Transform3D(-0.99999994, -4.0502623e-08, -7.747437e-08, 0, 0.8862035, -0.46329603, 8.742277e-08, -0.46329603, -0.8862035, -1.2923675, 1.5623903, -8.767986)
+mesh = SubResource("QuadMesh_7fg86")
+
+[node name="window5" type="MeshInstance3D" parent="meshes" unique_id=320572896]
+transform = Transform3D(-0.99999994, -4.0502623e-08, -7.747437e-08, 0, 0.8862035, -0.46329603, 8.742277e-08, -0.46329603, -0.8862035, 6.7076325, 1.5623903, -8.767986)
+mesh = SubResource("QuadMesh_7fg86")
+
+[node name="boards" type="MeshInstance3D" parent="meshes/window5" unique_id=1736983971]
+transform = Transform3D(-1.8160808e-08, 0.06281339, -1.4986842, -0.9991231, -0.062758684, -0.0026303306, -0.04187584, 1.4973702, 0.06275829, -0.00040721893, -0.08701372, -0.043870926)
+mesh = SubResource("ArrayMesh_vgv1n")
+skeleton = NodePath("")
+
 [node name="door2" type="MeshInstance3D" parent="meshes" unique_id=132983186]
 transform = Transform3D(-4.37114e-08, 0.447759, 0.894154, 0, 0.894154, -0.447759, -1, -1.9572173e-08, -3.908472e-08, -4.559147, 2.91602, -7.5)
 mesh = SubResource("QuadMesh_usm4k")
@@ -1248,8 +1300,8 @@ shape = SubResource("BoxShape3D_mphxj")
 
 [node name="Day" type="Node3D" parent="." unique_id=801703271]
 
-[node name="daylight" type="OmniLight3D" parent="Day" unique_id=1980446324]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.5570903, 1.3413225, 1.4200335)
+[node name="daylight1" type="OmniLight3D" parent="Day" unique_id=1980446324]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.6, 1.3, 1.4)
 light_indirect_energy = 0.0
 omni_range = 8.0
 omni_attenuation = 1.8
@@ -1262,6 +1314,12 @@ omni_attenuation = 1.8
 
 [node name="daylight3" type="OmniLight3D" parent="Day" unique_id=1587371349]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -13.352392, 1.9658476, -2.189249)
+light_indirect_energy = 0.0
+omni_range = 8.0
+omni_attenuation = 1.8
+
+[node name="daylight4" type="OmniLight3D" parent="Day" unique_id=1037991192]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.2946768, 2.1213033, -8.15447)
 light_indirect_energy = 0.0
 omni_range = 8.0
 omni_attenuation = 1.8
@@ -1280,6 +1338,16 @@ surface_material_override/0 = SubResource("StandardMaterial3D_wb638")
 
 [node name="daylight3Window" type="MeshInstance3D" parent="Day" unique_id=1965509807]
 transform = Transform3D(-4.371139e-08, -0.44775906, -0.89415425, 0, 0.89415425, -0.44775906, 1, -1.957217e-08, -3.9084725e-08, -13.770154, 1.5623903, -2.2181375)
+mesh = SubResource("QuadMesh_7fg86")
+surface_material_override/0 = SubResource("StandardMaterial3D_e6u4s")
+
+[node name="daylight4Window" type="MeshInstance3D" parent="Day" unique_id=1819599159]
+transform = Transform3D(-1, 3.914434e-08, 7.816945e-08, 1.7763567e-15, 0.89415425, -0.44775906, -8.742278e-08, -0.44775906, -0.89415425, -1.3029354, 1.5623903, -8.760606)
+mesh = SubResource("QuadMesh_7fg86")
+surface_material_override/0 = SubResource("StandardMaterial3D_e6u4s")
+
+[node name="daylight5Window" type="MeshInstance3D" parent="Day" unique_id=1738390171]
+transform = Transform3D(-1, 3.914434e-08, 7.816945e-08, 1.7763567e-15, 0.89415425, -0.44775906, -8.742278e-08, -0.44775906, -0.89415425, 6.6970644, 1.5623903, -8.760606)
 mesh = SubResource("QuadMesh_7fg86")
 surface_material_override/0 = SubResource("StandardMaterial3D_e6u4s")
 

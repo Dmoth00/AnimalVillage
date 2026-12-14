@@ -931,6 +931,13 @@ albedo_color = Color(0.7, 0.64236665, 0.518, 1)
 albedo_texture = ExtResource("20_t5c3s")
 metallic_specular = 0.0
 
+[sub_resource type="QuadMesh" id="QuadMesh_ydbf6"]
+size = Vector2(0.5, 0.8)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_3verq"]
+cull_mode = 2
+albedo_texture = ExtResource("17_nhu0p")
+
 [sub_resource type="ArrayMesh" id="ArrayMesh_f1o1g"]
 resource_name = "DebugMap_Cube"
 _surfaces = [{
@@ -949,13 +956,6 @@ _surfaces = [{
 }]
 blend_shape_mode = 0
 shadow_mesh = SubResource("ArrayMesh_k1vhy")
-
-[sub_resource type="QuadMesh" id="QuadMesh_ydbf6"]
-size = Vector2(0.5, 0.8)
-
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_3verq"]
-cull_mode = 2
-albedo_texture = ExtResource("17_nhu0p")
 
 [sub_resource type="ArrayMesh" id="ArrayMesh_g78qa"]
 resource_name = "DebugMap_Cube"
@@ -1086,10 +1086,6 @@ visible = false
 collision_layer = 128
 collision_mask = 0
 
-[node name="chainlink00" type="CollisionShape3D" parent="watercol" unique_id=1881481216]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -11.122566, 2.5, -7.1748776)
-shape = SubResource("BoxShape3D_uuaru")
-
 [node name="chainlink01" type="CollisionShape3D" parent="watercol" unique_id=180679702]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -5.5269876, 2.5, -7.1748776)
 shape = SubResource("BoxShape3D_uuaru")
@@ -1122,6 +1118,10 @@ shape = SubResource("BoxShape3D_l4okl")
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8.5, 5, 6.5)
 shape = SubResource("BoxShape3D_8uon4")
 
+[node name="water05" type="CollisionShape3D" parent="watercol" unique_id=1052995241]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8.5, 5, -17.30283)
+shape = SubResource("BoxShape3D_8uon4")
+
 [node name="water04" type="CollisionShape3D" parent="watercol" unique_id=1719811444]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.5, 5, 6.5)
 shape = SubResource("BoxShape3D_8uon4")
@@ -1129,7 +1129,7 @@ shape = SubResource("BoxShape3D_8uon4")
 [node name="mesh" type="Node" parent="." unique_id=246329332]
 
 [node name="SewerHallA" type="MeshInstance3D" parent="mesh" unique_id=484247883]
-transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 0, 0, 0)
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, -0.00011062622, 0.0058574677, -0.005045891)
 mesh = SubResource("ArrayMesh_vew2p")
 skeleton = NodePath("")
 
@@ -1371,6 +1371,31 @@ mesh = SubResource("ArrayMesh_8mhkw")
 skeleton = NodePath("")
 surface_material_override/0 = SubResource("StandardMaterial3D_54053")
 
+[node name="chainlink8" type="MeshInstance3D" parent="mesh" unique_id=1845076260]
+transform = Transform3D(3.9247175e-07, 0.90613806, -0.4229821, -1.8320443e-07, -0.4229821, -0.90613806, -1, 4.3312576e-07, -1.8932528e-14, -9.907053, -0.1807586, -14.780364)
+mesh = SubResource("ArrayMesh_vc260")
+skeleton = NodePath("")
+surface_material_override/0 = SubResource("StandardMaterial3D_kghly")
+surface_material_override/1 = SubResource("StandardMaterial3D_mfmuy")
+
+[node name="MissingP_00" type="MeshInstance3D" parent="mesh/chainlink8" unique_id=757351568]
+transform = Transform3D(-1, 4.4523e-08, -6.168011e-08, 6.353284e-08, 0.042887136, -0.99908, -4.183674e-08, -0.99908, -0.042887136, 0.97386265, -0.025287628, -1.3138719)
+mesh = SubResource("QuadMesh_ydbf6")
+skeleton = NodePath("")
+surface_material_override/0 = SubResource("StandardMaterial3D_3verq")
+
+[node name="MissingP_01" type="MeshInstance3D" parent="mesh/chainlink8" unique_id=638732927]
+transform = Transform3D(-1, 4.4523e-08, -6.168011e-08, 6.353284e-08, 0.042887136, -0.99908, -4.183674e-08, -0.99908, -0.042887136, -1.3480215, -0.025286198, -1.1532869)
+mesh = SubResource("QuadMesh_ydbf6")
+skeleton = NodePath("")
+surface_material_override/0 = SubResource("StandardMaterial3D_3verq")
+
+[node name="MissingP_02" type="MeshInstance3D" parent="mesh/chainlink8" unique_id=883493409]
+transform = Transform3D(-1, 4.4523e-08, -6.168011e-08, 6.353284e-08, 0.042887136, -0.99908, -4.183674e-08, -0.99908, -0.042887136, -0.5133667, -0.028695107, -1.3653564)
+mesh = SubResource("QuadMesh_ydbf6")
+skeleton = NodePath("")
+surface_material_override/0 = SubResource("StandardMaterial3D_3verq")
+
 [node name="PipeWay06" type="MeshInstance3D" parent="mesh" unique_id=40784317]
 transform = Transform3D(0.87, 0, -2.6482862e-08, 0, 0.87, 0, 4.840355e-08, 0, 0.476, -8.465629, -1.1393765, -5.3869476)
 mesh = SubResource("ArrayMesh_f1o1g")
@@ -1384,39 +1409,14 @@ skeleton = NodePath("")
 surface_material_override/0 = SubResource("StandardMaterial3D_kghly")
 surface_material_override/1 = SubResource("StandardMaterial3D_mfmuy")
 
-[node name="chainlink8" type="MeshInstance3D" parent="mesh/PipeWay06" unique_id=1845076260]
-transform = Transform3D(-1.1494253, 1.0960866e-07, -4.791147e-15, 0, -5.0242974e-08, -1.1494253, -2.0033517e-07, -2.1008403, 9.183065e-08, -4.0343966, 1.3096281, -3.4544907)
-mesh = SubResource("ArrayMesh_vc260")
-skeleton = NodePath("")
-surface_material_override/0 = SubResource("StandardMaterial3D_kghly")
-surface_material_override/1 = SubResource("StandardMaterial3D_mfmuy")
-
-[node name="MissingP_00" type="MeshInstance3D" parent="mesh/PipeWay06/chainlink8" unique_id=757351568]
-transform = Transform3D(-1, 4.4523e-08, -6.168011e-08, 6.353284e-08, 0.042887136, -0.99908, -4.183674e-08, -0.99908, -0.042887136, 0.97386265, -0.025287628, -1.3138719)
+[node name="MissingP_03" type="MeshInstance3D" parent="mesh/PipeWay06/chainlink10" unique_id=1885945080]
+transform = Transform3D(8.554811e-08, 0.99908, 0.04288703, -1.311744e-07, 0.04288703, -0.99908, -1, 7.984374e-08, 1.3472264e-07, 1.100923, -0.03211689, -1.6766505)
 mesh = SubResource("QuadMesh_ydbf6")
 skeleton = NodePath("")
 surface_material_override/0 = SubResource("StandardMaterial3D_3verq")
 
-[node name="MissingP_01" type="MeshInstance3D" parent="mesh/PipeWay06/chainlink8" unique_id=638732927]
-transform = Transform3D(-1, 4.4523e-08, -6.168011e-08, 6.353284e-08, 0.042887136, -0.99908, -4.183674e-08, -0.99908, -0.042887136, -1.3480215, -0.025286198, -1.1532869)
-mesh = SubResource("QuadMesh_ydbf6")
-skeleton = NodePath("")
-surface_material_override/0 = SubResource("StandardMaterial3D_3verq")
-
-[node name="MissingP_02" type="MeshInstance3D" parent="mesh/PipeWay06/chainlink8" unique_id=883493409]
-transform = Transform3D(-1, 4.4523e-08, -6.168011e-08, 6.353284e-08, 0.042887136, -0.99908, -4.183674e-08, -0.99908, -0.042887136, -0.5133667, -0.028695107, -1.3653564)
-mesh = SubResource("QuadMesh_ydbf6")
-skeleton = NodePath("")
-surface_material_override/0 = SubResource("StandardMaterial3D_3verq")
-
-[node name="MissingP_03" type="MeshInstance3D" parent="mesh/PipeWay06/chainlink8" unique_id=1281546978]
-transform = Transform3D(-1, 4.4523e-08, -6.168011e-08, 6.353284e-08, 0.042887136, -0.99908, -4.183674e-08, -0.99908, -0.042887136, -3.9418745, -0.02528572, -1.1532869)
-mesh = SubResource("QuadMesh_ydbf6")
-skeleton = NodePath("")
-surface_material_override/0 = SubResource("StandardMaterial3D_3verq")
-
-[node name="MissingP_04" type="MeshInstance3D" parent="mesh/PipeWay06/chainlink8" unique_id=800996443]
-transform = Transform3D(-1, 4.4523e-08, -6.168011e-08, 6.353284e-08, 0.042887136, -0.99908, -4.183674e-08, -0.99908, -0.042887136, -3.1072197, -0.02869463, -1.3653564)
+[node name="MissingP_04" type="MeshInstance3D" parent="mesh/PipeWay06/chainlink10" unique_id=146182981]
+transform = Transform3D(8.554811e-08, 0.99908, 0.04288703, -1.311744e-07, 0.04288703, -0.99908, -1, 7.984374e-08, 1.3472264e-07, 1.3129928, -0.035525322, -0.84199333)
 mesh = SubResource("QuadMesh_ydbf6")
 skeleton = NodePath("")
 surface_material_override/0 = SubResource("StandardMaterial3D_3verq")
@@ -1596,6 +1596,12 @@ mesh = SubResource("ArrayMesh_1eikc")
 skeleton = NodePath("")
 surface_material_override/0 = SubResource("StandardMaterial3D_puxc7")
 
+[node name="pipes06" type="MeshInstance3D" parent="mesh" unique_id=837999878]
+transform = Transform3D(4, 0, 0, 0, 0, -4, -4.2632564e-14, 4, 0, -8.528122, -2, -16)
+mesh = SubResource("ArrayMesh_1eikc")
+skeleton = NodePath("")
+surface_material_override/0 = SubResource("StandardMaterial3D_puxc7")
+
 [node name="pipes03" type="MeshInstance3D" parent="mesh" unique_id=740280064]
 transform = Transform3D(-1.748456e-07, 4, 0, 0, 0, -4, -4, -1.7484555e-07, 0, -1.5281224, -4.431718, -1.5893526)
 mesh = SubResource("ArrayMesh_1eikc")
@@ -1638,6 +1644,12 @@ surface_material_override/0 = SubResource("StandardMaterial3D_g7xt4")
 
 [node name="door01" type="MeshInstance3D" parent="mesh" unique_id=2078674134]
 transform = Transform3D(-1.6913312e-08, -0.40556544, 0.8927117, -9.791049e-09, 0.8034405, 0.45062828, -0.5, -2.0141409e-09, -3.9021668e-08, -23.468, 0.753, 4.5)
+mesh = ExtResource("22_f1o1g")
+skeleton = NodePath("")
+surface_material_override/0 = SubResource("StandardMaterial3D_g7xt4")
+
+[node name="door02" type="MeshInstance3D" parent="mesh" unique_id=295180177]
+transform = Transform3D(-1.6913312e-08, -0.40556544, 0.8927117, -9.791049e-09, 0.8034405, 0.45062828, -0.5, -2.0141409e-09, -3.9021668e-08, -13.468, 0.753, -15.5)
 mesh = ExtResource("22_f1o1g")
 skeleton = NodePath("")
 surface_material_override/0 = SubResource("StandardMaterial3D_g7xt4")

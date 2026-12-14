@@ -1084,6 +1084,8 @@ react = NodePath("SpendTime")
 follow_viewport_enabled = true
 question = "Miranda seems to be here. Spend Time with her?"
 
+[node name="dateStart" type="Node3D" parent="Day/Hare" unique_id=33020842]
+
 [node name="mesh" type="Node3D" parent="." unique_id=1006638885]
 
 [node name="bed" type="Node3D" parent="mesh" unique_id=1145154221]

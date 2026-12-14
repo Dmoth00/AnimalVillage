@@ -1,0 +1,574 @@
+[gd_scene format=4 uid="uid://ccnbv0sg2u00p"]
+
+[ext_resource type="Script" uid="uid://bjrqkbdfx782r" path="res://Core/Scene/09-elevator/elevator.gd" id="1_dagym"]
+[ext_resource type="Texture2D" uid="uid://8y7lwqb0xys2" path="res://Assets/Textures/metalTex02LQ.png" id="1_i6o41"]
+[ext_resource type="Texture2D" uid="uid://2vmsvgnkrp8t" path="res://Assets/Textures/metalTex00.png" id="2_i6o41"]
+[ext_resource type="Script" uid="uid://daqb2t43ttkve" path="res://Core/Scene/09-elevator/elevator_menu.gd" id="4_bxxa5"]
+[ext_resource type="FontFile" uid="uid://fuwdqvbckrpc" path="res://Assets/System/VCR_Font.ttf" id="5_7w7nd"]
+[ext_resource type="AudioStream" uid="uid://cjo684508m8ct" path="res://Assets/Sounds/SFX/snd_reload.wav" id="6_prlqn"]
+
+[sub_resource type="Animation" id="Animation_i6o41"]
+resource_name = "ElevCl"
+length = 1.6
+tracks/0/type = "position_3d"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Elevator/Skeleton3D:door00")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = PackedFloat32Array(0.43333334, 1, -0.8, 0.5, -1, 1.4333334, 1, -0.65, 0.5, -1)
+tracks/1/type = "scale_3d"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Elevator/Skeleton3D:door00")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = PackedFloat32Array(0.43333334, 1, 1, 0.1, 1, 1.4333334, 1, 1, 0.99999994, 1)
+tracks/2/type = "position_3d"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("Elevator/Skeleton3D:door01")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = PackedFloat32Array(0.43333334, 1, 0, -0.1, 0, 0.8666667, 1, -3.763536e-08, 0.7, -1.0554012e-08)
+
+[sub_resource type="Animation" id="Animation_6xbgo"]
+resource_name = "Elev"
+length = 1.6
+tracks/0/type = "position_3d"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Elevator/Skeleton3D:door00")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = PackedFloat32Array(0.008333334, 1, -0.65, 0.5, -1, 1, 1, -0.8, 0.5, -1)
+tracks/1/type = "scale_3d"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Elevator/Skeleton3D:door00")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = PackedFloat32Array(0.008333334, 1, 1, 0.99999994, 1, 1, 1, 1, 0.1, 1)
+tracks/2/type = "position_3d"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("Elevator/Skeleton3D:door01")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = PackedFloat32Array(0.008333334, 1, -3.763536e-08, 0.7, -1.0554012e-08, 0.4666667, 1, 0, -0.1, 0)
+
+[sub_resource type="Animation" id="Animation_nye6r"]
+length = 0.001
+tracks/0/type = "position_3d"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Elevator/Skeleton3D:door00")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = PackedFloat32Array(0, 1, -0.65, 0.5, -1)
+tracks/1/type = "scale_3d"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Elevator/Skeleton3D:door00")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = PackedFloat32Array(0.008333334, 1, 1, 0.99999994, 1)
+tracks/2/type = "position_3d"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("Elevator/Skeleton3D:door01")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = PackedFloat32Array(0.008333334, 1, -3.763536e-08, 0.7, -1.0554012e-08)
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_v3411"]
+_data = {
+&"ElevClose": SubResource("Animation_i6o41"),
+&"ElevOpen": SubResource("Animation_6xbgo"),
+&"RESET": SubResource("Animation_nye6r")
+}
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_4vxa6"]
+size = Vector3(2.04254, 2.46472, 1)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_78vhq"]
+resource_name = "MetalMat"
+transparency = 4
+cull_mode = 2
+albedo_texture = ExtResource("1_i6o41")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_k6um5"]
+resource_name = "MatLight"
+cull_mode = 2
+albedo_color = Color(0.9063318, 0.9063318, 0.9063318, 1)
+roughness = 0.0
+emission_enabled = true
+emission = Color(1, 1, 1, 1)
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_8g0m5"]
+resource_name = "props01_Cube_008"
+_surfaces = [{
+"aabb": AABB(-1, -0.0035216697, -1, 2, 2.0035217, 2.0998409),
+"attribute_data": PackedByteArray("0A4gPVWtiT92AIU/iDv8PfHlAz+IO/w9dgCFP7StiT/g3cA8tK2JP+baeT+IO/w94N3APIg7/D3m2nk/tK2JP3YAhT+0rYk/8eUDP4g7/D12AIU/iDv8PdAOID1VrYk/5tp5P8AOIL3g3cA8HjT4PuDdwDzADiC95tp5Px40+D7g3cA8iDv8PXBUVD8wVmA+SD8uPrAvYD7g3cA8Va2JP1RNMD5VrYk/5tp5P4g7/D0ucFQ/Va2JP+baeT9VrYk/aEfvPrAvYD5gj7E9Va2JP9AOID1VrYk/s9QDP7AvYD5wVFQ/HGEIP0g/Lj6aVvg+SD8uPkxcCD9wVFQ/OmD4PtAOID1VrYk/488DPzBWYD7IPe8+MFZgPmCPsT1VrYk/AAAAAAAAgD+CTJQ9AAAAAHxMlD0AAIA/Lr07MwAAAADg3cA8iDv8PXBUVD8wVmA+SD8uPrAvYD7m2nk/iDv8PQgATT0A9Ou6lA0DPxwJfz9I6AI/AIjVuuAMWD0cCX8/CABNPQAALzmUDQM/Bop/P+AMWD0Gin8/SOgCPwAwsTk6dpM+HAl/P1aSMz8AMLE5sm9JPwCI1br8dk8+Bop/P+AMWD3jRDY/lA0DP0EiTD+UDQM/40Q2P+AMWD1BIkw/SOgCPzhBWj4IAE09ItCYPggATT3IKlo+SOgCP1TbmD5OdUk/APTruvx2Tz4Gin8/OnaTPhwJfz/vlzM/AAAvOZHS9T6AWqs7oq10PxwJfz9WiHQ/APawOyw09z4cCX8/kdL1PoDP6zuirXQ/Bop/Pyw09z4Gin8/Voh0PwBr8TtGspI+HAl/P89TOT8Aa/E7/FBIPwD2sDvUb2k+Bop/Pyw09z7dpjY/oq10PwukRT+irXQ/3aY2Pyw09z4LpEU/Voh0PxC8Xj6R0vU+ME2NPpHS9T6opV4+Voh0P2JYjT6WVkg/gFqrO9RvaT4Gin8/RrKSPhwJfz9oWTk/gM/rOw=="),
+"bone_aabbs": [AABB(-1, 0, -1, 2, 2, 2.099851), AABB(-0.83288914, -0.0035216697, 0.012849748, 0.832495, 1.8468001, 1.053231), AABB(-0.057717852, -0.0035216697, 0.020735145, 0.8573237, 1.83413, 0.99963033)],
+"format": 34359745559,
+"index_count": 138,
+"index_data": PackedByteArray("AAABAAIAAAADAAEABAAFAAYABAAHAAUACAAJAAoACAALAAkADAANAA4ADAAPAA0AKAApACoAKAArACkAEwASABQAEwAQABIAFQAWABEAFQAXABYAGAAZABoAGAAbABkAHAAdAB4AHAAfAB0AIAAhACIAIAAjACEALAAtAC4ALAAvAC0AMAAxADIAMAAzADEANAA1ADYANAA3ADUAOAA5ADoAOAA7ADkAPAA9AD4APAA/AD0AQABBAEIAQABDAEEARABFAEYARABHAEUASABJAEoASABLAEkATABNAE4ATABPAE0AUABRAFIAUABTAFEAVABVAFYAVABXAFUAWABZAFoAWABbAFkAJAAlACYAJAAnACUA"),
+"lods": [1.1420275, PackedByteArray("AAABAAIAAAADAAEABAAFAAYABAAHAAUACAAJAAoACAALAAkADAANAA4ADAAPAA0AEAARABIAEwAQABIAEwASABQAEAAVABEAFQAWABEAFQAXABYAGAAZABoAGAAbABkAHAAdAB4AHAAfAB0AIAAhACIAIAAjACEAJAAlACYAJAAnACUA")],
+"material": SubResource("StandardMaterial3D_78vhq"),
+"name": "MetalMat",
+"primitive": 3,
+"skin_data": PackedByteArray("AAAAAAAAAAD//wAAAAAAAAAAAAAAAAAA//8AAAAAAAAAAAAAAAAAAP//AAAAAAAAAAAAAAAAAAD//wAAAAAAAAAAAAAAAAAA//8AAAAAAAAAAAAAAAAAAP//AAAAAAAAAAAAAAAAAAD//wAAAAAAAAAAAAAAAAAA//8AAAAAAAAAAAAAAAAAAP//AAAAAAAAAAAAAAAAAAD//wAAAAAAAAAAAAAAAAAA//8AAAAAAAAAAAAAAAAAAP//AAAAAAAAAAAAAAAAAAD//wAAAAAAAAAAAAAAAAAA//8AAAAAAAAAAAAAAAAAAP//AAAAAAAAAAAAAAAAAAD//wAAAAAAAAAAAAAAAAAA//8AAAAAAAAAAAAAAAAAAP//AAAAAAAAAAAAAAAAAAD//wAAAAAAAAAAAAAAAAAA//8AAAAAAAAAAAAAAAAAAP//AAAAAAAAAAAAAAAAAAD//wAAAAAAAAAAAAAAAAAA//8AAAAAAAAAAAAAAAAAAP//AAAAAAAAAAAAAAAAAAD//wAAAAAAAAAAAAAAAAAA//8AAAAAAAAAAAAAAAAAAP//AAAAAAAAAAAAAAAAAAD//wAAAAAAAAAAAAAAAAAA//8AAAAAAAAAAAAAAAAAAP//AAAAAAAAAAAAAAAAAAD//wAAAAAAAAAAAAAAAAAA//8AAAAAAAAAAAAAAAAAAP//AAAAAAAAAAAAAAAAAAD//wAAAAAAAAAAAAAAAAAA//8AAAAAAAAAAAAAAAAAAP//AAAAAAAAAAAAAAAAAAD//wAAAAAAAAAAAAAAAAAA//8AAAAAAAAAAAAAAAAAAP//AAAAAAAAAAAAAAAAAAD//wAAAAAAAAAAAAAAAAAA//8AAAAAAAAAAAAAAAAAAP//AAAAAAAAAAAAAAAAAAD//wAAAAAAAAAAAAAAAAAA//8AAAAAAAABAAAAAAAAAP//AAAAAAAAAQAAAAAAAAD//wAAAAAAAAEAAAAAAAAA//8AAAAAAAABAAAAAAAAAP//AAAAAAAAAQAAAAAAAAD//wAAAAAAAAEAAAAAAAAA//8AAAAAAAABAAAAAAAAAP//AAAAAAAAAQAAAAAAAAD//wAAAAAAAAEAAAAAAAAA//8AAAAAAAABAAAAAAAAAP//AAAAAAAAAQAAAAAAAAD//wAAAAAAAAEAAAAAAAAA//8AAAAAAAABAAAAAAAAAP//AAAAAAAAAQAAAAAAAAD//wAAAAAAAAEAAAAAAAAA//8AAAAAAAABAAAAAAAAAP//AAAAAAAAAQAAAAAAAAD//wAAAAAAAAEAAAAAAAAA//8AAAAAAAABAAAAAAAAAP//AAAAAAAAAQAAAAAAAAD//wAAAAAAAAEAAAAAAAAA//8AAAAAAAABAAAAAAAAAP//AAAAAAAAAQAAAAAAAAD//wAAAAAAAAEAAAAAAAAA//8AAAAAAAACAAAAAAAAAP//AAAAAAAAAgAAAAAAAAD//wAAAAAAAAIAAAAAAAAA//8AAAAAAAACAAAAAAAAAP//AAAAAAAAAgAAAAAAAAD//wAAAAAAAAIAAAAAAAAA//8AAAAAAAACAAAAAAAAAP//AAAAAAAAAgAAAAAAAAD//wAAAAAAAAIAAAAAAAAA//8AAAAAAAACAAAAAAAAAP//AAAAAAAAAgAAAAAAAAD//wAAAAAAAAIAAAAAAAAA//8AAAAAAAACAAAAAAAAAP//AAAAAAAAAgAAAAAAAAD//wAAAAAAAAIAAAAAAAAA//8AAAAAAAACAAAAAAAAAP//AAAAAAAAAgAAAAAAAAD//wAAAAAAAAIAAAAAAAAA//8AAAAAAAACAAAAAAAAAP//AAAAAAAAAgAAAAAAAAD//wAAAAAAAAIAAAAAAAAA//8AAAAAAAACAAAAAAAAAP//AAAAAAAAAgAAAAAAAAD//wAAAAAAAAIAAAAAAAAA//8AAAAAAAA="),
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 92,
+"vertex_data": PackedByteArray("AACAv4DCxzeWx4w/AACAvwAAAEAAAIC/AACAvwAAAEDNzMw9AACAvwAAAAAAAIC/AACAvwAAAAAAAIC/AACAPwAAAEAAAIC/AACAvwAAAEAAAIC/AACAPwAAAAAAAIC/AACAPwAAAAAAAIC/AACAPwAAAEDNzMw9AACAPwAAAEAAAIC/AACAP4DCxzeWx4w/AACAPwAAAEAAAIC/AACAvwAAAEDNzMw9AACAvwAAAEAAAIC/AACAPwAAAEDNzMw9AACAvwAAAEDNzMw99jMxPxc45j8Khk0+3S4xvzJC5j+eXU0+AACAv4DCxzeWx4w/tRowvwAAyDeWx4w/AACAPwAAAEDNzMw9N24xPwAAyDeWx4w/AACAP4DCxzeWx4w/3S4xvzJC5j+eXU0+tRowvwAAyDeT9X8/tRowvwAAyDeWx4w/3S4xvzJC5j907s099jMxPxc45j8Khk0+3S4xvzJC5j907s093S4xvzJC5j+eXU0+9jMxPxc45j9MP849N24xPwAAyDeWx4w/9jMxPxc45j9MP8499jMxPxc45j8Khk0+N24xPwAAyDeT9X8/N24xPwAAyDeWx4w/tRowvwAAyDeT9X8/N24xPwAAyDeT9X8/tRowvwAAyDeWx4w/AACAvwAAAEDNzMw99jMxPxc45j8Khk0+3S4xvzJC5j+eXU0+AACAPwAAAEDNzMw9OThVvzjw6z/Ah1I8AKjOuYDCxzfjgWk/ABy6uh3m6z9ADlU8jflTv4DCxzfjgWk/OThVvwp86z+kyyo+AKjOudDLZrtWdYg/jflTv9DLZrtWdYg/ABy6uu9x6z8E9Co+AKjOuYDCxzfjgWk/ABy6uu9x6z8E9Co+ABy6uh3m6z9ADlU8AKjOudDLZrtWdYg/jflTv4DCxzfjgWk/AKjOudDLZrtWdYg/AKjOuYDCxzfjgWk/jflTv9DLZrtWdYg/ABy6uh3m6z9ADlU8OThVvwp86z+kyyo+OThVvzjw6z/Ah1I8ABy6uu9x6z8E9Co+OThVvzjw6z/Ah1I8jflTv9DLZrtWdYg/jflTv4DCxzfjgWk/OThVvwp86z+kyyo+jmlsvQxR6j/A3Kk8+LJMP4DCxzd7Mmo/v29MP/FG6j8AIKs8zn5YvYDCxzd7Mmo/jmlsvd7c6T9kTAE++LJMP9DLZrtWm4I/zn5YvdDLZrtWm4I/v29MP8PS6T/EdAE++LJMP4DCxzd7Mmo/v29MP8PS6T/EdAE+v29MP/FG6j8AIKs8+LJMP9DLZrtWm4I/zn5YvYDCxzd7Mmo/+LJMP9DLZrtWm4I/+LJMP4DCxzd7Mmo/zn5YvdDLZrtWm4I/v29MP/FG6j8AIKs8jmlsvd7c6T9kTAE+jmlsvQxR6j/A3Kk8v29MP8PS6T/EdAE+jmlsvQxR6j/A3Kk8zn5YvdDLZrtWm4I/zn5YvYDCxzd7Mmo/jmlsvd7c6T9kTAE+AAD/f///AAAAAP9///8AAAAA/3///wAAAAD/f///AAD/////////P/////////8//////////z//////////P////3//////////f/////////9//////////3///////3///////7//f///////v/9///////+//3///////7//f6mq////v/9/qar///+//3+pqv///7//f6mq////v/9/qar///+//3+pqv///7//f6mq////v/9/qar///+/s/9KgP////+z/0qA/////7P/SoD/////s/9KgP/////4fwYA+P8DQPh/BgD4/wNA+H8GAPj/A0D4fwYA+P8DQBAA73///wAAEADvf///AAAQAO9///8AABAA73///wAA/3//////////f/////////9//////////3//////////f6qq////v/9/qqr///+//3+qqv///7//f6qq////vwXWAAD///8/BdYAAP///z8F1gAA////PwXWAAD///8//3/4qf///7//f/ip////v/9/+Kn///+//3/4qf///7/r/xOA6/8AgOv/E4Dr/wCA6/8TgOv/AIDr/xOA6/8AgOCCAAD///8/4IIAAP///z/gggAA////P+CCAAD///8/DIAR/fH/+L8MgBH98f/4vwyAEf3x//i/DIAR/fH/+L9YAKR/6//9f1gApH/r//1/WACkf+v//X9YAKR/6//9f/3VAAD///8//dUAAP///z/91QAA////P/3VAAD///8//38Aqv///7//fwCq////v/9/AKr///+//38Aqv///7/r/xOA5P8AgOv/E4Dk/wCA6/8TgOT/AIDr/xOA5P8AgCmEAAD///8/KYQAAP///z8phAAA////PymEAAD///8/DIDI+/H/+L8MgMj78f/4vwyAyPvx//i/DIDI+/H/+L9YAKR/5P/9f1gApH/k//1/WACkf+T//X9YAKR/5P/9fw==")
+}, {
+"aabb": AABB(-0.6921213, 2.3841858e-05, 0.10055247, 1.3852093, 1.7988713, 0.8992884),
+"attribute_data": PackedByteArray("SD8uPrAvYD4ucFQ/Va2JP1RNMD5VrYk/cFRUPzBWYD4="),
+"bone_aabbs": [AABB(-0.6921213, 2.3841858e-05, 0.10055247, 1.3852093, 1.7988813, 0.8992884)],
+"format": 34359745559,
+"index_count": 6,
+"index_data": PackedByteArray("AAABAAIAAAADAAEA"),
+"material": SubResource("StandardMaterial3D_k6um5"),
+"name": "MatLight",
+"primitive": 3,
+"skin_data": PackedByteArray("AAAAAAAAAAD//wAAAAAAAAAAAAAAAAAA//8AAAAAAAAAAAAAAAAAAP//AAAAAAAAAAAAAAAAAAD//wAAAAAAAA=="),
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 4,
+"vertex_data": PackedByteArray("3S4xvzJC5j907s09N24xPwAAyDeT9X8/tRowvwAAyDeT9X8/9jMxPxc45j9MP849/3+pqv///7//f6mq////v/9/qar///+//3+pqv///78=")
+}]
+blend_shape_mode = 0
+
+[sub_resource type="Skin" id="Skin_wqdyc"]
+resource_name = "Skin"
+bind_count = 3
+bind/0/name = &"base"
+bind/0/bone = -1
+bind/0/pose = Transform3D(1, -1.509958e-07, 0, 0, 0, 1, -1.509958e-07, -1, 0, 0, 0, 0)
+bind/1/name = &"door00"
+bind/1/bone = -1
+bind/1/pose = Transform3D(1.9303188e-08, -1, 3.3321967e-07, 1.0000001, 1.930316e-08, 9.645334e-17, -6.432202e-15, 3.3321967e-07, 1, 0.99501085, 0.70000005, -0.4912521)
+bind/2/name = &"door01"
+bind/2/bone = -1
+bind/2/pose = Transform3D(-2.1433364e-21, -1, 7.5497894e-08, 1.0000001, -2.6645353e-14, 9.645239e-17, 4.235167e-22, 7.5497894e-08, 1, 0.995011, 5.960468e-08, -0.49125186)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_qhuvq"]
+albedo_texture = ExtResource("2_i6o41")
+metallic_specular = 0.0
+uv1_scale = Vector3(1, 0.905, 1)
+uv1_offset = Vector3(0, -0.05, 0)
+
+[sub_resource type="Theme" id="Theme_f35iw"]
+default_font = ExtResource("5_7w7nd")
+default_font_size = 32
+
+[node name="Elevator" type="Area3D" unique_id=577518385 groups=["Act"]]
+collision_layer = 8
+collision_mask = 0
+monitoring = false
+script = ExtResource("1_dagym")
+
+[node name="anim" type="AnimationPlayer" parent="." unique_id=1515479282]
+root_node = NodePath("../..")
+libraries/ = SubResource("AnimationLibrary_v3411")
+autoplay = &"RESET"
+
+[node name="col" type="CollisionShape3D" parent="." unique_id=1848188201]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.0123596, 0.732361, 0.569127)
+shape = SubResource("BoxShape3D_4vxa6")
+
+[node name="t" type="Timer" parent="." unique_id=1522101249]
+wait_time = 0.5
+one_shot = true
+
+[node name="snd" type="AudioStreamPlayer" parent="." unique_id=214204908]
+volume_db = -10.0
+
+[node name="Skeleton3D" type="Skeleton3D" parent="." unique_id=1076299636]
+bones/0/name = "base"
+bones/0/parent = -1
+bones/0/rest = Transform3D(1, 0, -1.5099582e-07, -1.5099582e-07, 0, -1, 0, 1, 0, 0, 0, 0)
+bones/0/enabled = true
+bones/0/position = Vector3(0, 0, 0)
+bones/0/rotation = Quaternion(0.70710677, -5.3385083e-08, -5.3385083e-08, 0.70710677)
+bones/0/scale = Vector3(1, 1, 1)
+bones/1/name = "door00"
+bones/1/parent = 0
+bones/1/rest = Transform3D(2.9802325e-07, 0.99999994, -7.460699e-14, 2.6822093e-07, -7.993613e-15, 1, 1, -2.9802322e-07, -2.6822093e-07, -0.70000017, 0.49125177, -0.9950109)
+bones/1/enabled = true
+bones/1/position = Vector3(-0.65, 0.5, -1)
+bones/1/rotation = Quaternion(-0.5000002, -0.5, -0.49999985, 0.5)
+bones/1/scale = Vector3(1, 0.99999994, 1)
+bones/2/name = "door01"
+bones/2/parent = 1
+bones/2/rest = Transform3D(1, 1.9303187e-08, 2.5772178e-07, -1.9303187e-08, 1, 1.4573507e-15, -2.5772178e-07, -6.432202e-15, 1, -1.5119186e-08, 0.7, 3.7317136e-09)
+bones/2/enabled = true
+bones/2/position = Vector3(-1.5119186e-08, 0.7, 3.7317136e-09)
+bones/2/rotation = Quaternion(-1.9723882e-15, 1.2886089e-07, -9.651593e-09, 1)
+bones/2/scale = Vector3(1, 1, 1)
+
+[node name="elevatormesh" type="MeshInstance3D" parent="Skeleton3D" unique_id=1340986688]
+mesh = SubResource("ArrayMesh_8g0m5")
+skin = SubResource("Skin_wqdyc")
+surface_material_override/0 = SubResource("StandardMaterial3D_qhuvq")
+
+[node name="Elevator_Menu" type="CanvasLayer" parent="." unique_id=1177346097]
+script = ExtResource("4_bxxa5")
+
+[node name="Question" type="Control" parent="Elevator_Menu" unique_id=1581985375]
+layout_mode = 3
+anchor_right = 1.0
+anchor_bottom = 0.30800003
+offset_left = 4.0
+offset_top = 109.0
+offset_right = -2.0
+offset_bottom = -12.000015
+grow_horizontal = 2
+grow_vertical = 2
+pivot_offset = Vector2(662, 120)
+
+[node name="bg" type="ColorRect" parent="Elevator_Menu/Question" unique_id=1938458217]
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 1.0
+anchor_bottom = 0.845
+offset_left = 310.0
+offset_top = 62.0
+offset_right = -322.0
+offset_bottom = 35.65
+color = Color(0, 0, 0, 0.501961)
+
+[node name="border" type="ReferenceRect" parent="Elevator_Menu/Question/bg" unique_id=1233782743]
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = 3.0
+offset_right = -1.0
+offset_bottom = -0.7250061
+pivot_offset = Vector2(415, 85)
+border_color = Color(1, 1, 1, 1)
+border_width = 4.0
+editor_only = false
+
+[node name="Text" type="RichTextLabel" parent="Elevator_Menu/Question" unique_id=96603015]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -8.0
+offset_top = 71.0
+offset_right = -3.0
+offset_bottom = 3.0
+grow_horizontal = 2
+grow_vertical = 2
+pivot_offset = Vector2(400, 70)
+theme = SubResource("Theme_f35iw")
+bbcode_enabled = true
+text = "Main Shaft Elevator"
+scroll_active = false
+scroll_following = true
+horizontal_alignment = 1
+vertical_alignment = 1
+visible_characters_behavior = 1
+
+[node name="Choice01" type="Control" parent="Elevator_Menu" unique_id=783770816]
+layout_mode = 3
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 399.0
+offset_top = 252.0
+offset_right = -363.0
+offset_bottom = -433.0
+grow_horizontal = 2
+grow_vertical = 2
+pivot_offset = Vector2(330, 90)
+
+[node name="bg" type="ColorRect" parent="Elevator_Menu/Choice01" unique_id=591673464]
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 1.0
+anchor_bottom = 1.0890001
+offset_left = 2.0
+offset_top = 5.0
+offset_right = -4.0
+offset_bottom = -13.858017
+color = Color(0, 0, 0, 0.501961)
+
+[node name="border" type="ReferenceRect" parent="Elevator_Menu/Choice01/bg" unique_id=1209515747]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.002
+anchor_top = 0.007
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -1.3160083
+offset_top = 0.46879834
+offset_right = 3.0
+offset_bottom = 2.0839996
+pivot_offset = Vector2(415, 85)
+border_color = Color(1, 1, 1, 1)
+border_width = 4.0
+editor_only = false
+
+[node name="Text" type="RichTextLabel" parent="Elevator_Menu/Choice01/bg" unique_id=1751085852]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 10.0
+offset_top = -3.0
+offset_right = -90.0
+offset_bottom = -3.0
+grow_horizontal = 2
+grow_vertical = 2
+pivot_offset = Vector2(400, 70)
+theme = SubResource("Theme_f35iw")
+bbcode_enabled = true
+text = "GF - Surface exit"
+scroll_active = false
+scroll_following = true
+horizontal_alignment = 1
+vertical_alignment = 1
+visible_characters_behavior = 1
+
+[node name="Choice02" type="Control" parent="Elevator_Menu" unique_id=1298583866]
+layout_mode = 3
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 400.0
+offset_top = 334.0
+offset_right = -360.0
+offset_bottom = -355.0
+grow_horizontal = 2
+grow_vertical = 2
+pivot_offset = Vector2(330, 90)
+
+[node name="bg" type="ColorRect" parent="Elevator_Menu/Choice02" unique_id=821776212]
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 1.0
+anchor_bottom = 1.0890001
+offset_left = 2.0
+offset_top = 5.0
+offset_right = -4.0
+offset_bottom = -13.858017
+color = Color(0, 0, 0, 0.501961)
+
+[node name="border" type="ReferenceRect" parent="Elevator_Menu/Choice02/bg" unique_id=4596401]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.002
+anchor_top = 0.007
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -1.3160083
+offset_top = -1.9961979
+offset_bottom = 2.0839996
+pivot_offset = Vector2(415, 85)
+border_color = Color(1, 1, 1, 1)
+border_width = 4.0
+editor_only = false
+
+[node name="Text" type="RichTextLabel" parent="Elevator_Menu/Choice02/bg" unique_id=2050050747]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 8.0
+offset_top = 1.0
+offset_right = -10.0
+offset_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+pivot_offset = Vector2(400, 70)
+theme = SubResource("Theme_f35iw")
+bbcode_enabled = true
+text = "B1 - Depth of 100 Mts"
+scroll_active = false
+scroll_following = true
+horizontal_alignment = 1
+vertical_alignment = 1
+visible_characters_behavior = 1
+
+[node name="Choice03" type="Control" parent="Elevator_Menu" unique_id=1633350660]
+layout_mode = 3
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 399.0
+offset_top = 409.0
+offset_right = -361.0
+offset_bottom = -282.0
+grow_horizontal = 2
+grow_vertical = 2
+pivot_offset = Vector2(330, 90)
+
+[node name="bg" type="ColorRect" parent="Elevator_Menu/Choice03" unique_id=759270613]
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 1.0
+anchor_bottom = 1.0890001
+offset_left = 2.0
+offset_top = 5.0
+offset_right = -4.0
+offset_bottom = -13.858017
+color = Color(0, 0, 0, 0.501961)
+
+[node name="border" type="ReferenceRect" parent="Elevator_Menu/Choice03/bg" unique_id=1277112676]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.002
+anchor_top = 0.007
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -1.3160083
+offset_top = -1.9961979
+offset_bottom = 2.0839996
+pivot_offset = Vector2(415, 85)
+border_color = Color(1, 1, 1, 1)
+border_width = 4.0
+editor_only = false
+
+[node name="Text" type="RichTextLabel" parent="Elevator_Menu/Choice03/bg" unique_id=412198145]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 8.0
+offset_top = 1.0
+offset_right = -10.0
+offset_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+pivot_offset = Vector2(400, 70)
+theme = SubResource("Theme_f35iw")
+bbcode_enabled = true
+text = "B2 - Depth of 200 Mts"
+scroll_active = false
+scroll_following = true
+horizontal_alignment = 1
+vertical_alignment = 1
+visible_characters_behavior = 1
+
+[node name="Choice04" type="Control" parent="Elevator_Menu" unique_id=188294219]
+layout_mode = 3
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 399.0
+offset_top = 484.0
+offset_right = -361.0
+offset_bottom = -209.0
+grow_horizontal = 2
+grow_vertical = 2
+pivot_offset = Vector2(330, 90)
+
+[node name="bg" type="ColorRect" parent="Elevator_Menu/Choice04" unique_id=559717295]
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 1.0
+anchor_bottom = 1.0890001
+offset_left = 2.0
+offset_top = 5.0
+offset_right = -4.0
+offset_bottom = -13.858017
+color = Color(0, 0, 0, 0.501961)
+
+[node name="border" type="ReferenceRect" parent="Elevator_Menu/Choice04/bg" unique_id=1205203329]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.002
+anchor_top = 0.007
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -1.3160083
+offset_top = -1.9961979
+offset_bottom = 2.0839996
+pivot_offset = Vector2(415, 85)
+border_color = Color(1, 1, 1, 1)
+border_width = 4.0
+editor_only = false
+
+[node name="Text" type="RichTextLabel" parent="Elevator_Menu/Choice04/bg" unique_id=639591073]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 8.0
+offset_top = 1.0
+offset_right = -10.0
+offset_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+pivot_offset = Vector2(400, 70)
+theme = SubResource("Theme_f35iw")
+bbcode_enabled = true
+text = "B3 - Depth of 350 Mts"
+scroll_active = false
+scroll_following = true
+horizontal_alignment = 1
+vertical_alignment = 1
+visible_characters_behavior = 1
+
+[node name="Choice05" type="Control" parent="Elevator_Menu" unique_id=132383971]
+layout_mode = 3
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 399.0
+offset_top = 560.0
+offset_right = -361.0
+offset_bottom = -127.0
+grow_horizontal = 2
+grow_vertical = 2
+pivot_offset = Vector2(330, 90)
+
+[node name="bg" type="ColorRect" parent="Elevator_Menu/Choice05" unique_id=1225138416]
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 1.0
+anchor_bottom = 1.0890001
+offset_left = 2.0
+offset_top = 5.0
+offset_right = -4.0
+offset_bottom = -13.858017
+color = Color(0, 0, 0, 0.501961)
+
+[node name="border" type="ReferenceRect" parent="Elevator_Menu/Choice05/bg" unique_id=1131555703]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.002
+anchor_top = 0.007
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -1.3160083
+offset_top = -1.9961979
+offset_bottom = 2.0839996
+pivot_offset = Vector2(415, 85)
+border_color = Color(1, 1, 1, 1)
+border_width = 4.0
+editor_only = false
+
+[node name="Text" type="RichTextLabel" parent="Elevator_Menu/Choice05/bg" unique_id=587373052]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 8.0
+offset_top = 1.0
+offset_right = -10.0
+offset_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+pivot_offset = Vector2(400, 70)
+theme = SubResource("Theme_f35iw")
+bbcode_enabled = true
+text = "B4 - Depth of 500 Mts"
+scroll_active = false
+scroll_following = true
+horizontal_alignment = 1
+vertical_alignment = 1
+visible_characters_behavior = 1
+
+[node name="snd" type="AudioStreamPlayer" parent="Elevator_Menu" unique_id=1834425624]
+stream = ExtResource("6_prlqn")
+volume_db = -3.0
+pitch_scale = 1.2

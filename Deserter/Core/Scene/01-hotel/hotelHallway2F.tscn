@@ -360,7 +360,7 @@ alpha_antialiasing_mode = 0
 cull_mode = 2
 albedo_texture = ExtResource("12_susnb")
 
-[sub_resource type="ArrayMesh" id="ArrayMesh_n2pat"]
+[sub_resource type="ArrayMesh" id="ArrayMesh_fnavw"]
 _surfaces = [{
 "aabb": AABB(-1.9922998, -0.041225445, -1.999355, 3.9845996, 0.08421335, 1.9987099),
 "format": 34896613377,
@@ -414,9 +414,10 @@ _surfaces = [{
 "vertex_data": PackedByteArray("//+TBP////9LvpMEEwD//0u+oQfr//////8AAAAA////fwAAAAD///9/kwT+////s0GTBBMA//+zQaEH6////wAAAAAAAP//AACTBP//////f/8//3//P/9//z//f/8//3//P/9//z//f/8//3//P/9//z//f/8/")
 }]
 blend_shape_mode = 0
-shadow_mesh = SubResource("ArrayMesh_n2pat")
+shadow_mesh = SubResource("ArrayMesh_fnavw")
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_ob7wn"]
+albedo_color = Color(0.7268, 0.74934006, 0.92, 1)
 albedo_texture = ExtResource("11_ob7wn")
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_otms5"]

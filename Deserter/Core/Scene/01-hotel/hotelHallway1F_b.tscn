@@ -1468,6 +1468,7 @@ mesh = SubResource("QuadMesh_yn5w5")
 surface_material_override/0 = SubResource("StandardMaterial3D_721vi")
 
 [node name="cols" type="StaticBody3D" parent="." unique_id=777473030]
+visible = false
 
 [node name="room01" type="CollisionShape3D" parent="cols" unique_id=1391935303]
 transform = Transform3D(1, -1.7484555e-07, 0, 0, 0, -1, 1.7484555e-07, 1, 0, 29, 0, 9)
