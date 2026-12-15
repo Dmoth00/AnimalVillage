@@ -11,7 +11,7 @@ collision_layer = 8
 collision_mask = 0
 monitoring = false
 script = ExtResource("1_amw21")
-newMap = "uid://se806ctw63n1"
+newMap = "uid://bdcwdbe37626f"
 sound = ExtResource("3_tju4a")
 
 [node name="col" type="CollisionShape3D" parent="." unique_id=449765736]

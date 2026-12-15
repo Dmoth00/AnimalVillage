@@ -25,10 +25,6 @@ func _process(delta: float) -> void:
 	match state:
 		#initialization state
 		-1:
-			#freeze player
-			player=get_tree().get_first_node_in_group("Player")
-			player.inputOff=true
-			player.can_move=false
 			state=0
 		#the question box appears
 		0:
@@ -89,6 +85,11 @@ func _process(delta: float) -> void:
 
 func act():
 	refresh()
+	#freeze player
+	player=get_tree().get_first_node_in_group("Player")
+	player.inputOff=true
+	player.can_move=false
+	
 	set_process(true)
 
 func refresh():

@@ -1359,7 +1359,7 @@ skeleton = NodePath("")
 surface_material_override/0 = SubResource("StandardMaterial3D_54053")
 
 [node name="chainlink5" type="MeshInstance3D" parent="mesh" unique_id=223729543]
-transform = Transform3D(0.25881907, -3.9080597e-08, 0.9659258, 1.509958e-07, 1, 0, -0.9659258, 1.4585075e-07, 0.25881907, -4.9755535, 0, 6.9687147)
+transform = Transform3D(0.25881907, -3.9080597e-08, 0.9659258, 1.509958e-07, 1, 0, -0.9659258, 1.4585075e-07, 0.25881907, -4.9755535, 0.030932903, 6.9687147)
 mesh = SubResource("ArrayMesh_vc260")
 skeleton = NodePath("")
 surface_material_override/0 = SubResource("StandardMaterial3D_kghly")

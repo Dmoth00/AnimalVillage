@@ -1,6 +1,5 @@
 [gd_scene format=4 uid="uid://dnhxjsvw8r042"]
 
-[ext_resource type="PackedScene" uid="uid://df6epyec100yq" path="res://Assets/Mesh/Maps/HotelMaps.blend" id="1_4vxa6"]
 [ext_resource type="Texture2D" uid="uid://igabhdlmnegf" path="res://Assets/Textures/WallTex00.png" id="1_wgf27"]
 [ext_resource type="Texture2D" uid="uid://bs5yehc1vvx4u" path="res://Assets/Textures/BrickTex00.png" id="2_u8b6v"]
 [ext_resource type="Texture2D" uid="uid://r51hru4n52" path="res://Assets/Textures/CarpetTex00.png" id="3_15dnp"]
@@ -9,7 +8,6 @@
 [ext_resource type="Texture2D" uid="uid://bcsulc2agm642" path="res://Assets/Textures/ConcreteTex00.png" id="7_n22vy"]
 [ext_resource type="Texture2D" uid="uid://b4yibl526s0hd" path="res://Assets/Textures/mossNmap00.png" id="8_bwtng"]
 [ext_resource type="Texture2D" uid="uid://cea8q5bd2ue6i" path="res://Assets/Textures/mossNmap01.png" id="9_kcxlt"]
-[ext_resource type="Texture2D" uid="uid://mwdugr8b5vh3" path="res://Assets/Textures/WallTex01.png" id="10_hp42p"]
 [ext_resource type="Texture2D" uid="uid://3m5okrexcbui" path="res://Assets/Textures/LQmetalTex01.png" id="10_v3cja"]
 [ext_resource type="Environment" uid="uid://cgqr7sbdj8r3m" path="res://Core/Scene/inside_env.tres" id="12_yb4fs"]
 [ext_resource type="AudioStream" uid="uid://mx00qtru1px1" path="res://Assets/Sounds/BGM/bgm_deep2.wav" id="13_gtbxk"]
@@ -21,6 +19,7 @@
 [ext_resource type="Texture2D" uid="uid://dsr8jbjr53f61" path="res://Assets/Textures/RoughTex03.png" id="18_0h20s"]
 [ext_resource type="Texture2D" uid="uid://dgsxakhcspft2" path="res://Assets/Sprites/BloodAnim/bloodstain00.png" id="19_k8gf7"]
 [ext_resource type="Texture2D" uid="uid://dsoncj7tkx12b" path="res://Assets/Sprites/BloodAnim/bloodstain00orm.png" id="20_vct5l"]
+[ext_resource type="Texture2D" uid="uid://bl3kb7kbpvcji" path="res://Assets/Textures/MineshaftTex00a.png" id="21_jve1v"]
 [ext_resource type="Texture2D" uid="uid://2vmsvgnkrp8t" path="res://Assets/Textures/metalTex00.png" id="21_msgsk"]
 [ext_resource type="Texture2D" uid="uid://05w110jstb0m" path="res://Assets/Textures/metalTex02.png" id="22_r6mdp"]
 [ext_resource type="PackedScene" uid="uid://1bhffbpyvms6" path="res://Core/Props/iteractibles/one_way_door.tscn" id="24_20lc7"]
@@ -31,6 +30,9 @@ data = PackedVector3Array(-8.0011, -5.9996, -2, -0.0013, -4.9997, 0, -7.0010996,
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_77cix"]
 size = Vector3(4.75537, 0.575928, 1.67889)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_jve1v"]
+size = Vector3(1.4638672, 2.0023193, 1.9818115)
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_yol7b"]
 resource_name = "Material.001"
@@ -438,7 +440,7 @@ uv1_scale = Vector3(0.5, 0.5, 0.5)
 uv1_offset = Vector3(0, 0.275, 0)
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_f44u2"]
-albedo_texture = ExtResource("10_hp42p")
+albedo_texture = ExtResource("21_jve1v")
 uv1_scale = Vector3(0.5, 0.5, 1)
 uv1_offset = Vector3(0, 0.49, 0)
 
@@ -489,9 +491,6 @@ metallic_specular = 0.0
 
 [node name="TownElevator" type="Node3D" unique_id=1725885213]
 
-[node name="HotelMaps" parent="." unique_id=1168881577 instance=ExtResource("1_4vxa6")]
-visible = false
-
 [node name="Env" type="WorldEnvironment" parent="." unique_id=9586553]
 environment = ExtResource("12_yb4fs")
 
@@ -508,7 +507,6 @@ newMap = "uid://cnqovkmyuiyoa"
 
 [node name="collisions" type="StaticBody3D" parent="." unique_id=1283955008]
 transform = Transform3D(1, 0, 0, 0, 0, -1, 0, 1, 0, 3, 0, 0)
-visible = false
 
 [node name="room" type="CollisionShape3D" parent="collisions" unique_id=1315324340]
 shape = SubResource("ConcavePolygonShape3D_cx2le")
@@ -524,6 +522,10 @@ shape = SubResource("BoxShape3D_77cix")
 [node name="shelfCol3" type="CollisionShape3D" parent="collisions" unique_id=1875295635]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.51335, -3.42182, -0.83194)
 shape = SubResource("BoxShape3D_77cix")
+
+[node name="cone" type="CollisionShape3D" parent="collisions" unique_id=501967917]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.7680664, 3.0333862, -1.0336304)
+shape = SubResource("BoxShape3D_jve1v")
 
 [node name="OneWayDoor" parent="." unique_id=979245015 instance=ExtResource("24_20lc7")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7, 0.2, 0.1)
@@ -628,5 +630,3 @@ surface_material_override/0 = SubResource("StandardMaterial3D_qhuvq")
 
 [node name="Elevator" parent="." unique_id=577518385 instance=ExtResource("24_jve1v")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.5, 0, -6)
-
-[editable path="HotelMaps"]

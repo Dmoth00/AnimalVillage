@@ -294,6 +294,7 @@ shadow_mesh = SubResource("ArrayMesh_fga5e")
 
 [node name="CameraTrigger" type="Area3D" parent="." unique_id=1032579480]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.31901264)
+visible = false
 collision_layer = 0
 collision_mask = 4096
 script = ExtResource("9_gxs5p")
@@ -311,8 +312,8 @@ newMap = "uid://devcj660ww73a"
 
 [node name="DoorForward" parent="." unique_id=444387764 instance=ExtResource("7_ceuxk")]
 transform = Transform3D(-4.3711378e-08, 0, 1, 0, 1, 0, -1, 0, -4.3711378e-08, 8, 0, 0.5)
-newPosition = Vector3(-2.5, 0, -4)
-newMap = "uid://cmuyyi70u5iiw"
+newPosition = Vector3(-4.5, 0, 1.5)
+newMap = "uid://c20f5muayu2ip"
 
 [node name="colission" type="StaticBody3D" parent="." unique_id=336457608]
 transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0, 1)

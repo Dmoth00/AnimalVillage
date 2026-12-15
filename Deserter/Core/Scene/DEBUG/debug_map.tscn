@@ -161,6 +161,7 @@ environment = ExtResource("3_40i1d")
 [node name="return" parent="exits" unique_id=567387865 instance=ExtResource("4_mworf")]
 transform = Transform3D(-1, 0, 8.74228e-08, 0, 1, 0, -8.74228e-08, 0, -1, -6.5, 0, -15)
 newPosition = Vector3(0, 0, 4.5)
+newMap = "uid://bdcwdbe37626f"
 
 [node name="return2" parent="exits" unique_id=1567259263 instance=ExtResource("4_mworf")]
 transform = Transform3D(1.31134e-07, 0, 1, 0, 1, 0, -1, 0, 1.31134e-07, 15, 0, -6.5)
