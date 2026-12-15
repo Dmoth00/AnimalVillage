@@ -4,6 +4,9 @@ extends Area3D
 @export var sound : AudioStream
 @export var playBefore : bool = false
 @export var timeToWarp = 0.75
+@export var timeToFade = 0.25
+@export var makePlayerFaceBack : bool = false
+@export var skipPlayerAnimation : bool = false
 
 @onready var cam : Node3D
 var p
@@ -11,15 +14,15 @@ var p
 func act(player : CharacterBody3D):
 	p=player
 	#stop the player
-	p.anim.play("CharAnim_Lever",0.5,3)
+	if !skipPlayerAnimation: p.anim.play("CharAnim_Lever",0.25,3)
 	p.state=2
 	p.can_move=false
 	#make them invulnerable
 	p.col.set_deferred("disabled",true)
-	p.vul_timer.start(2.0)
+	p.vul_timer.start(timeToWarp+1.5)
 	#fade out the camera
 	cam=get_tree().get_first_node_in_group("Camera")
-	cam.fade_out(0.25)
+	cam.fade_out(timeToFade)
 	get_node("t").start(timeToWarp)
 	#play noise
 	if playBefore: doorSound()
@@ -35,7 +38,11 @@ func _on_t() -> void:
 		g.add_child(new)
 		get_tree().get_first_node_in_group("Camera").kill_list(new)
 	p.transform.origin=newPosition
+	p.anim.play("CharAnim_Stand")
 	p.can_move=true
+	if makePlayerFaceBack:
+		p.ltgt=Vector3.BACK
+		p.ldir=Vector3.BACK*0.9
 	cam.global_position=p.global_position
 	cam.fade_in(0.5)
 	

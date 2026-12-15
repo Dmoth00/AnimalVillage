@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="Address" format=3 uid="uid://nltc6qhkggdd"]
+
+[ext_resource type="Script" uid="uid://8acllgiyqesk" path="res://Data/address/address_class.gd" id="1_uc10h"]
+
+[resource]
+script = ExtResource("1_uc10h")
+name = "GF"
+player_pos = Vector3(7.5, 0, -4.5)
+map_id = "uid://dnhxjsvw8r042"
+metadata/_custom_type_script = "uid://8acllgiyqesk"

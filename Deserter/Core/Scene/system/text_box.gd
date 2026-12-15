@@ -36,8 +36,7 @@ func _process(delta: float) -> void:
 				refresh()
 				if rec: rec.talking=false
 				player.can_move=true
-				if ract: 
-					print("I ressurect!")
+				if ract:
 					ract.act()
 		
 

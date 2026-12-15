@@ -1,11 +1,10 @@
-[gd_scene format=4 uid="uid://se806ctw63n1"]
+[gd_scene format=4 uid="uid://bdcwdbe37626f"]
 
 [ext_resource type="Texture2D" uid="uid://mwdugr8b5vh3" path="res://Assets/Textures/WallTex01.png" id="1_gr1jq"]
 [ext_resource type="Texture2D" uid="uid://diwquhn4foo6n" path="res://Assets/Textures/TileTex02.png" id="2_nbb4g"]
 [ext_resource type="Texture2D" uid="uid://n7e1i4cp8wi2" path="res://Assets/Textures/GravelTex00.png" id="3_7863b"]
 [ext_resource type="Texture2D" uid="uid://iwdqlwxejsol" path="res://Assets/Textures/BrickTex03.png" id="4_8tmut"]
 [ext_resource type="Environment" uid="uid://cgqr7sbdj8r3m" path="res://Core/Scene/inside_env.tres" id="5_4f57o"]
-[ext_resource type="PackedScene" uid="uid://cxinr3rqbem3j" path="res://Core/Actors/Enemy/spider.tscn" id="5_ck5n0"]
 [ext_resource type="PackedScene" uid="uid://cltkr1bsqgxau" path="res://Core/Actors/NPC/Enviroment/door.tscn" id="6_4aggo"]
 [ext_resource type="Texture2D" uid="uid://cxv8kvqt7cy8b" path="res://Assets/Mesh/Props/potsTex.png" id="6_sk3x3"]
 [ext_resource type="Texture2D" uid="uid://cu8kdj8khvmoq" path="res://Assets/Textures/DoorTex02.png" id="8_4f57o"]
@@ -130,12 +129,6 @@ size = Vector2(1, 2)
 
 [node name="env" type="WorldEnvironment" parent="." unique_id=535635122]
 environment = ExtResource("5_4f57o")
-
-[node name="Spider" parent="." unique_id=2128765651 instance=ExtResource("5_ck5n0")]
-transform = Transform3D(0.73768985, 0, -0.67513967, 0, 1, 0, 0.67513967, 0, 0.73768985, 1.3579936, 0.18779004, -0.58293575)
-
-[node name="Spider2" parent="." unique_id=1192178173 instance=ExtResource("5_ck5n0")]
-transform = Transform3D(0.18455169, 0, 0.98282284, 0, 1, 0, -0.98282284, 0, 0.18455169, -1.6568003, 0.18779004, -0.32740766)
 
 [node name="cols" type="StaticBody3D" parent="." unique_id=2001406790]
 transform = Transform3D(1, 0, 0, 0, 0, -1, 0, 1, 0, 0, 0, 0)

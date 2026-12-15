@@ -14,7 +14,6 @@ var player : CharacterBody3D
 
 func _ready() -> void:
 	refresh()
-	print("I die!")
 	set_process(false)
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
@@ -22,7 +21,6 @@ func _process(delta: float) -> void:
 	match state:
 		#initialization state
 		-1:
-			print("I live!")
 			#freeze player
 			player=get_tree().get_first_node_in_group("Player")
 			player.inputOff=true

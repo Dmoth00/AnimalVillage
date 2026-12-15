@@ -3,7 +3,7 @@
 [ext_resource type="Script" uid="uid://de2bmbxch8nbp" path="res://Core/Actors/NPC/Villagers/villager_talk.gd" id="1_qhi8p"]
 [ext_resource type="AudioStream" uid="uid://d0qv0f8tmw7hp" path="res://Assets/Sounds/VOICE/snd_butcher00.wav" id="2_g53kw"]
 [ext_resource type="PackedScene" uid="uid://f8ye2eaxjsa3" path="res://Assets/Mesh/Enemies/Butcher.blend" id="3_f7xrb"]
-[ext_resource type="Script" uid="uid://daqb2t43ttkve" path="res://Core/Scene/09-elevator/elevator_menu.gd" id="6_g53kw"]
+[ext_resource type="Script" uid="uid://31xg1w2r3d22" path="res://Core/Actors/NPC/Villagers/blood_exchange.gd" id="6_g53kw"]
 [ext_resource type="FontFile" uid="uid://fuwdqvbckrpc" path="res://Assets/System/VCR_Font.ttf" id="6_g4052"]
 [ext_resource type="Script" uid="uid://cttrjog15y3se" path="res://Core/Actors/NPC/Villagers/look_at.gd" id="6_nso8p"]
 [ext_resource type="Texture2D" uid="uid://cxwutjuh7vqk4" path="res://Assets/Textures/WoodEdge00.png" id="7_l024o"]
@@ -92,7 +92,7 @@ shape = SubResource("CapsuleShape3D_8yc4w")
 [node name="mesh" parent="Butcher" unique_id=1393192592 instance=ExtResource("3_f7xrb")]
 transform = Transform3D(-1.0000001, 0, 0, 0, 1, 0, 0, 0, -1.0000001, 0, 0, 0)
 
-[node name="Skeleton3D" parent="Butcher/mesh/ButcherArm" parent_id_path=PackedInt32Array(1393192592, 596772494) index="0" unique_id=1007928944]
+[node name="Skeleton3D" parent="Butcher/mesh/ButcherArm" parent_id_path=PackedInt32Array(1393192592, 155602157) index="0" unique_id=1197552757]
 bones/1/position = Vector3(1.9499511e-07, -0.014267587, -1.2837054)
 bones/1/rotation = Quaternion(0.9999446, 4.5999637e-10, 1.946964e-07, -0.010523902)
 bones/2/rotation = Quaternion(-0.44809043, 7.627139e-09, -9.677239e-08, 0.8939883)
@@ -139,19 +139,19 @@ bones/42/position = Vector3(0.33556628, -0.12314558, 0.00077270647)
 bones/43/position = Vector3(-0.1015772, -0.005248275, -0.20170197)
 bones/44/position = Vector3(-0.025494628, 0.56590307, -0.050624713)
 
-[node name="head" parent="Butcher/mesh/ButcherArm/Skeleton3D" index="0" unique_id=1066129558]
+[node name="head" parent="Butcher/mesh/ButcherArm/Skeleton3D" index="0" unique_id=865285069]
 transform = Transform3D(1, -1.3076829e-09, 2.277057e-07, 2.1002987e-07, -0.3810305, -0.92456245, 8.797187e-08, 0.92456245, -0.3810305, -3.935412e-09, 2.6531913, 0.055359386)
 
-[node name="hand_r" parent="Butcher/mesh/ButcherArm/Skeleton3D" index="1" unique_id=14221706]
+[node name="hand_r" parent="Butcher/mesh/ButcherArm/Skeleton3D" index="1" unique_id=693451063]
 transform = Transform3D(-0.8904862, -0.023275062, 0.45441452, 0.4539127, -0.11476053, 0.88362503, 0.03158246, 0.99312043, 0.11275736, -0.7832867, 1.3954444, 0.48361284)
 
-[node name="hammerMesh" parent="Butcher/mesh/ButcherArm/Skeleton3D/hand_r" index="0" unique_id=1729501189]
+[node name="hammerMesh" parent="Butcher/mesh/ButcherArm/Skeleton3D/hand_r" index="0" unique_id=363957943]
 visible = false
 
-[node name="hand_l" parent="Butcher/mesh/ButcherArm/Skeleton3D" index="2" unique_id=1451856266]
+[node name="hand_l" parent="Butcher/mesh/ButcherArm/Skeleton3D" index="2" unique_id=1317820127]
 transform = Transform3D(-0.9461802, 0.24366096, -0.2130077, -0.3038931, -0.895273, 0.32578394, -0.11131925, 0.37298176, 0.9211364, 0.7642356, 1.2547808, -0.051557302)
 
-[node name="ScissorMesh" parent="Butcher/mesh/ButcherArm/Skeleton3D/hand_l" index="1" unique_id=344853913]
+[node name="ScissorMesh" parent="Butcher/mesh/ButcherArm/Skeleton3D/hand_l" index="1" unique_id=231494986]
 visible = false
 
 [node name="lookAt" type="LookAtModifier3D" parent="Butcher/mesh/ButcherArm/Skeleton3D" index="4" unique_id=189174715]
@@ -172,7 +172,7 @@ secondary_limit_angle = 6.2831855
 secondary_damp_threshold = 1.0
 script = ExtResource("6_nso8p")
 
-[node name="AnimationPlayer" parent="Butcher/mesh" index="1" unique_id=1006606442]
+[node name="AnimationPlayer" parent="Butcher/mesh" index="1" unique_id=1448482223]
 autoplay = &"ButcherStand"
 
 [node name="eyesArea" type="Area3D" parent="Butcher" unique_id=1546438325]

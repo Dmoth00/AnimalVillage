@@ -1700,6 +1700,11 @@ transform = Transform3D(-4.3711225e-08, 0, -1, 0, 1, 0, 1, 0, -4.3711225e-08, -2
 newPosition = Vector3(13.5, 0, 5.5)
 newMap = "uid://dwwfraancbfsu"
 
+[node name="Door02" parent="." unique_id=257495400 instance=ExtResource("4_agpsk")]
+transform = Transform3D(-4.3711225e-08, 0, -1, 0, 1, 0, 1, 0, -4.3711225e-08, -13, 0, -15.5)
+newPosition = Vector3(3.5, 0, 1.5)
+newMap = "uid://c20f5muayu2ip"
+
 [node name="lamp" parent="." unique_id=865691026 instance=ExtResource("5_xowgm")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.5, 1.287, -2)
 
