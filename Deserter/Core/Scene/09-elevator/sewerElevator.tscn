@@ -8,11 +8,11 @@
 [ext_resource type="Texture2D" uid="uid://3m5okrexcbui" path="res://Assets/Textures/LQmetalTex01.png" id="6_e6b56"]
 [ext_resource type="Texture2D" uid="uid://2vmsvgnkrp8t" path="res://Assets/Textures/metalTex00.png" id="7_kfprh"]
 [ext_resource type="PackedScene" uid="uid://1bhffbpyvms6" path="res://Core/Props/iteractibles/one_way_door.tscn" id="8_jv2em"]
+[ext_resource type="Texture2D" uid="uid://c55kfwjawtdl5" path="res://Assets/Textures/DoorTex03.png" id="9_dyxl4"]
 [ext_resource type="PackedScene" uid="uid://ccnbv0sg2u00p" path="res://Core/Scene/09-elevator/elevator.tscn" id="9_jv2em"]
 [ext_resource type="ArrayMesh" uid="uid://dsn3gvm1ktqfe" path="res://Assets/Mesh/Props/saved_mesh/plateMesh.tres" id="10_e6b56"]
 [ext_resource type="Texture2D" uid="uid://05w110jstb0m" path="res://Assets/Textures/metalTex02.png" id="10_k5bck"]
 [ext_resource type="Texture2D" uid="uid://dk86hrcscxwop" path="res://Assets/Textures/ChainlinkTex.png" id="11_dyxl4"]
-[ext_resource type="Texture2D" uid="uid://bu2p50452e62a" path="res://Assets/Textures/DoorTex00b.png" id="11_my4go"]
 [ext_resource type="PackedScene" uid="uid://cltkr1bsqgxau" path="res://Core/Actors/NPC/Enviroment/door.tscn" id="12_my4go"]
 [ext_resource type="Texture2D" uid="uid://vrgompeg0dtq" path="res://Assets/Textures/ChainlinkTex01.png" id="12_ur3qd"]
 [ext_resource type="Texture2D" uid="uid://4624e6oyla7j" path="res://Assets/Textures/posters/MissingTex01.png" id="13_3y6rr"]
@@ -184,8 +184,10 @@ albedo_texture = ExtResource("7_kfprh")
 metallic_specular = 0.0
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_2godj"]
-albedo_texture = ExtResource("11_my4go")
-uv1_scale = Vector3(-1, 1, 1)
+albedo_texture = ExtResource("9_dyxl4")
+metallic_specular = 0.0
+uv1_scale = Vector3(1.15, 1.2, 1)
+uv1_offset = Vector3(-0.075, -0.1, 0)
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_wd7i0"]
 resource_name = "rod"
@@ -320,13 +322,13 @@ skeleton = NodePath("../..")
 surface_material_override/0 = SubResource("StandardMaterial3D_stqdg")
 
 [node name="door00" type="MeshInstance3D" parent="mesh" unique_id=269224755]
-transform = Transform3D(-2.6798077e-08, 0.40556544, -0.8927117, -9.791048e-09, 0.8034405, 0.45062828, 0.5, 3.7469796e-08, -3.9021668e-08, 4.486115, 0.753, 1.5)
+transform = Transform3D(-2.1855694e-08, 0.40578976, -0.8925858, 0, 0.8033272, 0.45087752, 0.5, 1.7737634e-08, -3.9016165e-08, 4.486115, 0.753, 1.5)
 mesh = ExtResource("10_e6b56")
 skeleton = NodePath("")
 surface_material_override/0 = SubResource("StandardMaterial3D_2godj")
 
 [node name="door01" type="MeshInstance3D" parent="mesh" unique_id=1996499947]
-transform = Transform3D(7.0509465e-08, -0.40556544, 0.8927117, -9.791048e-09, 0.8034405, 0.45062828, -0.5, -7.292545e-08, 1.17065e-07, -5.43514, 0.753, 1.5)
+transform = Transform3D(-2.1855694e-08, -0.40578976, 0.8925858, 0, 0.8033272, 0.45087752, -0.5, 1.7737634e-08, -3.9016165e-08, -5.43514, 0.753, 1.5)
 mesh = ExtResource("10_e6b56")
 skeleton = NodePath("")
 surface_material_override/0 = SubResource("StandardMaterial3D_2godj")

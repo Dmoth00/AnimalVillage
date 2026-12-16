@@ -507,6 +507,7 @@ newMap = "uid://cnqovkmyuiyoa"
 
 [node name="collisions" type="StaticBody3D" parent="." unique_id=1283955008]
 transform = Transform3D(1, 0, 0, 0, 0, -1, 0, 1, 0, 3, 0, 0)
+visible = false
 
 [node name="room" type="CollisionShape3D" parent="collisions" unique_id=1315324340]
 shape = SubResource("ConcavePolygonShape3D_cx2le")

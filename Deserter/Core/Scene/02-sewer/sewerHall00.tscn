@@ -29,6 +29,7 @@
 [ext_resource type="ArrayMesh" uid="uid://dsn3gvm1ktqfe" path="res://Assets/Mesh/Props/saved_mesh/plateMesh.tres" id="22_f1o1g"]
 [ext_resource type="AudioStream" uid="uid://boq5qiay7jonv" path="res://Assets/Sounds/SFX/snd_ladder00a.wav" id="22_kghly"]
 [ext_resource type="Texture2D" uid="uid://bu2p50452e62a" path="res://Assets/Textures/DoorTex00b.png" id="23_g78qa"]
+[ext_resource type="Texture2D" uid="uid://c55kfwjawtdl5" path="res://Assets/Textures/DoorTex03.png" id="25_8mhkw"]
 [ext_resource type="Texture2D" uid="uid://dt3h4p5opb22t" path="res://Assets/Textures/LQsignTex00.png" id="25_cp8mu"]
 [ext_resource type="PackedScene" uid="uid://c507kkemfblh5" path="res://Core/Actors/PickUps/item_bullets3.tscn" id="27_puxc7"]
 
@@ -1037,6 +1038,12 @@ uv1_offset = Vector3(0.035, 0.15, 0)
 albedo_texture = ExtResource("23_g78qa")
 uv1_scale = Vector3(-1, 1, 1)
 
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_isjd1"]
+albedo_texture = ExtResource("25_8mhkw")
+metallic_specular = 0.0
+uv1_scale = Vector3(1.15, 1.2, 1)
+uv1_offset = Vector3(-0.075, -0.1, 0)
+
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_m0fon"]
 cull_mode = 2
 albedo_texture = ExtResource("25_cp8mu")
@@ -1652,7 +1659,7 @@ surface_material_override/0 = SubResource("StandardMaterial3D_g7xt4")
 transform = Transform3D(-1.6913312e-08, -0.40556544, 0.8927117, -9.791049e-09, 0.8034405, 0.45062828, -0.5, -2.0141409e-09, -3.9021668e-08, -13.468, 0.753, -15.5)
 mesh = ExtResource("22_f1o1g")
 skeleton = NodePath("")
-surface_material_override/0 = SubResource("StandardMaterial3D_g7xt4")
+surface_material_override/0 = SubResource("StandardMaterial3D_isjd1")
 
 [node name="wall" type="MeshInstance3D" parent="mesh" unique_id=1794337469]
 transform = Transform3D(-8.742278e-08, 0, -2.5, 0, 1, 0, 2, 0, -1.09278474e-07, -2.728809, 1, -5)
