@@ -1,73 +1,77 @@
 [gd_scene format=4 uid="uid://dm7usxkrodt3x"]
 
-[ext_resource type="Texture2D" uid="uid://b6140nigs3ckp" path="res://Assets/Textures/LQgrateTex00.png" id="1_ke0dv"]
-[ext_resource type="Script" uid="uid://ohpparc5gsnw" path="res://Core/Scene/00-town/townOutside/day_night_switch.gd" id="1_nh2bb"]
-[ext_resource type="AudioStream" uid="uid://b6578jps62lfy" path="res://Assets/Sounds/BGM/bgm_closedspace2.wav" id="2_ksh3w"]
-[ext_resource type="Texture2D" uid="uid://mwdugr8b5vh3" path="res://Assets/Textures/WallTex01.png" id="3_2yq1p"]
-[ext_resource type="Texture2D" uid="uid://iwdqlwxejsol" path="res://Assets/Textures/BrickTex03.png" id="5_af4th"]
-[ext_resource type="Texture2D" uid="uid://belp7cfl0iypv" path="res://Assets/Textures/WoodTex01b.png" id="6_pf5nq"]
-[ext_resource type="Texture2D" uid="uid://igabhdlmnegf" path="res://Assets/Textures/WallTex00.png" id="7_f2ifq"]
-[ext_resource type="Texture2D" uid="uid://bva7nhr03w777" path="res://Assets/Textures/StairsTex01.png" id="9_k3r3x"]
-[ext_resource type="Texture2D" uid="uid://t13s3neg8kfe" path="res://Assets/Textures/TileTex01.png" id="10_eg4qn"]
-[ext_resource type="Texture2D" uid="uid://obk7w30txwnp" path="res://Assets/Mesh/Props/ToiletTex00.png" id="12_0nffo"]
-[ext_resource type="Texture2D" uid="uid://de6tke0h16tf0" path="res://Assets/Sprites/BloodAnim/bloodstain01.png" id="12_w17ak"]
-[ext_resource type="Texture2D" uid="uid://bgin35yteec1w" path="res://Assets/Sprites/BloodAnim/bloodstain01orm.png" id="13_0betl"]
-[ext_resource type="Texture2D" uid="uid://q6uej0bvisg8" path="res://Assets/Mesh/Props/SinkTex00.png" id="13_2ytbt"]
-[ext_resource type="Texture2D" uid="uid://dsr8jbjr53f61" path="res://Assets/Textures/RoughTex03.png" id="14_8f0rn"]
-[ext_resource type="Environment" uid="uid://cgqr7sbdj8r3m" path="res://Core/Scene/inside_env.tres" id="16_wb638"]
-[ext_resource type="PackedScene" uid="uid://cltkr1bsqgxau" path="res://Core/Actors/NPC/Enviroment/door.tscn" id="18_543sv"]
-[ext_resource type="Texture2D" uid="uid://cu8kdj8khvmoq" path="res://Assets/Textures/DoorTex02.png" id="19_d0wf8"]
-[ext_resource type="Texture2D" uid="uid://2vmsvgnkrp8t" path="res://Assets/Textures/metalTex00.png" id="19_y50mo"]
-[ext_resource type="Texture2D" uid="uid://ct7btdrw0xqq5" path="res://Assets/Textures/mattressTex00.png" id="20_in5y5"]
-[ext_resource type="Texture2D" uid="uid://ba7vdqj4xscaf" path="res://Assets/Mesh/Props/pillowTex.png" id="21_oexgy"]
-[ext_resource type="Texture2D" uid="uid://cp6kpt0ess18i" path="res://Assets/Textures/BedsheetTex.png" id="22_urcsk"]
-[ext_resource type="Texture2D" uid="uid://cj0t6h3b1divo" path="res://Assets/Textures/WoodTex02.png" id="23_in5y5"]
-[ext_resource type="Texture2D" uid="uid://6er2k5vaish5" path="res://Assets/Mesh/Props/hangerTex.png" id="24_c0x1m"]
-[ext_resource type="PackedScene" uid="uid://cysnj64n7hlau" path="res://Core/Props/general/prop_desk.tscn" id="24_oexgy"]
-[ext_resource type="Texture2D" uid="uid://bxnl1aap6y1xf" path="res://Assets/Textures/SheetTex.png" id="25_cuey7"]
-[ext_resource type="Texture2D" uid="uid://buktnrpn4ppxd" path="res://Assets/Textures/WoodSignTex00.png" id="25_urcsk"]
-[ext_resource type="Texture2D" uid="uid://cxwutjuh7vqk4" path="res://Assets/Textures/WoodEdge00.png" id="26_urcsk"]
-[ext_resource type="Texture2D" uid="uid://c80rk8ipqvfnj" path="res://Assets/Textures/posters/photo00.png" id="27_ksh3w"]
-[ext_resource type="Texture2D" uid="uid://dxyx2q837h0no" path="res://Assets/Textures/WindowTex02.png" id="27_mphxj"]
-[ext_resource type="Texture2D" uid="uid://dcb2n4letnj2m" path="res://Assets/Textures/WindowTex02Emission.png" id="28_usm4k"]
-[ext_resource type="Texture2D" uid="uid://wtat04abkrxo" path="res://Assets/Textures/DoorTex01.png" id="29_mphxj"]
-[ext_resource type="Texture2D" uid="uid://l3e33832jpoh" path="res://Assets/Mesh/Props/CalendarTex.png" id="30_usm4k"]
-[ext_resource type="Texture2D" uid="uid://crjgyq5g41hdl" path="res://Assets/Textures/WindowTex01.png" id="33_ocsws"]
-[ext_resource type="Script" uid="uid://dsm7y8cry1qho" path="res://Core/Props/iteractibles/calendar.gd" id="33_vo1lt"]
-[ext_resource type="Texture2D" uid="uid://183fqi88g8qo" path="res://Assets/Textures/posters/newspaperTex00.png" id="35_1j0c8"]
-[ext_resource type="Texture2D" uid="uid://vjr441un7klu" path="res://Assets/Textures/WindowTex01Emission.png" id="35_543sv"]
-[ext_resource type="PackedScene" uid="uid://elwmhd4pgmwf" path="res://Core/Actors/NPC/Villagers/spend_time.tscn" id="36_7pno4"]
-[ext_resource type="Script" uid="uid://de2bmbxch8nbp" path="res://Core/Actors/NPC/Villagers/villager_talk.gd" id="37_nh2bb"]
-[ext_resource type="Script" uid="uid://bk6ix1wdepn2" path="res://Core/Actors/NPC/Villagers/bed_time.gd" id="38_xq8q2"]
+[ext_resource type="Script" uid="uid://ohpparc5gsnw" path="res://Core/Scene/00-town/townOutside/day_night_switch.gd" id="1_3htua"]
+[ext_resource type="AudioStream" uid="uid://b6578jps62lfy" path="res://Assets/Sounds/BGM/bgm_closedspace2.wav" id="2_chmbu"]
+[ext_resource type="Environment" uid="uid://cgqr7sbdj8r3m" path="res://Core/Scene/inside_env.tres" id="3_6xgrs"]
+[ext_resource type="PackedScene" uid="uid://cltkr1bsqgxau" path="res://Core/Actors/NPC/Enviroment/door.tscn" id="4_853rv"]
+[ext_resource type="Script" uid="uid://dsm7y8cry1qho" path="res://Core/Props/iteractibles/calendar.gd" id="5_85dot"]
+[ext_resource type="Texture2D" uid="uid://iwdqlwxejsol" path="res://Assets/Textures/BrickTex03.png" id="6_ixn8l"]
+[ext_resource type="Texture2D" uid="uid://belp7cfl0iypv" path="res://Assets/Textures/WoodTex01b.png" id="7_ncdo3"]
+[ext_resource type="Texture2D" uid="uid://igabhdlmnegf" path="res://Assets/Textures/WallTex00.png" id="8_ui7qh"]
+[ext_resource type="Texture2D" uid="uid://b6140nigs3ckp" path="res://Assets/Textures/LQgrateTex00.png" id="9_7te2y"]
+[ext_resource type="Texture2D" uid="uid://bva7nhr03w777" path="res://Assets/Textures/StairsTex01.png" id="10_5ja4c"]
+[ext_resource type="Texture2D" uid="uid://t13s3neg8kfe" path="res://Assets/Textures/TileTex01.png" id="11_ou1bi"]
+[ext_resource type="Texture2D" uid="uid://mwdugr8b5vh3" path="res://Assets/Textures/WallTex01.png" id="12_wbrf3"]
+[ext_resource type="Texture2D" uid="uid://obk7w30txwnp" path="res://Assets/Mesh/Props/ToiletTex00.png" id="13_mrqj7"]
+[ext_resource type="Texture2D" uid="uid://de6tke0h16tf0" path="res://Assets/Sprites/BloodAnim/bloodstain01.png" id="14_d17rh"]
+[ext_resource type="Texture2D" uid="uid://bgin35yteec1w" path="res://Assets/Sprites/BloodAnim/bloodstain01orm.png" id="15_j4to1"]
+[ext_resource type="Texture2D" uid="uid://q6uej0bvisg8" path="res://Assets/Mesh/Props/SinkTex00.png" id="16_1k0bs"]
+[ext_resource type="Texture2D" uid="uid://dsr8jbjr53f61" path="res://Assets/Textures/RoughTex03.png" id="17_pih61"]
+[ext_resource type="Texture2D" uid="uid://cu8kdj8khvmoq" path="res://Assets/Textures/DoorTex02.png" id="18_4v7l5"]
+[ext_resource type="Texture2D" uid="uid://ct7btdrw0xqq5" path="res://Assets/Textures/mattressTex00.png" id="19_dxe82"]
+[ext_resource type="Texture2D" uid="uid://ba7vdqj4xscaf" path="res://Assets/Mesh/Props/pillowTex.png" id="20_jlibp"]
+[ext_resource type="Texture2D" uid="uid://2vmsvgnkrp8t" path="res://Assets/Textures/metalTex00.png" id="21_0qu56"]
+[ext_resource type="Texture2D" uid="uid://cp6kpt0ess18i" path="res://Assets/Textures/BedsheetTex.png" id="22_ycgsk"]
+[ext_resource type="Texture2D" uid="uid://cj0t6h3b1divo" path="res://Assets/Textures/WoodTex02.png" id="23_skjhm"]
+[ext_resource type="Texture2D" uid="uid://l3e33832jpoh" path="res://Assets/Mesh/Props/CalendarTex.png" id="24_5ubg1"]
+[ext_resource type="Texture2D" uid="uid://6er2k5vaish5" path="res://Assets/Mesh/Props/hangerTex.png" id="25_bxt1q"]
+[ext_resource type="Texture2D" uid="uid://bxnl1aap6y1xf" path="res://Assets/Textures/SheetTex.png" id="26_01o1k"]
+[ext_resource type="PackedScene" uid="uid://cysnj64n7hlau" path="res://Core/Props/general/prop_desk.tscn" id="27_5rkio"]
+[ext_resource type="Texture2D" uid="uid://buktnrpn4ppxd" path="res://Assets/Textures/WoodSignTex00.png" id="28_kwbas"]
+[ext_resource type="Texture2D" uid="uid://cxwutjuh7vqk4" path="res://Assets/Textures/WoodEdge00.png" id="29_kyy4m"]
+[ext_resource type="Texture2D" uid="uid://c80rk8ipqvfnj" path="res://Assets/Textures/posters/photo00.png" id="30_wync7"]
+[ext_resource type="Texture2D" uid="uid://dxyx2q837h0no" path="res://Assets/Textures/WindowTex02.png" id="31_bjsvv"]
+[ext_resource type="Texture2D" uid="uid://dcb2n4letnj2m" path="res://Assets/Textures/WindowTex02Emission.png" id="32_ne4v7"]
+[ext_resource type="Texture2D" uid="uid://crjgyq5g41hdl" path="res://Assets/Textures/WindowTex01.png" id="33_42266"]
+[ext_resource type="Texture2D" uid="uid://wtat04abkrxo" path="res://Assets/Textures/DoorTex01.png" id="34_xko6i"]
+[ext_resource type="Texture2D" uid="uid://183fqi88g8qo" path="res://Assets/Textures/posters/newspaperTex00.png" id="35_5cinm"]
+[ext_resource type="Texture2D" uid="uid://vjr441un7klu" path="res://Assets/Textures/WindowTex01Emission.png" id="36_g6vr4"]
+[ext_resource type="Script" uid="uid://de2bmbxch8nbp" path="res://Core/Actors/NPC/Villagers/villager_talk.gd" id="37_t6itg"]
+[ext_resource type="PackedScene" uid="uid://elwmhd4pgmwf" path="res://Core/Actors/NPC/Villagers/spend_time.tscn" id="38_1jphe"]
+[ext_resource type="Script" uid="uid://bk6ix1wdepn2" path="res://Core/Actors/NPC/Villagers/bed_time.gd" id="39_siqqc"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_1j0c8"]
+radius = 0.45117188
+height = 1.729248
 
 [sub_resource type="CylinderShape3D" id="CylinderShape3D_0r147"]
 height = 1.03426
 radius = 0.22070313
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_m5uvf"]
-albedo_texture = ExtResource("5_af4th")
+albedo_texture = ExtResource("6_ixn8l")
 metallic_specular = 0.0
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_51wmq"]
-albedo_texture = ExtResource("6_pf5nq")
+albedo_texture = ExtResource("7_ncdo3")
 metallic_specular = 0.0
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_7pno4"]
-albedo_texture = ExtResource("7_f2ifq")
+albedo_texture = ExtResource("8_ui7qh")
 metallic_specular = 0.0
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_nh2bb"]
-albedo_texture = ExtResource("1_ke0dv")
+albedo_texture = ExtResource("9_7te2y")
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_1j0c8"]
-albedo_texture = ExtResource("9_k3r3x")
+albedo_texture = ExtResource("10_5ja4c")
 metallic_specular = 0.0
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_xq8q2"]
-albedo_texture = ExtResource("10_eg4qn")
+albedo_texture = ExtResource("11_ou1bi")
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_erefa"]
-albedo_texture = ExtResource("3_2yq1p")
+albedo_texture = ExtResource("12_wbrf3")
 metallic_specular = 0.0
 
 [sub_resource type="ArrayMesh" id="ArrayMesh_x0tgw"]
@@ -237,7 +241,7 @@ shadow_mesh = SubResource("ArrayMesh_x0tgw")
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_88a7n"]
 resource_name = "MatToilet"
 cull_mode = 2
-albedo_texture = ExtResource("12_0nffo")
+albedo_texture = ExtResource("13_mrqj7")
 roughness = 0.5
 
 [sub_resource type="ArrayMesh" id="ArrayMesh_2bvxs"]
@@ -277,7 +281,7 @@ shadow_mesh = SubResource("ArrayMesh_2bvxs")
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_7db8j"]
 resource_name = "MatSink"
 cull_mode = 2
-albedo_texture = ExtResource("13_2ytbt")
+albedo_texture = ExtResource("16_1k0bs")
 roughness = 0.5
 
 [sub_resource type="ArrayMesh" id="ArrayMesh_qma3f"]
@@ -316,7 +320,7 @@ shadow_mesh = SubResource("ArrayMesh_qma3f")
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_bhqxm"]
 cull_mode = 1
-albedo_texture = ExtResource("14_8f0rn")
+albedo_texture = ExtResource("17_pih61")
 metallic = 0.5
 metallic_specular = 1.0
 roughness = 0.39
@@ -328,7 +332,7 @@ flip_faces = true
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_6ekix"]
 resource_name = "MatSink"
 cull_mode = 2
-albedo_texture = ExtResource("13_2ytbt")
+albedo_texture = ExtResource("16_1k0bs")
 roughness = 0.5
 
 [sub_resource type="ArrayMesh" id="ArrayMesh_q8jdl"]
@@ -365,18 +369,10 @@ _surfaces = [{
 blend_shape_mode = 0
 shadow_mesh = SubResource("ArrayMesh_q8jdl")
 
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_imlu4"]
-albedo_texture = ExtResource("19_d0wf8")
-
-[sub_resource type="QuadMesh" id="QuadMesh_if7jo"]
-material = SubResource("StandardMaterial3D_imlu4")
-flip_faces = true
-size = Vector2(1, 2)
-
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_2jxaf"]
 resource_name = "MatressMat"
 cull_mode = 2
-albedo_texture = ExtResource("20_in5y5")
+albedo_texture = ExtResource("19_dxe82")
 roughness = 0.5
 
 [sub_resource type="ArrayMesh" id="ArrayMesh_e6u4s"]
@@ -416,7 +412,7 @@ shadow_mesh = SubResource("ArrayMesh_e6u4s")
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_8ei53"]
 resource_name = "PillowMat"
 cull_mode = 2
-albedo_texture = ExtResource("21_oexgy")
+albedo_texture = ExtResource("20_jlibp")
 roughness = 0.5
 
 [sub_resource type="ArrayMesh" id="ArrayMesh_2an8u"]
@@ -455,22 +451,22 @@ shadow_mesh = SubResource("ArrayMesh_2an8u")
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_e6j5m"]
 resource_name = "BarrelMat"
-albedo_texture = ExtResource("19_y50mo")
+albedo_texture = ExtResource("21_0qu56")
 roughness = 0.5
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_qt3dj"]
 resource_name = "MatressMat"
-albedo_texture = ExtResource("20_in5y5")
+albedo_texture = ExtResource("19_dxe82")
 roughness = 0.5
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_30r08"]
 resource_name = "PillowMat"
-albedo_texture = ExtResource("21_oexgy")
+albedo_texture = ExtResource("20_jlibp")
 roughness = 0.5
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_u3edp"]
 resource_name = "BedsheetsMat"
-albedo_texture = ExtResource("22_urcsk")
+albedo_texture = ExtResource("22_ycgsk")
 roughness = 0.5
 
 [sub_resource type="ArrayMesh" id="ArrayMesh_hsnmv"]
@@ -578,7 +574,7 @@ shadow_mesh = SubResource("ArrayMesh_hsnmv")
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_mhrph"]
 resource_name = "WoodMat"
 cull_mode = 2
-albedo_texture = ExtResource("23_in5y5")
+albedo_texture = ExtResource("23_skjhm")
 
 [sub_resource type="ArrayMesh" id="ArrayMesh_it42q"]
 _surfaces = [{
@@ -633,7 +629,7 @@ shadow_mesh = SubResource("ArrayMesh_it42q")
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_5v0tn"]
 resource_name = "Calendar"
 cull_mode = 2
-albedo_texture = ExtResource("30_usm4k")
+albedo_texture = ExtResource("24_5ubg1")
 roughness = 0.5
 
 [sub_resource type="ArrayMesh" id="ArrayMesh_onsy7"]
@@ -673,13 +669,13 @@ shadow_mesh = SubResource("ArrayMesh_onsy7")
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_vo1lt"]
 resource_name = "Calendar"
 cull_mode = 2
-albedo_texture = ExtResource("30_usm4k")
+albedo_texture = ExtResource("24_5ubg1")
 metallic_specular = 0.0
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_0vhnq"]
 resource_name = "WoodMat"
 cull_mode = 2
-albedo_texture = ExtResource("23_in5y5")
+albedo_texture = ExtResource("23_skjhm")
 
 [sub_resource type="ArrayMesh" id="ArrayMesh_fyj04"]
 _surfaces = [{
@@ -720,7 +716,7 @@ transparency = 2
 alpha_scissor_threshold = 0.5
 alpha_antialiasing_mode = 0
 cull_mode = 2
-albedo_texture = ExtResource("24_c0x1m")
+albedo_texture = ExtResource("25_bxt1q")
 metallic_specular = 0.0
 
 [sub_resource type="QuadMesh" id="QuadMesh_543sv"]
@@ -730,7 +726,7 @@ orientation = 0
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_543sv"]
 albedo_color = Color(0.4683333, 1, 0.42000002, 1)
-albedo_texture = ExtResource("25_cuey7")
+albedo_texture = ExtResource("26_01o1k")
 uv1_scale = Vector3(3, 2, 1)
 texture_filter = 2
 
@@ -775,7 +771,7 @@ shadow_mesh = SubResource("ArrayMesh_d0wf8")
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_7q8kq"]
 resource_name = "Material"
 cull_mode = 2
-albedo_texture = ExtResource("25_urcsk")
+albedo_texture = ExtResource("28_kwbas")
 roughness = 0.5
 
 [sub_resource type="ArrayMesh" id="ArrayMesh_j6xoi"]
@@ -815,14 +811,14 @@ shadow_mesh = SubResource("ArrayMesh_j6xoi")
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_lign4"]
 resource_name = "MatFrame"
 cull_mode = 2
-albedo_texture = ExtResource("26_urcsk")
+albedo_texture = ExtResource("29_kyy4m")
 metallic_specular = 0.0
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_oqiam"]
 resource_name = "Material"
 cull_mode = 2
 specular_mode = 1
-albedo_texture = ExtResource("25_urcsk")
+albedo_texture = ExtResource("28_kwbas")
 metallic_specular = 0.0
 
 [sub_resource type="ArrayMesh" id="ArrayMesh_cdchy"]
@@ -880,15 +876,15 @@ blend_shape_mode = 0
 shadow_mesh = SubResource("ArrayMesh_cdchy")
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_c0x1m"]
-albedo_texture = ExtResource("27_ksh3w")
+albedo_texture = ExtResource("30_wync7")
 uv1_scale = Vector3(0.4, 0.7, 0.7)
 uv1_offset = Vector3(0.295, 0.26, 0)
 texture_filter = 0
 texture_repeat = false
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_cuey7"]
-albedo_texture = ExtResource("27_mphxj")
-emission_texture = ExtResource("28_usm4k")
+albedo_texture = ExtResource("31_bjsvv")
+emission_texture = ExtResource("32_ne4v7")
 
 [sub_resource type="QuadMesh" id="QuadMesh_vo1lt"]
 material = SubResource("StandardMaterial3D_cuey7")
@@ -896,8 +892,8 @@ flip_faces = true
 size = Vector2(2, 1)
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_d0wf8"]
-albedo_texture = ExtResource("33_ocsws")
-emission_texture = ExtResource("28_usm4k")
+albedo_texture = ExtResource("33_42266")
+emission_texture = ExtResource("32_ne4v7")
 uv1_scale = Vector3(2, 1, 1)
 
 [sub_resource type="QuadMesh" id="QuadMesh_7fg86"]
@@ -908,7 +904,7 @@ size = Vector2(2, 0.6)
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_71ofc"]
 resource_name = "Material"
 cull_mode = 2
-albedo_texture = ExtResource("23_in5y5")
+albedo_texture = ExtResource("23_skjhm")
 
 [sub_resource type="ArrayMesh" id="ArrayMesh_lr7es"]
 _surfaces = [{
@@ -944,8 +940,16 @@ _surfaces = [{
 blend_shape_mode = 0
 shadow_mesh = SubResource("ArrayMesh_lr7es")
 
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_imlu4"]
+albedo_texture = ExtResource("18_4v7l5")
+
+[sub_resource type="QuadMesh" id="QuadMesh_if7jo"]
+material = SubResource("StandardMaterial3D_imlu4")
+flip_faces = true
+size = Vector2(1, 2)
+
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_ptgr5"]
-albedo_texture = ExtResource("29_mphxj")
+albedo_texture = ExtResource("34_xko6i")
 
 [sub_resource type="QuadMesh" id="QuadMesh_usm4k"]
 material = SubResource("StandardMaterial3D_ptgr5")
@@ -956,7 +960,7 @@ size = Vector2(1, 2)
 resource_name = "Material"
 cull_mode = 2
 albedo_color = Color(0.83, 0.5976, 0.5976, 1)
-albedo_texture = ExtResource("35_1j0c8")
+albedo_texture = ExtResource("35_5cinm")
 roughness = 0.5
 
 [sub_resource type="ArrayMesh" id="ArrayMesh_ik4pp"]
@@ -995,7 +999,7 @@ shadow_mesh = SubResource("ArrayMesh_ik4pp")
 resource_name = "Material"
 cull_mode = 2
 albedo_color = Color(0.7, 0.64236665, 0.518, 1)
-albedo_texture = ExtResource("35_1j0c8")
+albedo_texture = ExtResource("35_5cinm")
 metallic_specular = 0.0
 
 [sub_resource type="ConcavePolygonShape3D" id="ConcavePolygonShape3D_23r1d"]
@@ -1026,7 +1030,7 @@ disable_ambient_light = true
 disable_fog = true
 disable_specular_occlusion = true
 albedo_color = Color(0.9766667, 1, 0.9, 1)
-albedo_texture = ExtResource("28_usm4k")
+albedo_texture = ExtResource("32_ne4v7")
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_e6u4s"]
 transparency = 1
@@ -1037,40 +1041,73 @@ disable_ambient_light = true
 disable_fog = true
 disable_specular_occlusion = true
 albedo_color = Color(0.9766667, 1, 0.9, 1)
-albedo_texture = ExtResource("35_543sv")
+albedo_texture = ExtResource("36_g6vr4")
 uv1_scale = Vector3(2, 1, 1)
 
-[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_1j0c8"]
-radius = 0.45117188
-height = 1.729248
-
 [node name="CommonHouse" type="Node3D" unique_id=1940296731]
-script = ExtResource("1_nh2bb")
+script = ExtResource("1_3htua")
 
 [node name="BGM" type="AudioStreamPlayer" parent="." unique_id=1475424259]
-stream = ExtResource("2_ksh3w")
+stream = ExtResource("2_chmbu")
 pitch_scale = 0.5
 autoplay = true
 
 [node name="Env" type="WorldEnvironment" parent="." unique_id=1349424092]
-environment = ExtResource("16_wb638")
+environment = ExtResource("3_6xgrs")
 
-[node name="Door" parent="." unique_id=939250942 instance=ExtResource("18_543sv")]
+[node name="Door00" parent="." unique_id=939250942 instance=ExtResource("4_853rv")]
 transform = Transform3D(1, 0, 1.06581e-14, 0, 1, 0, -1.06581e-14, 0, 1, -1.5, 0, 2)
 newPosition = Vector3(13.8, -0.5, -101.5)
 newMap = "uid://cnqovkmyuiyoa"
 
-[node name="Door2" parent="." unique_id=444387764 instance=ExtResource("18_543sv")]
+[node name="Door01" parent="." unique_id=444387764 instance=ExtResource("4_853rv")]
 transform = Transform3D(-4.37114e-08, 0, 1, 0, 1, 0, -1, 0, -4.37114e-08, -5, 2, -7.5)
-newPosition = Vector3(-15.5, 0, 5.5)
-newMap = "uid://devcj660ww73a"
+newPosition = Vector3(-6.5, 0, 3)
+newMap = "uid://bqtbwg7olmy5v"
+
+[node name="Bed" type="Area3D" parent="." unique_id=107790188 node_paths=PackedStringArray("react") groups=["Act"]]
+transform = Transform3D(0.99999994, 0, 0, 0, 1, 0, 0, 0, 0.99999994, -1.154829, 0, -6.768469)
+collision_layer = 8
+collision_mask = 0
+script = ExtResource("37_t6itg")
+texts = Array[String](["It seems this is your bed now."])
+turnToLook = false
+react = NodePath("SpendTime")
+
+[node name="col" type="CollisionShape3D" parent="Bed" unique_id=1219251765]
+transform = Transform3D(0.9999999, 0, 0, 0, 1, 0, 0, 0, 0.9999999, 0, 0.864624, 0.23330593)
+shape = SubResource("CapsuleShape3D_1j0c8")
+
+[node name="snd" type="AudioStreamPlayer3D" parent="Bed" unique_id=668426033]
+volume_db = -8.0
+max_db = 0.0
+pitch_scale = 1.5
+
+[node name="SpendTime" parent="Bed" unique_id=1722464194 node_paths=PackedStringArray("choice01Call") instance=ExtResource("38_1jphe")]
+follow_viewport_enabled = true
+question = "Sleep here? (Items and enemies will return)"
+choice01Call = NodePath("../BedTime")
+
+[node name="BedTime" type="Node3D" parent="Bed" unique_id=1778383498 node_paths=PackedStringArray("dayChanger")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, -1.1870613, 0.8, -6.768469)
+top_level = true
+script = ExtResource("39_siqqc")
+dayChanger = NodePath("../..")
+
+[node name="midpoint" type="Node3D" parent="Bed/BedTime" unique_id=968148270]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -0.48, 0.8, -6.5)
+top_level = true
+
+[node name="newpoint" type="Node3D" parent="Bed/BedTime" unique_id=1292222714]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0.15, 0, -6.5)
+top_level = true
 
 [node name="calendar" type="Area3D" parent="." unique_id=1198047267 groups=["Act"]]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.12, 0, -8.035982)
 collision_layer = 8
 collision_mask = 0
 monitoring = false
-script = ExtResource("33_vo1lt")
+script = ExtResource("5_85dot")
 
 [node name="col" type="CollisionShape3D" parent="calendar" unique_id=689616555]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.509007, 0.4624896)
@@ -1093,8 +1130,8 @@ skeleton = NodePath("")
 transform = Transform3D(0.00326378, 1.5793866e-10, 0.9999951, 0.3807457, 0.924679, -0.0012426765, -0.9246744, 0.38074774, 0.0030179487, 0.02260685, 0.27000225, 0.5838795)
 layers = 33
 size = Vector3(0.4091773, 0.7251743, 0.4208509)
-texture_albedo = ExtResource("12_w17ak")
-texture_orm = ExtResource("13_0betl")
+texture_albedo = ExtResource("14_d17rh")
+texture_orm = ExtResource("15_j4to1")
 emission_energy = 0.0
 modulate = Color(0.62, 0, 0, 1)
 albedo_mix = 0.96
@@ -1118,11 +1155,6 @@ skeleton = NodePath("")
 transform = Transform3D(-4.37114e-08, 0, 1, 0, 1, 0, -1, 0, -4.37114e-08, -11.4891, 0, 0.525598)
 mesh = SubResource("ArrayMesh_y50mo")
 skeleton = NodePath("")
-
-[node name="door" type="MeshInstance3D" parent="meshes" unique_id=1995573732]
-transform = Transform3D(1, 4.7722603e-15, 9.529983e-15, 0, 0.894154, -0.447759, -1.06581e-14, 0.447759, 0.894154, -1.5, 0.91602, 2.440853)
-mesh = SubResource("QuadMesh_if7jo")
-skeleton = NodePath("../../Door")
 
 [node name="bedMesh" type="Node3D" parent="meshes" unique_id=604715765]
 transform = Transform3D(0.7, 0, 0, 0, 0.7, 0, 0, 0, 0.7, 6.8159447, -0.36876464, -6.87386)
@@ -1198,7 +1230,7 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9.832521, 0, -7.6027594)
 mesh = SubResource("ArrayMesh_543sv")
 skeleton = NodePath("")
 
-[node name="desk" parent="meshes" unique_id=796083523 instance=ExtResource("24_oexgy")]
+[node name="desk" parent="meshes" unique_id=796083523 instance=ExtResource("27_5rkio")]
 transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 2.2823372, 0, -5.480605)
 
 [node name="tableMesh" parent="meshes/desk" index="2" unique_id=1935693948]
@@ -1243,10 +1275,15 @@ transform = Transform3D(-1.8160808e-08, 0.06281339, -1.4986842, -0.9991231, -0.0
 mesh = SubResource("ArrayMesh_vgv1n")
 skeleton = NodePath("")
 
-[node name="door2" type="MeshInstance3D" parent="meshes" unique_id=132983186]
+[node name="door00" type="MeshInstance3D" parent="meshes" unique_id=1995573732]
+transform = Transform3D(1, 4.7722603e-15, 9.529983e-15, 0, 0.894154, -0.447759, -1.06581e-14, 0.447759, 0.894154, -1.5, 0.91602, 2.440853)
+mesh = SubResource("QuadMesh_if7jo")
+skeleton = NodePath("../../Door00")
+
+[node name="door01" type="MeshInstance3D" parent="meshes" unique_id=132983186]
 transform = Transform3D(-4.37114e-08, 0.447759, 0.894154, 0, 0.894154, -0.447759, -1, -1.9572173e-08, -3.908472e-08, -4.559147, 2.91602, -7.5)
 mesh = SubResource("QuadMesh_usm4k")
-skeleton = NodePath("../../Door2")
+skeleton = NodePath("../../Door01")
 
 [node name="pile01" type="MeshInstance3D" parent="meshes" unique_id=1487662741]
 transform = Transform3D(-0.3479989, 0, -0.74249345, 0, 0.81999993, 0, 0.74249345, 0, -0.3479989, 8.28632, 0.01, -6.0434203)
@@ -1307,7 +1344,7 @@ omni_range = 8.0
 omni_attenuation = 1.8
 
 [node name="daylight2" type="OmniLight3D" parent="Day" unique_id=1428178971]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.5570903, 1.3413225, 1.4200335)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.6071076, 1.3413225, 1.4200335)
 light_indirect_energy = 0.0
 omni_range = 8.0
 omni_attenuation = 1.8
@@ -1350,42 +1387,5 @@ surface_material_override/0 = SubResource("StandardMaterial3D_e6u4s")
 transform = Transform3D(-1, 3.914434e-08, 7.816945e-08, 1.7763567e-15, 0.89415425, -0.44775906, -8.742278e-08, -0.44775906, -0.89415425, 6.6970644, 1.5623903, -8.760606)
 mesh = SubResource("QuadMesh_7fg86")
 surface_material_override/0 = SubResource("StandardMaterial3D_e6u4s")
-
-[node name="Bed" type="Area3D" parent="." unique_id=107790188 node_paths=PackedStringArray("react") groups=["Act"]]
-transform = Transform3D(0.99999994, 0, 0, 0, 1, 0, 0, 0, 0.99999994, -1.154829, 0, -6.768469)
-collision_layer = 8
-collision_mask = 0
-script = ExtResource("37_nh2bb")
-texts = Array[String](["It seems this is your bed now."])
-turnToLook = false
-react = NodePath("SpendTime")
-
-[node name="col" type="CollisionShape3D" parent="Bed" unique_id=1219251765]
-transform = Transform3D(0.9999999, 0, 0, 0, 1, 0, 0, 0, 0.9999999, 0, 0.864624, 0.23330593)
-shape = SubResource("CapsuleShape3D_1j0c8")
-
-[node name="snd" type="AudioStreamPlayer3D" parent="Bed" unique_id=668426033]
-volume_db = -8.0
-max_db = 0.0
-pitch_scale = 1.5
-
-[node name="SpendTime" parent="Bed" unique_id=1722464194 node_paths=PackedStringArray("choice01Call") instance=ExtResource("36_7pno4")]
-follow_viewport_enabled = true
-question = "Sleep here? (Items and enemies will return)"
-choice01Call = NodePath("../BedTime")
-
-[node name="BedTime" type="Node3D" parent="Bed" unique_id=1778383498 node_paths=PackedStringArray("dayChanger")]
-transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, -1.1870613, 0.8, -6.768469)
-top_level = true
-script = ExtResource("38_xq8q2")
-dayChanger = NodePath("../..")
-
-[node name="midpoint" type="Node3D" parent="Bed/BedTime" unique_id=968148270]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -0.48, 0.8, -6.5)
-top_level = true
-
-[node name="newpoint" type="Node3D" parent="Bed/BedTime" unique_id=1292222714]
-transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0.15, 0, -6.5)
-top_level = true
 
 [editable path="meshes/desk"]

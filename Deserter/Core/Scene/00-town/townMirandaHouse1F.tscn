@@ -1268,12 +1268,12 @@ process_callback = 0
 wait_time = 5.0
 autostart = true
 
-[node name="door" type="MeshInstance3D" parent="mesh" unique_id=1444917702]
+[node name="door00" type="MeshInstance3D" parent="mesh" unique_id=1444917702]
 transform = Transform3D(-4.37114e-08, 0.447759, 0.894154, 0, 0.894154, -0.447759, -1, -1.9572173e-08, -3.908472e-08, 6.440853, 0.91602, -0.5)
 mesh = SubResource("QuadMesh_hf1h2")
 skeleton = NodePath("../../Door")
 
-[node name="door2" type="MeshInstance3D" parent="mesh" unique_id=387982003]
+[node name="door01" type="MeshInstance3D" parent="mesh" unique_id=387982003]
 transform = Transform3D(-4.3711378e-08, -0.44775903, -0.894154, 3.079058e-15, 0.894154, -0.44775903, 1, -1.957217e-08, -3.9084707e-08, -7.48, 3, -6)
 mesh = SubResource("QuadMesh_hf1h2")
 skeleton = NodePath("../../Door")

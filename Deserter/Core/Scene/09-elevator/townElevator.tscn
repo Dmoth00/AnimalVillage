@@ -500,11 +500,6 @@ volume_db = -2.0
 pitch_scale = 0.8
 autoplay = true
 
-[node name="Door" parent="." unique_id=1106312177 instance=ExtResource("14_l84aw")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 4)
-newPosition = Vector3(34, -1, -69.5)
-newMap = "uid://cnqovkmyuiyoa"
-
 [node name="collisions" type="StaticBody3D" parent="." unique_id=1283955008]
 transform = Transform3D(1, 0, 0, 0, 0, -1, 0, 1, 0, 3, 0, 0)
 visible = false
@@ -527,9 +522,6 @@ shape = SubResource("BoxShape3D_77cix")
 [node name="cone" type="CollisionShape3D" parent="collisions" unique_id=501967917]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.7680664, 3.0333862, -1.0336304)
 shape = SubResource("BoxShape3D_jve1v")
-
-[node name="OneWayDoor" parent="." unique_id=979245015 instance=ExtResource("24_20lc7")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7, 0.2, 0.1)
 
 [node name="mesh" type="Node3D" parent="." unique_id=822959487]
 
@@ -628,6 +620,14 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7, 0, 0.1)
 mesh = SubResource("ArrayMesh_oabjq")
 skeleton = NodePath("")
 surface_material_override/0 = SubResource("StandardMaterial3D_qhuvq")
+
+[node name="OneWayDoor" parent="." unique_id=979245015 instance=ExtResource("24_20lc7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7, 0.2, 0.1)
+
+[node name="Door" parent="." unique_id=1106312177 instance=ExtResource("14_l84aw")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 4)
+newPosition = Vector3(34, -1, -69.5)
+newMap = "uid://cnqovkmyuiyoa"
 
 [node name="Elevator" parent="." unique_id=577518385 instance=ExtResource("24_jve1v")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.5, 0, -6)

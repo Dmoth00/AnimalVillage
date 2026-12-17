@@ -504,6 +504,7 @@ shadow_mesh = SubResource("ArrayMesh_3dbny")
 [node name="OddHouse" type="Node3D" unique_id=1940296731]
 
 [node name="cols" type="StaticBody3D" parent="." unique_id=1593896046]
+visible = false
 
 [node name="house" type="CollisionShape3D" parent="cols" unique_id=1949377487]
 shape = SubResource("ConcavePolygonShape3D_t1l0l")
