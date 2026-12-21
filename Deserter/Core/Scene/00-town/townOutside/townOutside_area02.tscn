@@ -296,7 +296,6 @@ albedo_texture = ExtResource("7_lub0p")
 transform = Transform3D(1, 0, 0, 0, 0, -1, 0, 1, 0, 0.301, -1.85, -0.695)
 visibility_range_end = 50.0
 mesh = SubResource("ArrayMesh_74gu6")
-skeleton = NodePath("")
 surface_material_override/0 = SubResource("StandardMaterial3D_bijie")
 surface_material_override/1 = SubResource("StandardMaterial3D_usd3r")
 surface_material_override/2 = SubResource("StandardMaterial3D_wvh2j")
@@ -315,13 +314,11 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.5, -1.5, 0)
 layers = 2
 visibility_range_end = 50.0
 mesh = SubResource("QuadMesh_7ivji")
-skeleton = NodePath("")
 
 [node name="tree1" type="MeshInstance3D" parent="." unique_id=1816381350]
 transform = Transform3D(-0.0797056, -0.450292, 0.889317, 0.87441, 0.396761, 0.279263, -0.478596, 0.799886, 0.362116, -4.2563, -1.37625, 4.0886)
 visibility_range_end = 20.0
 mesh = SubResource("ArrayMesh_aci6i")
-skeleton = NodePath("")
 
 [node name="StaticBody3D" type="StaticBody3D" parent="tree1" unique_id=54123049]
 visible = false
@@ -337,7 +334,6 @@ transform = Transform3D(0.714698, -0.148683, 0, 0.147595, 0.709464, -0.0881805, 
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.0658991, 0)
 visibility_range_end = 20.0
 mesh = SubResource("ArrayMesh_g3ahn")
-skeleton = NodePath("")
 
 [node name="StaticBody3D" type="StaticBody3D" parent="tree02" unique_id=275185900]
 visible = false
@@ -353,7 +349,6 @@ transform = Transform3D(-0.43968, 0.200292, 0.875537, 0.202185, 0.971869, -0.120
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.0658991, 0)
 visibility_range_end = 20.0
 mesh = SubResource("ArrayMesh_g3ahn")
-skeleton = NodePath("")
 
 [node name="StaticBody3D" type="StaticBody3D" parent="tree03" unique_id=1501539043]
 visible = false
@@ -366,7 +361,6 @@ shape = SubResource("CylinderShape3D_5u20p")
 transform = Transform3D(1, 0, 0, 0, 0, -1, 0, 1, 0, -8.48677, -0.45488, 4.5718307)
 visibility_range_end = 50.0
 mesh = SubResource("ArrayMesh_upjks")
-skeleton = NodePath("")
 surface_material_override/0 = SubResource("StandardMaterial3D_qevbg")
 
 [node name="Cicadas" type="AudioStreamPlayer3D" parent="." unique_id=57737674]

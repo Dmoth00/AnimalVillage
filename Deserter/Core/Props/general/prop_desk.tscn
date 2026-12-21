@@ -107,11 +107,9 @@ skeleton = NodePath("../tableMesh")
 [node name="tableMesh" type="MeshInstance3D" parent="." unique_id=1935693948]
 transform = Transform3D(0.7, 0, 0, 0, 1, 0, 0, 0, 1.5, 0, 0, 0)
 mesh = SubResource("ArrayMesh_dlkp0")
-skeleton = NodePath("")
 surface_material_override/0 = SubResource("StandardMaterial3D_nmrnx")
 
 [node name="chairMesh01" type="MeshInstance3D" parent="." unique_id=713812917]
 transform = Transform3D(0.368143, 0, -1.47437, 0, 1, 0, 1.96583, 0, 0.276107, 0.5939, 0, -0.305409)
 mesh = SubResource("ArrayMesh_qf1pr")
-skeleton = NodePath("")
 surface_material_override/0 = SubResource("StandardMaterial3D_6qi7m")

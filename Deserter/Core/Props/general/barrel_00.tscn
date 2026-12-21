@@ -1,4 +1,4 @@
-[gd_scene load_steps=6 format=4 uid="uid://clx5dv4nefan1"]
+[gd_scene format=4 uid="uid://clx5dv4nefan1"]
 
 [ext_resource type="Texture2D" uid="uid://2vmsvgnkrp8t" path="res://Assets/Textures/metalTex00.png" id="1_fcjkh"]
 
@@ -46,12 +46,11 @@ shadow_mesh = SubResource("ArrayMesh_c6to4")
 height = 1.60276
 radius = 0.525765
 
-[node name="barrelMesh00" type="MeshInstance3D"]
+[node name="barrelMesh00" type="MeshInstance3D" unique_id=1468203168]
 mesh = SubResource("ArrayMesh_x18no")
-skeleton = NodePath("")
 
-[node name="colider" type="StaticBody3D" parent="."]
+[node name="colider" type="StaticBody3D" parent="." unique_id=859455226]
 
-[node name="col" type="CollisionShape3D" parent="colider"]
+[node name="col" type="CollisionShape3D" parent="colider" unique_id=1501214316]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.799942, 0)
 shape = SubResource("CylinderShape3D_d04lu")

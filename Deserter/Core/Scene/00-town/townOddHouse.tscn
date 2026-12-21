@@ -548,7 +548,6 @@ mesh = SubResource("QuadMesh_if7jo")
 [node name="OddHouse" type="MeshInstance3D" parent="mesh" unique_id=1797552429]
 layers = 33
 mesh = SubResource("ArrayMesh_0s7n5")
-skeleton = NodePath("")
 surface_material_override/0 = SubResource("StandardMaterial3D_tlsj5")
 surface_material_override/1 = SubResource("StandardMaterial3D_dppx5")
 surface_material_override/2 = SubResource("StandardMaterial3D_4ej0u")
@@ -585,44 +584,36 @@ cull_mask = 32
 [node name="pile01" type="MeshInstance3D" parent="mesh" unique_id=432422061]
 transform = Transform3D(-0.25881904, 0, 0.9659258, 0, 1, 0, -0.9659258, 0, -0.25881904, -1.1234968, 0.01, -0.9316585)
 mesh = SubResource("ArrayMesh_igw6g")
-skeleton = NodePath("")
 surface_material_override/0 = SubResource("StandardMaterial3D_kt83a")
 
 [node name="pile02" type="MeshInstance3D" parent="mesh" unique_id=1140891066]
 transform = Transform3D(0.98531866, 0, -0.1707252, 0, 1, 0, 0.1707252, 0, 0.98531866, 3.5263186, 0.01, -3.4572322)
 mesh = SubResource("ArrayMesh_igw6g")
-skeleton = NodePath("")
 surface_material_override/0 = SubResource("StandardMaterial3D_kt83a")
 
 [node name="Cage00" type="MeshInstance3D" parent="mesh" unique_id=145608847]
 transform = Transform3D(0.99973744, 0, 0.02291419, 0, 1, 0, -0.02291419, 0, 0.99973744, -1.9629056, 0, -3.0009499)
 layers = 33
 mesh = SubResource("ArrayMesh_kc8ip")
-skeleton = NodePath("")
 
 [node name="Cage01" type="MeshInstance3D" parent="mesh" unique_id=1879109056]
 transform = Transform3D(0.9999968, 0, -0.0025132447, 0, 1, 0, 0.0025132447, 0, 0.9999968, 0.6446874, 0, -3.0405269)
 layers = 33
 mesh = SubResource("ArrayMesh_t15cl")
-skeleton = NodePath("")
 
 [node name="matressMesh" type="MeshInstance3D" parent="mesh" unique_id=1207133445]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8, 0.22967416, -2.4968016)
 layers = 33
 mesh = SubResource("ArrayMesh_pwmxr")
-skeleton = NodePath("")
 
 [node name="pillowMesh" type="MeshInstance3D" parent="mesh" unique_id=735907354]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8, 0.6105046, -3.559123)
 mesh = SubResource("ArrayMesh_oveyf")
-skeleton = NodePath("")
 
 [node name="curtain" type="MeshInstance3D" parent="mesh" unique_id=375652127]
 transform = Transform3D(-4.37114e-08, 1, -4.37114e-08, 0, -4.37114e-08, -1, -1, -4.37114e-08, 1.91069e-15, 4.7698655, 0, -2.010713)
 mesh = SubResource("ArrayMesh_tlsj5")
-skeleton = NodePath("")
 
 [node name="bucketMesh00" type="MeshInstance3D" parent="mesh" unique_id=691655946]
 transform = Transform3D(0.7, 0, 0, 0, 0.7, 0, 0, 0, 0.7, 8.707407, 0, -0.5)
 mesh = SubResource("ArrayMesh_if7jo")
-skeleton = NodePath("")

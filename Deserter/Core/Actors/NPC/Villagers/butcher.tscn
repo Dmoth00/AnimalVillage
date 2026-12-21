@@ -49,7 +49,7 @@ spot_angle = 38.679764
 [node name="mesh" parent="." unique_id=1393192592 instance=ExtResource("3_8yc4w")]
 transform = Transform3D(-1.0000001, 0, 0, 0, 1, 0, 0, 0, -1.0000001, 0, 0, 0)
 
-[node name="Skeleton3D" parent="mesh/ButcherArm" parent_id_path=PackedInt32Array(1393192592, 596772494) index="0" unique_id=1007928944]
+[node name="Skeleton3D" parent="mesh/ButcherArm" parent_id_path=PackedInt32Array(1393192592, 1178157591) index="0" unique_id=1329427623]
 bones/1/position = Vector3(1.8995804e-07, -0.047190044, -1.2727311)
 bones/1/rotation = Quaternion(0.9999446, 4.5999637e-10, 1.946964e-07, -0.010523902)
 bones/2/rotation = Quaternion(-0.39934826, -2.145889e-09, -9.804273e-08, 0.91679937)
@@ -96,22 +96,13 @@ bones/42/position = Vector3(0.33556628, -0.12314558, 0.00077270647)
 bones/43/position = Vector3(-0.1015772, -0.005248275, -0.20170197)
 bones/44/position = Vector3(-0.025494628, 0.56590307, -0.050624713)
 
-[node name="head" parent="mesh/ButcherArm/Skeleton3D" index="0" unique_id=1066129558]
-transform = Transform3D(1, -3.4141152e-09, 2.391546e-07, 2.2374792e-07, -0.3399817, -0.94043213, 8.451896e-08, 0.94043213, -0.3399817, 2.5862907e-09, 2.6625617, 0.04557182)
-
-[node name="skullMesh" parent="mesh/ButcherArm/Skeleton3D/head" index="0" unique_id=818056443]
+[node name="skullMesh" parent="mesh/ButcherArm/Skeleton3D/head" parent_id_path=PackedInt32Array(1393192592, 1378185196) index="0" unique_id=1636443427]
 transform = Transform3D(1, 1.4495963e-14, -1.20257155e-14, 1.20257155e-14, 0, 1, 1.4495963e-14, -1, 0, 0, 0.2, -0.158)
 
-[node name="hand_r" parent="mesh/ButcherArm/Skeleton3D" index="1" unique_id=14221706]
-transform = Transform3D(-0.8836986, -0.023258813, 0.4674781, 0.45487574, -0.27802896, 0.84604263, 0.110294566, 0.9602912, 0.2562737, -0.7832137, 1.3842773, 0.45053846)
-
-[node name="hammerMesh" parent="mesh/ButcherArm/Skeleton3D/hand_r" index="0" unique_id=1729501189]
+[node name="hammerMesh" parent="mesh/ButcherArm/Skeleton3D/hand_r" parent_id_path=PackedInt32Array(1393192592, 1586153815) index="0" unique_id=1404016355]
 visible = false
 
-[node name="hand_l" parent="mesh/ButcherArm/Skeleton3D" index="2" unique_id=1451856266]
-transform = Transform3D(-0.946729, 0.24371028, -0.21049821, -0.3083133, -0.87470496, 0.37394422, -0.09298991, 0.41892317, 0.9032475, 0.76428866, 1.2985332, -0.025076956)
-
-[node name="ScissorMesh" parent="mesh/ButcherArm/Skeleton3D/hand_l" index="1" unique_id=344853913]
+[node name="ScissorMesh" parent="mesh/ButcherArm/Skeleton3D/hand_l" parent_id_path=PackedInt32Array(1393192592, 754363604) index="1" unique_id=1675234112]
 visible = false
 
 [node name="lookAt" type="LookAtModifier3D" parent="mesh/ButcherArm/Skeleton3D" index="4" unique_id=2041335399]
@@ -132,7 +123,7 @@ secondary_limit_angle = 6.2831855
 secondary_damp_threshold = 1.0
 script = ExtResource("4_58l47")
 
-[node name="AnimationPlayer" parent="mesh" index="1" unique_id=1006606442]
+[node name="AnimationPlayer" parent="mesh" index="1" unique_id=2088290574]
 autoplay = &"ButcherStand"
 
 [node name="eyesArea" type="Area3D" parent="." unique_id=856074618]

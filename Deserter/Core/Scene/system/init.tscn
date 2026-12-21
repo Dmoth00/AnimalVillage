@@ -1,7 +1,7 @@
-[gd_scene load_steps=2 format=3 uid="uid://bbulkgt1qraxx"]
+[gd_scene format=3 uid="uid://bbulkgt1qraxx"]
 
 [ext_resource type="PackedScene" uid="uid://cijqvcwnffxrk" path="res://Core/Scene/intro/title.tscn" id="1_wct88"]
 
-[node name="GameMaster" type="Node3D" groups=["GM"]]
+[node name="GameMaster" type="Node3D" unique_id=509813919 groups=["GM"]]
 
-[node name="title" parent="." instance=ExtResource("1_wct88")]
+[node name="title" parent="." unique_id=163181959 instance=ExtResource("1_wct88")]

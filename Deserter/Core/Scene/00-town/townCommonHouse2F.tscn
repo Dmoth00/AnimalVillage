@@ -497,7 +497,6 @@ newMap = "uid://dm7usxkrodt3x"
 [node name="CommonHouse1F" type="MeshInstance3D" parent="meshes" unique_id=2034576429]
 layers = 33
 mesh = SubResource("ArrayMesh_7i3gi")
-skeleton = NodePath("")
 
 [node name="room00" type="Node3D" parent="meshes" unique_id=796083523]
 transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, -4.717663, 0, -3.4806051)
@@ -505,28 +504,23 @@ transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, -4.7
 [node name="bedMesh" type="MeshInstance3D" parent="meshes/room00" unique_id=584219702]
 transform = Transform3D(-0.7, 0, 6.119594e-08, 0, 0.7, 0, -6.119594e-08, 0, -0.7, 1.4663925, 0, 0.39325476)
 mesh = SubResource("ArrayMesh_ksh3w")
-skeleton = NodePath("")
 
 [node name="nightstandMesh" type="MeshInstance3D" parent="meshes/room00" unique_id=1266875631]
 transform = Transform3D(-1, 0, 8.742278e-08, 0, 0.8, 0, -8.742278e-08, 0, -1, -0.019887924, 0, 1.0131373)
 mesh = SubResource("ArrayMesh_vo1lt")
-skeleton = NodePath("")
 
 [node name="closetMesh" type="MeshInstance3D" parent="meshes/room00" unique_id=186531065]
 transform = Transform3D(-1, 6.8661785e-11, 8.7422755e-08, 0, 0.99999976, -0.0007853992, -8.742278e-08, -0.0007853992, -0.99999976, -1.7239277, 0, 1.0143046)
 mesh = SubResource("ArrayMesh_ocsws")
-skeleton = NodePath("")
 
 [node name="tableMesh" type="MeshInstance3D" parent="meshes/room00" unique_id=1935693948]
 transform = Transform3D(0.7, 0, 0, 0, 1, 0, 0, 0, 1, -1.9999998, 0, -1.4703586)
 mesh = SubResource("ArrayMesh_dlkp0")
-skeleton = NodePath("")
 surface_material_override/0 = SubResource("StandardMaterial3D_nmrnx")
 
 [node name="chairMesh" type="MeshInstance3D" parent="meshes/room00" unique_id=713812917]
 transform = Transform3D(0.016510002, 0, -1.4999497, 0, 1, 0, 1.9999359, 0, 0.012382715, -1.4060996, 0, -1.4681435)
 mesh = SubResource("ArrayMesh_qf1pr")
-skeleton = NodePath("")
 surface_material_override/0 = SubResource("StandardMaterial3D_6qi7m")
 
 [node name="room01" type="Node3D" parent="meshes" unique_id=1830700752]
@@ -535,28 +529,23 @@ transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 3.28
 [node name="bedMesh" type="MeshInstance3D" parent="meshes/room01" unique_id=1772061385]
 transform = Transform3D(-0.7, 0, 6.119594e-08, 0, 0.7, 0, -6.119594e-08, 0, -0.7, 1.4663925, 0, 0.39325476)
 mesh = SubResource("ArrayMesh_ksh3w")
-skeleton = NodePath("")
 
 [node name="nightstandMesh" type="MeshInstance3D" parent="meshes/room01" unique_id=614257465]
 transform = Transform3D(-1, 0, 8.742278e-08, 0, 0.8, 0, -8.742278e-08, 0, -1, -0.019887924, 0, 1.0131373)
 mesh = SubResource("ArrayMesh_vo1lt")
-skeleton = NodePath("")
 
 [node name="closetMesh" type="MeshInstance3D" parent="meshes/room01" unique_id=574055879]
 transform = Transform3D(-1, 6.8661785e-11, 8.7422755e-08, 0, 0.99999976, -0.0007853992, -8.742278e-08, -0.0007853992, -0.99999976, -1.7239277, 0, 1.0143046)
 mesh = SubResource("ArrayMesh_ocsws")
-skeleton = NodePath("")
 
 [node name="tableMesh" type="MeshInstance3D" parent="meshes/room01" unique_id=629648730]
 transform = Transform3D(0.7, 0, 0, 0, 1, 0, 0, 0, 1, -1.9999998, 0, -1.4703586)
 mesh = SubResource("ArrayMesh_dlkp0")
-skeleton = NodePath("")
 surface_material_override/0 = SubResource("StandardMaterial3D_nmrnx")
 
 [node name="chairMesh" type="MeshInstance3D" parent="meshes/room01" unique_id=1916544177]
 transform = Transform3D(0.016510002, 0, -1.4999497, 0, 1, 0, 1.9999359, 0, 0.012382715, -1.4060996, 0, -1.5249664)
 mesh = SubResource("ArrayMesh_qf1pr")
-skeleton = NodePath("")
 surface_material_override/0 = SubResource("StandardMaterial3D_6qi7m")
 
 [node name="window1" type="MeshInstance3D" parent="meshes" unique_id=754459533]
@@ -578,7 +567,6 @@ mesh = SubResource("QuadMesh_7fg86")
 [node name="door2" type="MeshInstance3D" parent="meshes" unique_id=132983186]
 transform = Transform3D(-4.3711378e-08, -0.44775903, -0.894154, 3.079058e-15, 0.894154, -0.44775903, 1, -1.957217e-08, -3.9084707e-08, -7.447646, 0.9102783, 2.994)
 mesh = SubResource("QuadMesh_usm4k")
-skeleton = NodePath("")
 
 [node name="collisions" type="StaticBody3D" parent="." unique_id=819917702]
 visible = false

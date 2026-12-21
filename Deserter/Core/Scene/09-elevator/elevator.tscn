@@ -197,6 +197,7 @@ bones/0/enabled = true
 bones/0/position = Vector3(0, 0, 0)
 bones/0/rotation = Quaternion(0.70710677, -5.3385083e-08, -5.3385083e-08, 0.70710677)
 bones/0/scale = Vector3(1, 1, 1)
+bones/0/skin_scale = Vector3(1, 1, 1)
 bones/1/name = "door00"
 bones/1/parent = 0
 bones/1/rest = Transform3D(2.9802325e-07, 0.99999994, -7.460699e-14, 2.6822093e-07, -7.993613e-15, 1, 1, -2.9802322e-07, -2.6822093e-07, -0.70000017, 0.49125177, -0.9950109)
@@ -204,6 +205,7 @@ bones/1/enabled = true
 bones/1/position = Vector3(-0.65, 0.5, -1)
 bones/1/rotation = Quaternion(-0.5000002, -0.5, -0.49999985, 0.5)
 bones/1/scale = Vector3(1, 0.99999994, 1)
+bones/1/skin_scale = Vector3(1, 1, 1)
 bones/2/name = "door01"
 bones/2/parent = 1
 bones/2/rest = Transform3D(1, 1.9303187e-08, 2.5772178e-07, -1.9303187e-08, 1, 1.4573507e-15, -2.5772178e-07, -6.432202e-15, 1, -1.5119186e-08, 0.7, 3.7317136e-09)
@@ -211,10 +213,12 @@ bones/2/enabled = true
 bones/2/position = Vector3(-1.5119186e-08, 0.7, 3.7317136e-09)
 bones/2/rotation = Quaternion(-1.9723882e-15, 1.2886089e-07, -9.651593e-09, 1)
 bones/2/scale = Vector3(1, 1, 1)
+bones/2/skin_scale = Vector3(1, 1, 1)
 
 [node name="elevatormesh" type="MeshInstance3D" parent="Skeleton3D" unique_id=1340986688]
 mesh = SubResource("ArrayMesh_3shya")
 skin = SubResource("Skin_wqdyc")
+skeleton = NodePath("..")
 surface_material_override/0 = SubResource("StandardMaterial3D_a2oao")
 
 [node name="Elevator_Menu" type="CanvasLayer" parent="." unique_id=1800069077]

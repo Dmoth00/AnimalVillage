@@ -375,13 +375,11 @@ skeleton = NodePath("../..")
 [node name="meshWindowCorridor00" type="MeshInstance3D" parent="mesh" unique_id=879249505]
 transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0, 1)
 mesh = SubResource("ArrayMesh_442h1")
-skeleton = NodePath("")
 surface_material_override/4 = SubResource("StandardMaterial3D_nwkj5")
 
 [node name="meshWindowCorridor02" type="MeshInstance3D" parent="mesh" unique_id=1920269334]
 transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 0, -6, 1)
 mesh = SubResource("ArrayMesh_6ba1w")
-skeleton = NodePath("")
 
 [node name="Env" type="WorldEnvironment" parent="." unique_id=266388906]
 environment = ExtResource("6_56a2a")

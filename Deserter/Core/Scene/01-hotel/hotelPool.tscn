@@ -742,42 +742,34 @@ autoplay = true
 [node name="reclinerMesh00" type="MeshInstance3D" parent="mesh" unique_id=748791180]
 transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 13, 0, 2)
 mesh = SubResource("ArrayMesh_ob3qt")
-skeleton = NodePath("")
 
 [node name="reclinerMesh01" type="MeshInstance3D" parent="mesh" unique_id=406037017]
 transform = Transform3D(-5.6108597e-08, -0.34501976, -0.9385955, 1, -4.3711395e-08, -4.3711395e-08, -2.5946024e-08, -0.9385955, 0.34501976, 12.961082, 0.50595486, -2.9579554)
 mesh = SubResource("ArrayMesh_ob3qt")
-skeleton = NodePath("")
 
 [node name="reclinerMesh02" type="MeshInstance3D" parent="mesh" unique_id=1937390514]
 transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 13, 0, -10)
 mesh = SubResource("ArrayMesh_ob3qt")
-skeleton = NodePath("")
 
 [node name="reclinerMesh03" type="MeshInstance3D" parent="mesh" unique_id=1411209153]
 transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 13, 0, -15)
 mesh = SubResource("ArrayMesh_ob3qt")
-skeleton = NodePath("")
 
 [node name="lifesaverMesh00" type="MeshInstance3D" parent="mesh" unique_id=593474507]
 transform = Transform3D(0.49999997, -0.86602545, 0, 0.86602545, 0.49999997, 0, 0, 0, 1, 14.43695, 1.151139, -0.3405609)
 mesh = SubResource("ArrayMesh_8i6nw")
-skeleton = NodePath("")
 
 [node name="lifesaverMesh01" type="MeshInstance3D" parent="mesh" unique_id=2062153061]
 transform = Transform3D(0.49999997, -0.86602545, 0, 0.86602545, 0.49999997, 0, 0, 0, 1, 14.43695, 1.151139, -12.498783)
 mesh = SubResource("ArrayMesh_8i6nw")
-skeleton = NodePath("")
 
 [node name="lifesaverMesh02" type="MeshInstance3D" parent="mesh" unique_id=676233132]
 transform = Transform3D(-2.1855692e-08, 3.7855173e-08, 1, 0.86602545, 0.49999997, 0, -0.49999997, 0.86602545, -4.371139e-08, 4.51606, 1.151139, -18.419672)
 mesh = SubResource("ArrayMesh_8i6nw")
-skeleton = NodePath("")
 
 [node name="lifesaverMesh03" type="MeshInstance3D" parent="mesh" unique_id=984525862]
 transform = Transform3D(-2.1855692e-08, 3.7855173e-08, 1, 0.86602545, 0.49999997, 0, -0.49999997, 0.86602545, -4.371139e-08, -6.6421614, 1.151139, -18.419672)
 mesh = SubResource("ArrayMesh_8i6nw")
-skeleton = NodePath("")
 
 [node name="meshHotelPool" type="MeshInstance3D" parent="mesh" unique_id=1654831698]
 transform = Transform3D(1, 0, 0, 0, 0, -1, 0, 1, 0, 0, 0, 0)
@@ -799,65 +791,53 @@ id = "hotel_boss"
 [node name="shelfMesh00" type="MeshInstance3D" parent="mesh" unique_id=1393429366]
 transform = Transform3D(1, 0, 0, 0, 0.7071067, 0.70710665, 0, -0.70710665, 0.7071067, 11.98752, 0, -16.45544)
 mesh = SubResource("ArrayMesh_cjmws")
-skeleton = NodePath("")
 
 [node name="barrelMesh00" type="MeshInstance3D" parent="mesh" unique_id=1061770134]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 13.382576, 0, -16.106346)
 mesh = SubResource("ArrayMesh_x18no")
-skeleton = NodePath("")
 
 [node name="barrelMesh01" type="MeshInstance3D" parent="mesh" unique_id=1496761283]
 transform = Transform3D(0.057627212, -0.9748974, -0.21506782, 0.96592605, -5.42644e-08, 0.2588191, -0.25232202, -0.2226547, 0.9416786, 12.783592, 0.49970627, -15.840195)
 mesh = SubResource("ArrayMesh_x18no")
-skeleton = NodePath("")
 
 [node name="barrelMesh02" type="MeshInstance3D" parent="mesh" unique_id=1329057519]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9.484997, 0, -17.589155)
 mesh = SubResource("ArrayMesh_x18no")
-skeleton = NodePath("")
 
 [node name="barrelMesh05" type="MeshInstance3D" parent="mesh" unique_id=795272798]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9.484997, 0, -16.589155)
 mesh = SubResource("ArrayMesh_x18no")
-skeleton = NodePath("")
 
 [node name="Cage00" type="MeshInstance3D" parent="mesh" unique_id=1789139689]
 transform = Transform3D(0.9659258, 0, 0.2588191, 0, 1, 0, -0.2588191, 0, 0.9659258, -11.644219, 0, 4.628223)
 layers = 33
 mesh = SubResource("ArrayMesh_yxd70")
-skeleton = NodePath("")
 
 [node name="tableclothMesh" type="MeshInstance3D" parent="mesh/Cage00" unique_id=708805051]
 transform = Transform3D(1.1, 0, 2.9802326e-08, 0, 2, 0, -2.9802326e-08, 0, 1.1, 0, 0, 0)
 mesh = SubResource("ArrayMesh_m68ui")
-skeleton = NodePath("")
 
 [node name="Cage02" type="MeshInstance3D" parent="mesh" unique_id=2137029992]
 transform = Transform3D(1, 0, 5.9604645e-08, 0, 1, 0, -5.9604645e-08, 0, 1, -14.0059, 0, 5.007419)
 layers = 33
 mesh = SubResource("ArrayMesh_dlcfa")
-skeleton = NodePath("")
 
 [node name="Cage01" type="MeshInstance3D" parent="mesh" unique_id=682656405]
 transform = Transform3D(0.9, 0, 5.9604645e-08, 0, 1, 0, -5.364418e-08, 0, 1, -14.018912, 0, 2.922431)
 layers = 33
 mesh = SubResource("ArrayMesh_jxdpb")
-skeleton = NodePath("")
 
 [node name="barrelMesh03" type="MeshInstance3D" parent="mesh" unique_id=1804837890]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -14.515794, 0, 1.3639314)
 mesh = SubResource("ArrayMesh_x18no")
-skeleton = NodePath("")
 
 [node name="barrelMesh04" type="MeshInstance3D" parent="mesh" unique_id=1988268751]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -14.478851, 0, -17.46983)
 mesh = SubResource("ArrayMesh_x18no")
-skeleton = NodePath("")
 
 [node name="boards0" type="MeshInstance3D" parent="mesh" unique_id=954007602]
 transform = Transform3D(1.1950002, 4.2238767e-08, -2.2452458e-09, -1.9596731e-08, 0.43607935, 0.89990824, 4.6593197e-08, -0.89990824, 0.43607935, 5.442012, 0.91417086, 6.4249473)
 mesh = SubResource("ArrayMesh_hkysj")
-skeleton = NodePath("")
 
 [node name="col" type="StaticBody3D" parent="." unique_id=512234686]
 transform = Transform3D(1, 0, 0, 0, 0, -1, 0, 1, 0, 0, 0, 0)
@@ -1012,121 +992,101 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1, -2, -6)
 [node name="chainlink0" type="MeshInstance3D" parent="Boss_event/cage" unique_id=559940279]
 transform = Transform3D(-3.278354e-08, -1, 4.371139e-08, 0, -4.371139e-08, -1, 0.75, -4.371139e-08, 1.9106855e-15, -12, 0, -0.5)
 mesh = SubResource("ArrayMesh_hqylu")
-skeleton = NodePath("")
 surface_material_override/0 = SubResource("StandardMaterial3D_q0iiv")
 
 [node name="chainlink1" type="MeshInstance3D" parent="Boss_event/cage" unique_id=156617623]
 transform = Transform3D(-4.371139e-08, -1, 4.371139e-08, 0, -4.371139e-08, -1, 1, -4.371139e-08, 1.9106855e-15, -12, 0, 3)
 mesh = SubResource("ArrayMesh_hqylu")
-skeleton = NodePath("")
 surface_material_override/0 = SubResource("StandardMaterial3D_q0iiv")
 
 [node name="chainlink2" type="MeshInstance3D" parent="Boss_event/cage" unique_id=361920226]
 transform = Transform3D(-4.371139e-08, -1, 4.371139e-08, 0, -4.371139e-08, -1, 1, -4.371139e-08, 1.9106855e-15, -12, 0, 7)
 mesh = SubResource("ArrayMesh_hqylu")
-skeleton = NodePath("")
 surface_material_override/0 = SubResource("StandardMaterial3D_q0iiv")
 
 [node name="chainlink3" type="MeshInstance3D" parent="Boss_event/cage" unique_id=1968190709]
 transform = Transform3D(-4.371139e-08, -1, 4.371139e-08, 0, -4.371139e-08, -1, 1, -4.371139e-08, 1.9106855e-15, -12, 0, -8.077134)
 mesh = SubResource("ArrayMesh_hqylu")
-skeleton = NodePath("")
 surface_material_override/0 = SubResource("StandardMaterial3D_q0iiv")
 
 [node name="chainlink4" type="MeshInstance3D" parent="Boss_event/cage" unique_id=106010069]
 transform = Transform3D(-4.371139e-08, -1, 4.371139e-08, 0, -4.371139e-08, -1, 1, -4.371139e-08, 1.9106855e-15, -12, 0, -4.00595)
 mesh = SubResource("ArrayMesh_hqylu")
-skeleton = NodePath("")
 surface_material_override/0 = SubResource("StandardMaterial3D_q0iiv")
 
 [node name="chainlink5" type="MeshInstance3D" parent="Boss_event/cage" unique_id=993427227]
 transform = Transform3D(-4.371139e-08, -1, 4.371139e-08, 0, -4.371139e-08, -1, 1, -4.371139e-08, 1.9106855e-15, 11, 0, 2.9228656)
 mesh = SubResource("ArrayMesh_hqylu")
-skeleton = NodePath("")
 surface_material_override/0 = SubResource("StandardMaterial3D_q0iiv")
 
 [node name="chainlink6" type="MeshInstance3D" parent="Boss_event/cage" unique_id=954071737]
 transform = Transform3D(-4.371139e-08, -1, 4.371139e-08, 0, -4.371139e-08, -1, 1, -4.371139e-08, 1.9106855e-15, 11, 0, 6.99405)
 mesh = SubResource("ArrayMesh_hqylu")
-skeleton = NodePath("")
 surface_material_override/0 = SubResource("StandardMaterial3D_q0iiv")
 
 [node name="chainlink7" type="MeshInstance3D" parent="Boss_event/cage" unique_id=701878232]
 transform = Transform3D(-4.371139e-08, -1, 4.371139e-08, 0, -4.371139e-08, -1, 1, -4.371139e-08, 1.9106855e-15, 11, 0, -8.077134)
 mesh = SubResource("ArrayMesh_hqylu")
-skeleton = NodePath("")
 surface_material_override/0 = SubResource("StandardMaterial3D_q0iiv")
 
 [node name="chainlink8" type="MeshInstance3D" parent="Boss_event/cage" unique_id=1687681441]
 transform = Transform3D(-4.371139e-08, -1, 4.371139e-08, 0, -4.371139e-08, -1, 1, -4.371139e-08, 1.9106855e-15, 11, 0, -4.00595)
 mesh = SubResource("ArrayMesh_hqylu")
-skeleton = NodePath("")
 surface_material_override/0 = SubResource("StandardMaterial3D_q0iiv")
 
 [node name="chainlink02" type="MeshInstance3D" parent="Boss_event/cage" unique_id=2050121306]
 transform = Transform3D(-3.278354e-08, -1, 4.371139e-08, 0, -4.371139e-08, -1, 0.75, -4.371139e-08, 1.9106855e-15, 11, 0, -0.5)
 mesh = SubResource("ArrayMesh_hqylu")
-skeleton = NodePath("")
 surface_material_override/0 = SubResource("StandardMaterial3D_q0iiv")
 
 [node name="chainlink9" type="MeshInstance3D" parent="Boss_event/cage" unique_id=585603384]
 transform = Transform3D(-1, 8.742278e-08, -3.821371e-15, 0, -4.371139e-08, -1, -8.742278e-08, -1, 4.371139e-08, -10.035591, 0, -10.041542)
 mesh = SubResource("ArrayMesh_hqylu")
-skeleton = NodePath("")
 surface_material_override/0 = SubResource("StandardMaterial3D_q0iiv")
 
 [node name="chainlink10" type="MeshInstance3D" parent="Boss_event/cage" unique_id=1732083173]
 transform = Transform3D(-1, 8.742278e-08, -3.821371e-15, 0, -4.371139e-08, -1, -8.742278e-08, -1, 4.371139e-08, -6, 0, -10.042)
 mesh = SubResource("ArrayMesh_hqylu")
-skeleton = NodePath("")
 surface_material_override/0 = SubResource("StandardMaterial3D_q0iiv")
 
 [node name="chainlink11" type="MeshInstance3D" parent="Boss_event/cage" unique_id=258861813]
 transform = Transform3D(-1.7498592, 3.205855e-08, 0.0126856305, -0.022199854, -4.2897366e-08, -0.99991953, -5.5145506e-08, -1, 4.33006e-08, -0.5, 0, -10.042)
 mesh = SubResource("ArrayMesh_hqylu")
-skeleton = NodePath("")
 surface_material_override/0 = SubResource("StandardMaterial3D_q0iiv")
 
 [node name="chainlink12" type="MeshInstance3D" parent="Boss_event/cage" unique_id=1868936164]
 transform = Transform3D(-1, 8.742278e-08, -3.821371e-15, 0, -4.371139e-08, -1, -8.742278e-08, -1, 4.371139e-08, 5, 0, -10.042)
 mesh = SubResource("ArrayMesh_hqylu")
-skeleton = NodePath("")
 surface_material_override/0 = SubResource("StandardMaterial3D_q0iiv")
 
 [node name="chainlink13" type="MeshInstance3D" parent="Boss_event/cage" unique_id=509819588]
 transform = Transform3D(-1, 8.742278e-08, -3.821371e-15, 0, -4.371139e-08, -1, -8.742278e-08, -1, 4.371139e-08, 9, 0, -10.042)
 mesh = SubResource("ArrayMesh_hqylu")
-skeleton = NodePath("")
 surface_material_override/0 = SubResource("StandardMaterial3D_q0iiv")
 
 [node name="chainlink14" type="MeshInstance3D" parent="Boss_event/cage" unique_id=14249805]
 transform = Transform3D(-1, 8.742278e-08, -3.821371e-15, 0, -4.371139e-08, -1, -8.742278e-08, -1, 4.371139e-08, -10.035591, 0, 8.958458)
 mesh = SubResource("ArrayMesh_hqylu")
-skeleton = NodePath("")
 surface_material_override/0 = SubResource("StandardMaterial3D_q0iiv")
 
 [node name="chainlink15" type="MeshInstance3D" parent="Boss_event/cage" unique_id=404216406]
 transform = Transform3D(-1, 8.742278e-08, -3.821371e-15, 0, -4.371139e-08, -1, -8.742278e-08, -1, 4.371139e-08, -6, 0, 8.958)
 mesh = SubResource("ArrayMesh_hqylu")
-skeleton = NodePath("")
 surface_material_override/0 = SubResource("StandardMaterial3D_q0iiv")
 
 [node name="chainlink16" type="MeshInstance3D" parent="Boss_event/cage" unique_id=1378055647]
 transform = Transform3D(-1.7498592, 3.205855e-08, 0.0126856305, -0.022199854, -4.2897366e-08, -0.99991953, -5.5145506e-08, -1, 4.33006e-08, -0.5, 0, 8.958)
 mesh = SubResource("ArrayMesh_hqylu")
-skeleton = NodePath("")
 surface_material_override/0 = SubResource("StandardMaterial3D_q0iiv")
 
 [node name="chainlink17" type="MeshInstance3D" parent="Boss_event/cage" unique_id=1143100859]
 transform = Transform3D(-1, 8.742278e-08, -3.821371e-15, 0, -4.371139e-08, -1, -8.742278e-08, -1, 4.371139e-08, 5, 0, 8.958)
 mesh = SubResource("ArrayMesh_hqylu")
-skeleton = NodePath("")
 surface_material_override/0 = SubResource("StandardMaterial3D_q0iiv")
 
 [node name="chainlink18" type="MeshInstance3D" parent="Boss_event/cage" unique_id=1519368159]
 transform = Transform3D(-1, 8.742278e-08, -3.821371e-15, 0, -4.371139e-08, -1, -8.742278e-08, -1, 4.371139e-08, 9, 0, 8.958)
 mesh = SubResource("ArrayMesh_hqylu")
-skeleton = NodePath("")
 surface_material_override/0 = SubResource("StandardMaterial3D_q0iiv")
 
 [node name="cagecol" type="StaticBody3D" parent="Boss_event/cage" unique_id=120925749]
@@ -1145,7 +1105,7 @@ shape = SubResource("BoxShape3D_asqhl")
 [node name="drowner_inactive" parent="." unique_id=2016404134 instance=ExtResource("21_q0iiv")]
 transform = Transform3D(0.57401884, 0, 1.9158555, 0, 2, 0, -1.9158555, 0, 0.57401884, -1, -2.6, -12)
 
-[node name="Skeleton3D" parent="drowner_inactive/ArmDrown" parent_id_path=PackedInt32Array(2016404134, 1076741754) index="0" unique_id=779952226]
+[node name="Skeleton3D" parent="drowner_inactive/ArmDrown" parent_id_path=PackedInt32Array(2016404134, 977001605) index="0" unique_id=844631249]
 bones/1/position = Vector3(-2.2094687e-07, 0, -1.463265)
 bones/1/rotation = Quaternion(-7.677263e-05, 0.70709836, 0.7071152, -7.688119e-05)
 bones/2/rotation = Quaternion(-0.009592942, 0.6326279, 0.7743699, -0.006423974)
@@ -1202,10 +1162,10 @@ bones/35/position = Vector3(-0.25920266, 0.1879139, 0.021741789)
 bones/35/rotation = Quaternion(-0.26709715, 0.81062925, 0.11851298, -0.50743854)
 bones/35/scale = Vector3(0.31635797, 0.31635803, 0.31635797)
 
-[node name="DrownMesh" parent="drowner_inactive/ArmDrown/Skeleton3D" index="0" unique_id=1890071456]
+[node name="DrownMesh" parent="drowner_inactive/ArmDrown/Skeleton3D" index="0" unique_id=1576804553]
 surface_material_override/0 = SubResource("StandardMaterial3D_5m42g")
 
-[node name="AnimationPlayer" parent="drowner_inactive" index="1" unique_id=909742862]
+[node name="AnimationPlayer" parent="drowner_inactive" index="1" unique_id=259032277]
 autoplay = &"ArmDrownDead"
 
 [node name="event_generator" type="Node" parent="." unique_id=82251142 node_paths=PackedStringArray("enter_list", "exit_list")]

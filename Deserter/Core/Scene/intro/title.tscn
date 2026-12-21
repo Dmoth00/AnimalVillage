@@ -238,7 +238,6 @@ environment = SubResource("Environment_oh4tc")
 [node name="introwellMesh" type="MeshInstance3D" parent="." unique_id=1332023163]
 transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 0, 0, 0)
 mesh = SubResource("ArrayMesh_a3ao0")
-skeleton = NodePath("")
 surface_material_override/0 = SubResource("StandardMaterial3D_f2ytq")
 
 [node name="skyMesh" type="MeshInstance3D" parent="." unique_id=1409623274]
@@ -257,13 +256,11 @@ transform = Transform3D(10, 0, 0, 0, -8.66025, -5, 0, 5, -8.66025, 0, 1, -0.7)
 [node name="title_mesh" type="MeshInstance3D" parent="tit" unique_id=77072250]
 transform = Transform3D(3.2, 0, 0, 0, 3.2, 0, 0, 0, 3.2, 0, -2, -0.7)
 mesh = SubResource("ArrayMesh_mydit")
-skeleton = NodePath("")
 surface_material_override/0 = SubResource("StandardMaterial3D_70oi0")
 
 [node name="title_mesh00" type="MeshInstance3D" parent="tit" unique_id=1607043232]
 transform = Transform3D(2.1, 0, 0, 0, 2.1, 0, 0, 0, 2.1, 0, -1, -0.33)
 mesh = SubResource("ArrayMesh_ebsh4")
-skeleton = NodePath("")
 surface_material_override/0 = SubResource("StandardMaterial3D_s4ckr")
 
 [node name="can" type="CanvasLayer" parent="." unique_id=1876864060]

@@ -118,7 +118,6 @@ albedo_texture = ExtResource("4_x7yrt")
 [node name="homebaseMesh" type="MeshInstance3D" unique_id=464384458]
 transform = Transform3D(1, 0, 0, 0, 0, -1, 0, 1, 0, 0, 0, 0)
 mesh = SubResource("ArrayMesh_b78mm")
-skeleton = NodePath("")
 surface_material_override/0 = SubResource("StandardMaterial3D_bijie")
 surface_material_override/1 = SubResource("StandardMaterial3D_usd3r")
 surface_material_override/2 = SubResource("StandardMaterial3D_7faw1")

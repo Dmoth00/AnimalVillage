@@ -456,12 +456,10 @@ autoplay = true
 [node name="meshHotelOutside" type="MeshInstance3D" parent="meshes" unique_id=2099040726]
 layers = 33
 mesh = SubResource("ArrayMesh_v4h5u")
-skeleton = NodePath("")
 surface_material_override/5 = SubResource("StandardMaterial3D_6oi82")
 
 [node name="meshHotelOutsideGate" type="MeshInstance3D" parent="meshes" unique_id=2122445872]
 mesh = SubResource("ArrayMesh_ikbco")
-skeleton = NodePath("")
 
 [node name="blood00" parent="meshes" unique_id=1755016828 instance=ExtResource("10_vnkl0")]
 transform = Transform3D(0.9312149, 0, 0.3644703, 0, 0.9999999, 0, -0.36447024, 0, 0.93121517, 0.17853028, -0.107, -0.28078806)
@@ -486,22 +484,18 @@ surface_material_override/0 = SubResource("StandardMaterial3D_dxaqj")
 [node name="meshWire" type="MeshInstance3D" parent="meshes" unique_id=733403050]
 transform = Transform3D(0.43846536, 0, -1.3481221, 0, 1, 0, 0.89874804, 0, 0.65769804, 1.2372558, 6.965866, 3.939134)
 mesh = SubResource("ArrayMesh_d1vem")
-skeleton = NodePath("")
 
 [node name="meshWire3" type="MeshInstance3D" parent="meshes" unique_id=705184438]
 transform = Transform3D(-0.042503268, 0, -1.4986451, 0, 1, 0, 0.99909645, 0, -0.063755006, -0.17927623, 6.920723, -3.3442147)
 mesh = SubResource("ArrayMesh_d1vem")
-skeleton = NodePath("")
 
 [node name="meshWire2" type="MeshInstance3D" parent="meshes" unique_id=1954209121]
 transform = Transform3D(0.5, 0, 1.2990383, 0, 1, 0, -0.8660253, 0, 0.75, 0.5289898, 7.376835, 3.4630122)
 mesh = SubResource("ArrayMesh_d1vem")
-skeleton = NodePath("")
 
 [node name="chainlink4" type="MeshInstance3D" parent="meshes" unique_id=1457469262]
 transform = Transform3D(1.9470718e-07, 1, -4.371139e-08, 0, -4.371139e-08, -1, -1, 1.9470718e-07, -8.510922e-15, 4.943396, 0, 4)
 mesh = SubResource("ArrayMesh_yohq1")
-skeleton = NodePath("")
 surface_material_override/0 = SubResource("StandardMaterial3D_vnkl0")
 
 [node name="cols" type="StaticBody3D" parent="." unique_id=1538001571]

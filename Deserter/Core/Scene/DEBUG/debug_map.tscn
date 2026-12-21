@@ -198,7 +198,6 @@ shape = SubResource("ConcavePolygonShape3D_v6xxr")
 [node name="meshHotelRoom00" type="MeshInstance3D" parent="mesh" unique_id=277386271]
 transform = Transform3D(1, 0, 0, 0, 0, -1, 0, 1, 0, 0, 0, 0)
 mesh = SubResource("ArrayMesh_8a0r4")
-skeleton = NodePath("")
 surface_material_override/0 = SubResource("StandardMaterial3D_ybnut")
 surface_material_override/1 = SubResource("StandardMaterial3D_0a21t")
 surface_material_override/2 = SubResource("StandardMaterial3D_jwyf6")

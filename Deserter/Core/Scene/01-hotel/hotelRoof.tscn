@@ -598,13 +598,11 @@ autoplay = true
 [node name="meshHotelSign" type="MeshInstance3D" parent="mesh" unique_id=397453720]
 transform = Transform3D(1.2, 0, 0, 0, 1.2, 0, 0, 0, 0.5, -0.2191896, -0.18148845, 6.637205)
 mesh = SubResource("ArrayMesh_ogy2y")
-skeleton = NodePath("")
 surface_material_override/0 = SubResource("StandardMaterial3D_cpeoo")
 
 [node name="meshHotelRoof00" type="MeshInstance3D" parent="mesh" unique_id=1209114719]
 transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 0, -2)
 mesh = SubResource("ArrayMesh_krvbr")
-skeleton = NodePath("")
 surface_material_override/2 = SubResource("StandardMaterial3D_ms2t5")
 surface_material_override/5 = SubResource("StandardMaterial3D_x271s")
 
@@ -625,25 +623,21 @@ shape = SubResource("BoxShape3D_nvxna")
 [node name="meshHotelLadder" type="MeshInstance3D" parent="mesh/meshHotelRoof00" unique_id=1333942206]
 transform = Transform3D(0.7, 0, 0, 0, 1.2, 3.059797e-08, 0, -5.2453668e-08, 0.7, -1.5, -8, -7.9)
 mesh = SubResource("ArrayMesh_rwwff")
-skeleton = NodePath("")
 surface_material_override/0 = SubResource("StandardMaterial3D_x271s")
 
 [node name="chainlink" type="MeshInstance3D" parent="mesh" unique_id=1221621115]
 transform = Transform3D(-3.934025e-08, -1, 4.371139e-08, 0, -4.371139e-08, -1, 0.9, -4.371139e-08, 1.9106855e-15, 2, 0, -1.2)
 mesh = SubResource("ArrayMesh_hhuyk")
-skeleton = NodePath("")
 surface_material_override/0 = SubResource("StandardMaterial3D_ae31y")
 
 [node name="chainlink2" type="MeshInstance3D" parent="mesh" unique_id=1211036786]
 transform = Transform3D(-3.4969112e-08, -1, 4.371139e-08, 0, -4.371139e-08, -1, 0.8, -4.371139e-08, 1.9106855e-15, 2, 0, 2.2)
 mesh = SubResource("ArrayMesh_hhuyk")
-skeleton = NodePath("")
 surface_material_override/0 = SubResource("StandardMaterial3D_cuwdm")
 
 [node name="chainlink3" type="MeshInstance3D" parent="mesh" unique_id=1240303299]
 transform = Transform3D(1, 4.440892e-15, -1.9411757e-22, 0, -4.371139e-08, -1, -4.440892e-15, 1, -4.371139e-08, 3.992775, 0, 3.8369684)
 mesh = SubResource("ArrayMesh_hhuyk")
-skeleton = NodePath("")
 surface_material_override/0 = SubResource("StandardMaterial3D_1um6r")
 
 [node name="barrelMesh00" parent="mesh" unique_id=862646089 instance=ExtResource("16_2rcnj")]

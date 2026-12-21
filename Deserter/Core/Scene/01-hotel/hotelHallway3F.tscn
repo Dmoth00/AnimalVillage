@@ -509,23 +509,19 @@ shape = SubResource("BoxShape3D_1jm2t")
 [node name="meshHotelRoom00" type="MeshInstance3D" parent="Hallway" unique_id=1988017214]
 transform = Transform3D(1, 0, 0, 0, 0, -1, 0, 1, 0, 0, 0, 0)
 mesh = SubResource("ArrayMesh_8ob81")
-skeleton = NodePath("")
 
 [node name="bedMesh" type="MeshInstance3D" parent="Hallway" unique_id=2113927991]
 transform = Transform3D(5.284854e-08, -0.7000001, 3.059798e-08, -0.6937879, -4.8312106e-08, 0.093051754, -0.09305176, -3.7351644e-08, -0.6937878, -4.7663336, 0.85211146, 11.883213)
 layers = 32
 mesh = SubResource("ArrayMesh_a56bk")
-skeleton = NodePath("")
 
 [node name="closetMesh" type="MeshInstance3D" parent="Hallway" unique_id=116838946]
 transform = Transform3D(1, 0, 0, 0, 1, 4.371139e-08, 0, -4.371139e-08, 1, -5.7126884, -0.012619555, 10.41796)
 mesh = SubResource("ArrayMesh_idsak")
-skeleton = NodePath("")
 
 [node name="closetMesh2" type="MeshInstance3D" parent="Hallway" unique_id=367180236]
 transform = Transform3D(-4.3552742e-08, 0.08512134, -0.9963706, 3.7207701e-09, 0.9963706, 0.08512134, 1, 1.9106855e-15, -4.371139e-08, 13.565602, -0.012619555, 6.032391)
 mesh = SubResource("ArrayMesh_idsak")
-skeleton = NodePath("")
 
 [node name="hanger" type="MeshInstance3D" parent="Hallway/closetMesh2" unique_id=1631023016]
 transform = Transform3D(0.98038834, 0, -0.1970756, 0, 1, 0, 0.1970756, 0, 0.98038834, -0.7337053, 1.3573472, 0.07555103)
@@ -548,7 +544,6 @@ transform = Transform3D(-3.4969112e-08, 0.8, 3.4969112e-08, -0.8, -3.4969112e-08
 [node name="couchMesh00" type="MeshInstance3D" parent="Hallway" unique_id=790282294]
 transform = Transform3D(0.9472608, -0.7366793, -3.2201257e-08, 0.7366793, 0.9472608, 4.1406093e-08, -2.219924e-14, -5.2453654e-08, 1.1999996, 12.32016, 0.6515907, 6.493856)
 mesh = SubResource("ArrayMesh_1bvhy")
-skeleton = NodePath("")
 surface_material_override/1 = SubResource("StandardMaterial3D_1jm2t")
 
 [node name="mannequin" parent="Hallway" unique_id=1427859937 instance=ExtResource("30_e7sha")]

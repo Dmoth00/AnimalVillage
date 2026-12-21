@@ -83,9 +83,6 @@ albedo_texture = ExtResource("3_3qkb5")
 disable_receive_shadows = true
 billboard_mode = 3
 billboard_keep_scale = true
-particles_anim_h_frames = 1
-particles_anim_v_frames = 1
-particles_anim_loop = false
 
 [sub_resource type="QuadMesh" id="QuadMesh_lc8qr"]
 material = SubResource("StandardMaterial3D_vw5go")
@@ -163,7 +160,6 @@ script = ExtResource("1_xnfba")
 
 [node name="RadioMesh" type="MeshInstance3D" parent="." unique_id=57457357]
 mesh = SubResource("ArrayMesh_8y3wh")
-skeleton = NodePath("")
 
 [node name="col" type="CollisionShape3D" parent="." unique_id=976799912]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.191055, 0)

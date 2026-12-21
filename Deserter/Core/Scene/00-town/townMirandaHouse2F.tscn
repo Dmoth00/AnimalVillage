@@ -1076,9 +1076,8 @@ transform = Transform3D(-5.2453668e-08, -0.57365775, -1.0540005, 0, 1.0540005, -
 mesh = SubResource("PlaneMesh_ykndm")
 surface_material_override/0 = SubResource("StandardMaterial3D_25tw5")
 
-[node name="Hare" parent="Day" unique_id=46065814 node_paths=PackedStringArray("react") instance=ExtResource("29_8t8ns")]
+[node name="Hare" parent="Day" unique_id=46065814 instance=ExtResource("29_8t8ns")]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -2.6, 0, 3.5)
-react = NodePath("SpendTime")
 
 [node name="SpendTime" parent="Day/Hare" unique_id=1722464194 instance=ExtResource("31_1lvvx")]
 follow_viewport_enabled = true
@@ -1094,29 +1093,24 @@ transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, -1.5
 [node name="bedframeMesh" type="MeshInstance3D" parent="mesh/bed" unique_id=648925728]
 transform = Transform3D(-1.3, 0, -1.509958e-07, 0, 0.7, 0, 1.9629454e-07, 0, -1, 0, 0, -1.216289)
 mesh = SubResource("ArrayMesh_2277v")
-skeleton = NodePath("")
 surface_material_override/0 = SubResource("StandardMaterial3D_g8w71")
 
 [node name="matressMesh" type="MeshInstance3D" parent="mesh/bed" unique_id=164384998]
 transform = Transform3D(-1.3, 0, -1.509958e-07, 0, 0.7, 0, 1.9629454e-07, 0, -1, 0, 0.5190704, -1.2051845)
 mesh = SubResource("ArrayMesh_yto3p")
-skeleton = NodePath("")
 
 [node name="bedsheetsMesh00" type="MeshInstance3D" parent="mesh/bed/matressMesh" unique_id=857834945]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1.1, 0, 0, -0.104886055)
 mesh = SubResource("ArrayMesh_mkcbq")
-skeleton = NodePath("")
 surface_material_override/0 = SubResource("StandardMaterial3D_1lvvx")
 
 [node name="pillowMesh" type="MeshInstance3D" parent="mesh/bed" unique_id=320263139]
 transform = Transform3D(0.7, 0, 0, 0, 0.7, 0, 0, 0, 0.7, -0.6543522, 0.73505604, -0.07342577)
 mesh = SubResource("ArrayMesh_rdybe")
-skeleton = NodePath("")
 
 [node name="pillowMesh2" type="MeshInstance3D" parent="mesh/bed" unique_id=1392438049]
 transform = Transform3D(0.7, 0, 0, 0, 0.7, 0, 0, 0, 0.7, 0.61696434, 0.73505604, -0.07342577)
 mesh = SubResource("ArrayMesh_rdybe")
-skeleton = NodePath("")
 
 [node name="desk" type="Node3D" parent="mesh" unique_id=796083523]
 transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 1.2662053, 0, 6.478548)
@@ -1134,42 +1128,35 @@ skeleton = NodePath("../tableMesh")
 [node name="tableMesh" type="MeshInstance3D" parent="mesh/desk" unique_id=1935693948]
 transform = Transform3D(0.75, 0, 0, 0, 1, 0, 0, 0, 1.5, 0, 0, 0)
 mesh = SubResource("ArrayMesh_dlkp0")
-skeleton = NodePath("")
 surface_material_override/0 = SubResource("StandardMaterial3D_nmrnx")
 
 [node name="chairMesh01" type="MeshInstance3D" parent="mesh/desk" unique_id=713812917]
 transform = Transform3D(0.368143, 0, -1.47437, 0, 1, 0, 1.96583, 0, 0.276107, 0.5939, 0, -0.305409)
 mesh = SubResource("ArrayMesh_qf1pr")
-skeleton = NodePath("")
 surface_material_override/0 = SubResource("StandardMaterial3D_6qi7m")
 
 [node name="photo" type="MeshInstance3D" parent="mesh/desk" unique_id=1852576787]
 transform = Transform3D(-0.1795551, -0.076433964, 0.12453621, 0.0062200506, 0.17604329, 0.11437418, -0.17384262, 0.08524437, -0.124536194, 0.08320522, 0.95, 0.47854805)
 mesh = SubResource("ArrayMesh_8t8ns")
-skeleton = NodePath("")
 surface_material_override/1 = SubResource("StandardMaterial3D_do01d")
 
 [node name="bookPile" type="MeshInstance3D" parent="mesh/desk" unique_id=1097019088]
 transform = Transform3D(2.9812185e-08, 0, -2.5, 0, 2.5, 0, 2.5, 0, 2.9812185e-08, -0.109903336, 0.6960548, 0.9378624)
 mesh = SubResource("ArrayMesh_hobhm")
-skeleton = NodePath("")
 
 [node name="bookPile3" type="MeshInstance3D" parent="mesh/desk" unique_id=58313785]
 transform = Transform3D(-0.33154124, -5.856247e-08, -1.9723287, 3.019916e-07, -2, 8.620406e-09, -1.9723287, -2.9638434e-07, 0.33154124, -0.1099031, 1.0792168, -1.0621376)
 mesh = SubResource("ArrayMesh_hobhm")
-skeleton = NodePath("")
 
 [node name="lampMesh2" type="MeshInstance3D" parent="mesh/desk" unique_id=982260318]
 transform = Transform3D(-0.28774956, 0, 0.12316322, 0, 0.4, 0, -0.12316322, 0, -0.28774956, -0.45478845, 0.70745623, 0.108174324)
 mesh = SubResource("ArrayMesh_0tdnb")
-skeleton = NodePath("")
 surface_material_override/0 = SubResource("StandardMaterial3D_47pvv")
 surface_material_override/1 = SubResource("StandardMaterial3D_qasbl")
 
 [node name="closetMesh" type="MeshInstance3D" parent="mesh" unique_id=1085387506]
 transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 1.4725223, 0, 3.7220893)
 mesh = SubResource("ArrayMesh_j01r0")
-skeleton = NodePath("")
 
 [node name="hanger" type="MeshInstance3D" parent="mesh/closetMesh" unique_id=2015224335]
 transform = Transform3D(0.98038834, 0, -0.1970756, 0, 1, 0, 0.1970756, 0, 0.98038834, -0.7337053, 1.3573472, 0.07555103)
@@ -1209,7 +1196,6 @@ skeleton = NodePath("../..")
 [node name="calendarMesh" type="MeshInstance3D" parent="mesh/closetMesh" unique_id=1517755077]
 transform = Transform3D(-4.371139e-08, 0.3684326, 0.71011084, -1.5860327e-16, 0.71011084, -0.3684326, -1, -1.61047e-08, -3.103993e-08, 0.97034645, 1.1798006, -1.4305115e-06)
 mesh = SubResource("ArrayMesh_xs0df")
-skeleton = NodePath("")
 surface_material_override/0 = SubResource("StandardMaterial3D_s0ekc")
 
 [node name="CarpetMesh" type="MeshInstance3D" parent="mesh" unique_id=1462392882]
@@ -1221,33 +1207,27 @@ skeleton = NodePath("../..")
 [node name="nightstandMesh" type="MeshInstance3D" parent="mesh" unique_id=1013681563]
 transform = Transform3D(1, 0, 0, 0, 0.8, 0, 0, 0, 1, 0.45267868, 0, -1.595)
 mesh = SubResource("ArrayMesh_ykndm")
-skeleton = NodePath("")
 
 [node name="lampMesh" type="MeshInstance3D" parent="mesh/nightstandMesh" unique_id=883715731]
 transform = Transform3D(0.28774956, 0, -0.1231632, 0, 0.5, 0, 0.1231632, 0, 0.28774956, 0, 1.0015318, 0)
 mesh = SubResource("ArrayMesh_0tdnb")
-skeleton = NodePath("")
 surface_material_override/0 = SubResource("StandardMaterial3D_47pvv")
 surface_material_override/1 = SubResource("StandardMaterial3D_qasbl")
 
 [node name="shelfMesh" type="MeshInstance3D" parent="mesh" unique_id=1836560321]
 transform = Transform3D(0.25, 0, 0, 0, 0.75, 0, 0, 0, 1, 1.5130613, 0, -1.604281)
 mesh = SubResource("ArrayMesh_616k1")
-skeleton = NodePath("")
 
 [node name="bookPileMesh" type="MeshInstance3D" parent="mesh/shelfMesh" unique_id=1581334900]
 transform = Transform3D(8, 0, 0, 0, 2.6666667, 0, 0, 0, 2, -0.24153042, 1.7043246, 0.00928092)
 mesh = SubResource("ArrayMesh_hobhm")
-skeleton = NodePath("")
 
 [node name="bookPileMesh2" type="MeshInstance3D" parent="mesh/shelfMesh" unique_id=221092288]
 transform = Transform3D(-4.371139e-07, 0, 10, 0, 3.3333335, 0, -2.5, 0, -1.09278474e-07, -0.08429146, 0.6992135, 0.00928092)
 mesh = SubResource("ArrayMesh_hobhm")
-skeleton = NodePath("")
 
 [node name="MirandaHouse2Fb" type="MeshInstance3D" parent="mesh" unique_id=1892616919]
 mesh = SubResource("ArrayMesh_7580a")
-skeleton = NodePath("")
 surface_material_override/0 = SubResource("StandardMaterial3D_j01r0")
 surface_material_override/1 = SubResource("StandardMaterial3D_qwjgt")
 surface_material_override/2 = SubResource("StandardMaterial3D_uy87a")
@@ -1261,25 +1241,21 @@ skeleton = NodePath("../..")
 [node name="curtain_norod" type="MeshInstance3D" parent="mesh/window" unique_id=259776429]
 transform = Transform3D(0.24999999, -2.779392e-08, 2.6849305e-08, 9.17548e-09, -0.015815064, -0.6238998, 2.6647871e-08, 0.26619726, -0.037066594, -1.2064852, -0.7491195, -0.13448739)
 mesh = SubResource("ArrayMesh_7as4q")
-skeleton = NodePath("")
 surface_material_override/0 = SubResource("StandardMaterial3D_e4rr6")
 
 [node name="curtain_norod2" type="MeshInstance3D" parent="mesh/window" unique_id=444242172]
 transform = Transform3D(-0.08333333, -4.0518735e-09, -4.7031534e-10, -1.2496448e-11, 0.015815042, -0.6238998, 1.2677002e-09, -0.26619723, -0.037066504, 1.0192304, -0.7491194, -0.13448715)
 mesh = SubResource("ArrayMesh_7as4q")
-skeleton = NodePath("")
 surface_material_override/0 = SubResource("StandardMaterial3D_e4rr6")
 
 [node name="curtain_rod2" type="MeshInstance3D" parent="mesh/window" unique_id=1116172737]
 transform = Transform3D(-0.83333325, 7.36416e-08, -2.8659981e-08, -9.140552e-08, -0.34785318, -0.229367, -1.2893003e-07, -0.229367, 0.34785318, -0.23717213, 0.02327776, 0.60720825)
 mesh = SubResource("ArrayMesh_3u5nt")
-skeleton = NodePath("")
 surface_material_override/0 = SubResource("StandardMaterial3D_3yolu")
 
 [node name="teddyMesh" type="MeshInstance3D" parent="mesh" unique_id=1280868589]
 transform = Transform3D(0.70710677, 0, 0.70710677, 0, 1, 0, -0.70710677, 0, 0.70710677, -1.4949193, 0.94917107, -1.0094504)
 mesh = SubResource("ArrayMesh_y52og")
-skeleton = NodePath("")
 surface_material_override/0 = SubResource("StandardMaterial3D_ykndm")
 
 [node name="door" type="MeshInstance3D" parent="mesh" unique_id=1005258509]

@@ -142,7 +142,6 @@ shape = SubResource("ConcavePolygonShape3D_pcuhw")
 [node name="meshSingleRoom" type="MeshInstance3D" parent="mesh" unique_id=538455138]
 transform = Transform3D(1, 0, 0, 0, 0, -1, 0, 1, 0, 0, 0, 0)
 mesh = SubResource("ArrayMesh_scjt1")
-skeleton = NodePath("")
 surface_material_override/0 = SubResource("StandardMaterial3D_0fpor")
 surface_material_override/1 = SubResource("StandardMaterial3D_ko4v1")
 surface_material_override/2 = SubResource("StandardMaterial3D_y14cd")
@@ -150,7 +149,6 @@ surface_material_override/2 = SubResource("StandardMaterial3D_y14cd")
 [node name="door" type="MeshInstance3D" parent="mesh" unique_id=947625779]
 transform = Transform3D(1, 0, 0, 0, 0.894154, -0.447759, 0, 0.447759, 0.894154, 0, 0.91602, 5.4412074)
 mesh = SubResource("QuadMesh_1nnyl")
-skeleton = NodePath("")
 
 [node name="exit" parent="." unique_id=444387764 instance=ExtResource("6_4aggo")]
 transform = Transform3D(1, 0, -2.13163e-14, 0, 1, 0, 2.13163e-14, 0, 1, 0, 0, 5)

@@ -1,4 +1,4 @@
-[gd_scene load_steps=10 format=4 uid="uid://bvebicqyn50di"]
+[gd_scene format=4 uid="uid://bvebicqyn50di"]
 
 [ext_resource type="Texture2D" uid="uid://dh56wdnssuo7b" path="res://Assets/Textures/BarkTex01.png" id="1_og72x"]
 [ext_resource type="Texture2D" uid="uid://ck4u1gv0bd6v0" path="res://Assets/Textures/LeavesTex02.png" id="2_3esc6"]
@@ -89,22 +89,20 @@ shadow_mesh = SubResource("ArrayMesh_0c7nh")
 height = 4.7
 radius = 0.65
 
-[node name="tree00" type="Node3D"]
+[node name="tree00" type="Node3D" unique_id=497708021]
 transform = Transform3D(0.5, 0, 0, 0, 0.5, 0, 0, 0, 0.5, 0, 0, 0)
 
-[node name="tree0" type="MeshInstance3D" parent="."]
+[node name="tree0" type="MeshInstance3D" parent="." unique_id=2109271955]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.0658991, 0)
 visibility_range_end = 50.0
 mesh = SubResource("ArrayMesh_g3ahn")
-skeleton = NodePath("")
 
-[node name="leaves" type="MeshInstance3D" parent="."]
+[node name="leaves" type="MeshInstance3D" parent="." unique_id=203790717]
 visibility_range_end = 20.0
 mesh = SubResource("ArrayMesh_jxnfn")
-skeleton = NodePath("")
 
-[node name="StaticBody3D" type="StaticBody3D" parent="."]
+[node name="StaticBody3D" type="StaticBody3D" parent="." unique_id=91363505]
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="StaticBody3D"]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="StaticBody3D" unique_id=1998655539]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.36138, 0)
 shape = SubResource("CylinderShape3D_5u20p")

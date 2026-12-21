@@ -208,46 +208,38 @@ stream = ExtResource("16_xftri")
 [node name="barrelMesh00" type="MeshInstance3D" parent="meshes" unique_id=384387865]
 transform = Transform3D(0.66, 0, 0, 0, 0.66, 0, 0, 0, 0.66, 3.67416, 0, 3.63858)
 mesh = SubResource("ArrayMesh_x18no")
-skeleton = NodePath("")
 
 [node name="barrelMesh01" type="MeshInstance3D" parent="meshes" unique_id=2094466770]
 transform = Transform3D(0.66, 0, 0, 0, 0.66, 0, 0, 0, 0.66, 3.67416, 0, 2.63858)
 mesh = SubResource("ArrayMesh_x18no")
-skeleton = NodePath("")
 
 [node name="barrelMesh02" type="MeshInstance3D" parent="meshes" unique_id=547028257]
 transform = Transform3D(0.66, 0, 0, 0, 0.66, 0, 0, 0, 0.66, 2.67416, 0, 3.63858)
 mesh = SubResource("ArrayMesh_x18no")
-skeleton = NodePath("")
 
 [node name="barrelMesh03" type="MeshInstance3D" parent="meshes" unique_id=58612292]
 transform = Transform3D(0.66, 0, 0, 0, 0.66, 0, 0, 0, 0.66, -3.51239, 0, 3.63858)
 mesh = SubResource("ArrayMesh_x18no")
-skeleton = NodePath("")
 
 [node name="chainlink2" type="MeshInstance3D" parent="meshes" unique_id=341058475]
 transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, -4, -0.005485177, 1.49406)
 mesh = SubResource("ArrayMesh_gr2xu")
-skeleton = NodePath("")
 surface_material_override/0 = SubResource("StandardMaterial3D_1pni6")
 
 [node name="chainlink3" type="MeshInstance3D" parent="meshes" unique_id=381386733]
 transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, -0.0034325123, -0.005485177, 1.49406)
 mesh = SubResource("ArrayMesh_gr2xu")
-skeleton = NodePath("")
 surface_material_override/0 = SubResource("StandardMaterial3D_1pni6")
 
 [node name="chainlink4" type="MeshInstance3D" parent="meshes" unique_id=2061002891]
 transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, 3.9965675, -0.005485177, 1.49406)
 mesh = SubResource("ArrayMesh_gr2xu")
-skeleton = NodePath("")
 surface_material_override/0 = SubResource("StandardMaterial3D_1pni6")
 
 [node name="meshSingleRoom" type="MeshInstance3D" parent="meshes" unique_id=1372098709]
 transform = Transform3D(-4.37114e-08, 0, 1, 0, 1, 0, -1, 0, -4.37114e-08, 0, 0, 0)
 layers = 33
 mesh = ExtResource("1_vyfoy")
-skeleton = NodePath("")
 surface_material_override/0 = SubResource("StandardMaterial3D_p8o2w")
 surface_material_override/1 = SubResource("StandardMaterial3D_5wwdi")
 surface_material_override/2 = SubResource("StandardMaterial3D_37178")

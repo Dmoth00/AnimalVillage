@@ -234,7 +234,6 @@ unlockDialog = Array[String](["You unlocked it with the the [color=yellow]Stairw
 [node name="HotelStairs" type="MeshInstance3D" parent="mesh" unique_id=1223055610]
 transform = Transform3D(1, 0, 0, 0, 0, -1, 0, 1, 0, 0, 0, 0)
 mesh = SubResource("ArrayMesh_a57dp")
-skeleton = NodePath("")
 
 [node name="rod01" type="MeshInstance3D" parent="mesh" unique_id=1606806209]
 transform = Transform3D(-1, 0, 1.509958e-07, 0, 1, 0, -1.509958e-07, 0, -1, -4.7352858, 3.7673073, -1.0261877)
@@ -244,7 +243,6 @@ skeleton = NodePath("../rod00/floorsign01")
 [node name="floorsign02" type="MeshInstance3D" parent="mesh/rod01" unique_id=636007764]
 transform = Transform3D(-0.33, 0, -4.982861e-08, 0, 0.32999998, 0, 4.9828618e-08, 0, -0.32999998, -0.64727306, -0.33711934, 0.00080633163)
 mesh = ExtResource("12_qm143")
-skeleton = NodePath("")
 surface_material_override/0 = SubResource("StandardMaterial3D_a57dp")
 
 [node name="rod00" type="MeshInstance3D" parent="mesh" unique_id=1311567836]
@@ -255,7 +253,6 @@ skeleton = NodePath("floorsign01")
 [node name="floorsign01" type="MeshInstance3D" parent="mesh/rod00" unique_id=174865381]
 transform = Transform3D(-0.33, 0, -4.982861e-08, 0, 0.32999998, 0, 4.9828618e-08, 0, -0.32999998, 0.6727903, -0.38083625, -8.940697e-08)
 mesh = ExtResource("12_qm143")
-skeleton = NodePath("")
 surface_material_override/0 = SubResource("StandardMaterial3D_w2n64")
 
 [node name="hole" type="MeshInstance3D" parent="mesh" unique_id=1183375135]
@@ -272,7 +269,6 @@ skeleton = NodePath("../../exits/Door3F")
 [node name="plate" type="MeshInstance3D" parent="mesh" unique_id=823180485]
 transform = Transform3D(0.5, 0, 1.0658139e-14, 0, 1, 0, -5.3290697e-15, 0, 1, -1, -0.9939898, 3.1044555)
 mesh = ExtResource("12_qm143")
-skeleton = NodePath("")
 surface_material_override/0 = SubResource("StandardMaterial3D_xqfl4")
 
 [node name="floor_decal" type="Decal" parent="mesh" unique_id=2026927767]

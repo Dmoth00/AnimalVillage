@@ -96,7 +96,6 @@ radius = 0.825635
 
 [node name="fountainMesh" type="MeshInstance3D" unique_id=2097497352]
 mesh = SubResource("ArrayMesh_s6vdo")
-skeleton = NodePath("")
 surface_material_override/0 = SubResource("StandardMaterial3D_dbop3")
 surface_material_override/1 = SubResource("ShaderMaterial_wrcaq")
 

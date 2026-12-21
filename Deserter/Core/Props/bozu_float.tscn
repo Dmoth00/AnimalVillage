@@ -107,6 +107,7 @@ bones/0/enabled = true
 bones/0/position = Vector3(0, 0, 0)
 bones/0/rotation = Quaternion(0.70710677, -1.3767878e-07, -1.3767878e-07, 0.70710677)
 bones/0/scale = Vector3(1, 1, 1)
+bones/0/skin_scale = Vector3(1, 1, 1)
 bones/1/name = "root"
 bones/1/parent = 0
 bones/1/rest = Transform3D(1, -9.1062305e-12, -8.901013e-07, 8.772929e-12, 1, -3.7445392e-07, 8.901013e-07, 3.7445392e-07, 1, -1.1949177e-06, -1.2329011, -3.068526)
@@ -114,6 +115,7 @@ bones/1/enabled = true
 bones/1/position = Vector3(-1.2380348e-06, -1.127948, -3.020086)
 bones/1/rotation = Quaternion(-0.026946478, -4.4488925e-07, -1.1988161e-08, 0.9996369)
 bones/1/scale = Vector3(1, 1, 1)
+bones/1/skin_scale = Vector3(1, 1, 1)
 bones/2/name = "sheet"
 bones/2/parent = 1
 bones/2/rest = Transform3D(1, 1.1413924e-06, -9.2923335e-07, -8.4868134e-07, -0.06865262, -0.9976406, -1.2024938e-06, 0.9976406, -0.06865262, 1.5067842e-07, 1.2734201, -7.3042844e-07)
@@ -121,6 +123,7 @@ bones/2/enabled = true
 bones/2/position = Vector3(1.5067842e-07, 1.2734201, -7.3042844e-07)
 bones/2/rotation = Quaternion(0.73802716, 9.252901e-08, -7.3006925e-07, 0.6747711)
 bones/2/scale = Vector3(1, 0.99999994, 0.99999994)
+bones/2/skin_scale = Vector3(1, 1, 1)
 bones/3/name = "legs"
 bones/3/parent = 2
 bones/3/rest = Transform3D(1, 3.9449425e-08, 1.3599056e-07, -5.451961e-08, 0.99363303, 0.11266489, -1.3068016e-07, -0.11266489, 0.99363303, 2.4868996e-14, 1.4146285, -3.7252563e-09)
@@ -128,6 +131,7 @@ bones/3/enabled = true
 bones/3/position = Vector3(2.4868996e-14, 1.4146285, -3.7252563e-09)
 bones/3/rotation = Quaternion(0.059950568, 5.88999e-08, -1.1409105e-07, 0.9982014)
 bones/3/scale = Vector3(1, 1, 1)
+bones/3/skin_scale = Vector3(1, 1, 1)
 bones/4/name = "head"
 bones/4/parent = 1
 bones/4/rest = Transform3D(1, -1.2563671e-06, -4.7296973e-07, 7.023075e-07, 0.18935078, 0.9819095, -1.1440816e-06, -0.9819095, 0.18935078, -5.758992e-14, 1.2734201, -1.5172498e-08)
@@ -135,10 +139,12 @@ bones/4/enabled = true
 bones/4/position = Vector3(-5.758992e-14, 1.2734201, -1.5172498e-08)
 bones/4/rotation = Quaternion(-0.6798969, 1.8073362e-07, 6.4643245e-07, 0.7333078)
 bones/4/scale = Vector3(1, 1, 1)
+bones/4/skin_scale = Vector3(1, 1, 1)
 
 [node name="BozuMesh" type="MeshInstance3D" parent="BozuArm/Skeleton3D" unique_id=925769115]
 mesh = SubResource("ArrayMesh_x3u5a")
 skin = SubResource("Skin_iueno")
+skeleton = NodePath("..")
 
 [node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=726977292]
 libraries/ = SubResource("AnimationLibrary_dkofc")

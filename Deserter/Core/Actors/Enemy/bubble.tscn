@@ -44,9 +44,6 @@ vertex_color_use_as_albedo = true
 albedo_texture = ExtResource("2_lh7k8")
 billboard_mode = 3
 billboard_keep_scale = true
-particles_anim_h_frames = 1
-particles_anim_v_frames = 1
-particles_anim_loop = false
 
 [sub_resource type="QuadMesh" id="QuadMesh_wyew2"]
 material = SubResource("StandardMaterial3D_evsil")
@@ -115,7 +112,6 @@ pitch_scale = 0.5
 [node name="mesh02" type="MeshInstance3D" parent="." unique_id=222369789]
 transform = Transform3D(0.5, 0, 0, 0, 0.5, 0, 0, 0, 0.100000024, 0, 1, 0)
 mesh = ExtResource("5_spu2n")
-skeleton = NodePath("")
 surface_material_override/0 = SubResource("StandardMaterial3D_qltc4")
 
 [node name="shadow" type="Decal" parent="mesh02" unique_id=1394141349]

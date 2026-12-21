@@ -534,7 +534,6 @@ shape = SubResource("BoxShape3D_68go6")
 transform = Transform3D(1, 0, 0, 0, 0, -1, 0, 1, 0, 0, 0, 0)
 layers = 33
 mesh = SubResource("ArrayMesh_klk5d")
-skeleton = NodePath("")
 surface_material_override/0 = SubResource("StandardMaterial3D_1w6xj")
 surface_material_override/1 = SubResource("StandardMaterial3D_ra270")
 surface_material_override/2 = SubResource("StandardMaterial3D_8i24j")
@@ -542,25 +541,21 @@ surface_material_override/2 = SubResource("StandardMaterial3D_8i24j")
 [node name="boards01" type="MeshInstance3D" parent="mesh" unique_id=845082395]
 transform = Transform3D(1.1950002, -1.1510619e-07, 7.400129e-08, -1.959673e-08, 0.43607935, 0.89990824, -1.6234728e-07, -0.89990824, 0.43607935, 5.5548115, 0.91417086, 13.495474)
 mesh = SubResource("ArrayMesh_vgv1n")
-skeleton = NodePath("")
 surface_material_override/0 = SubResource("StandardMaterial3D_10rf3")
 
 [node name="boards02" type="MeshInstance3D" parent="mesh" unique_id=765071957]
 transform = Transform3D(1.1950002, -1.1510619e-07, 7.400129e-08, -1.959673e-08, 0.43607935, 0.89990824, -1.6234728e-07, -0.89990824, 0.43607935, -6.4451885, 0.91417086, 13.495474)
 mesh = SubResource("ArrayMesh_vgv1n")
-skeleton = NodePath("")
 surface_material_override/0 = SubResource("StandardMaterial3D_10rf3")
 
 [node name="boards03" type="MeshInstance3D" parent="mesh" unique_id=1577056402]
 transform = Transform3D(1.1011215e-07, 0.89990824, -0.43607935, -1.959672e-08, 0.43607935, 0.89990824, 1.1950002, -7.576995e-08, 5.493965e-08, -15.4451885, 0.91417086, 5.495474)
 mesh = SubResource("ArrayMesh_vgv1n")
-skeleton = NodePath("")
 surface_material_override/0 = SubResource("StandardMaterial3D_10rf3")
 
 [node name="boards04" type="MeshInstance3D" parent="mesh" unique_id=616669703]
 transform = Transform3D(1.1011215e-07, 0.89990824, -0.43607935, -1.959672e-08, 0.43607935, 0.89990824, 1.1950002, -7.576995e-08, 5.493965e-08, -15.4451885, 0.91417086, -6.504526)
 mesh = SubResource("ArrayMesh_vgv1n")
-skeleton = NodePath("")
 surface_material_override/0 = SubResource("StandardMaterial3D_10rf3")
 
 [node name="floorsign00" type="MeshInstance3D" parent="mesh" unique_id=365192449]
@@ -576,34 +571,28 @@ surface_material_override/0 = SubResource("StandardMaterial3D_1xpxg")
 [node name="closetMesh" type="MeshInstance3D" parent="mesh" unique_id=1027178458]
 transform = Transform3D(-4.222196e-08, -0.25881907, 0.9659258, -1.131334e-08, 0.9659258, 0.25881907, -1, 1.9106855e-15, -4.371139e-08, 11.511328, -0.012619555, 1.4179602)
 mesh = SubResource("ArrayMesh_odk0m")
-skeleton = NodePath("")
 surface_material_override/0 = SubResource("StandardMaterial3D_vb4ev")
 
 [node name="barrelMesh00" type="MeshInstance3D" parent="mesh" unique_id=1793305686]
 transform = Transform3D(-4.371139e-08, 1, 0, -1, -4.371139e-08, 0, 0, 0, 1, 11.052719, 0.43604207, 2.9688563)
 mesh = SubResource("ArrayMesh_x18no")
-skeleton = NodePath("")
 
 [node name="barrelMesh01" type="MeshInstance3D" parent="mesh" unique_id=610746038]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 13.486563, 0, -0.34257874)
 mesh = SubResource("ArrayMesh_x18no")
-skeleton = NodePath("")
 
 [node name="couchMesh00" type="MeshInstance3D" parent="mesh" unique_id=944847907]
 transform = Transform3D(1.1907252, 0.14890364, 6.5088033e-09, -0.14890364, 1.1907252, 5.204825e-08, -1.7899355e-14, -5.245365e-08, 1.1999996, 12.722634, 0.20649564, 1.7349088)
 mesh = SubResource("ArrayMesh_7f57v")
-skeleton = NodePath("")
 surface_material_override/1 = SubResource("StandardMaterial3D_ggbkp")
 
 [node name="matressMesh" type="MeshInstance3D" parent="mesh" unique_id=923770622]
 transform = Transform3D(-0.044199202, 0.34696275, -0.9368366, 0.96225005, 0.26686868, 0.053438216, 0.2685535, -0.89910936, -0.34566045, 12.492582, 0.8565836, 0.31652975)
 mesh = SubResource("ArrayMesh_maxpk")
-skeleton = NodePath("")
 
 [node name="chainlink00" type="MeshInstance3D" parent="mesh" unique_id=1393881955]
 transform = Transform3D(-5.6824803e-08, -1, 4.371139e-08, 0, -4.371139e-08, -1, 1.3, -4.371139e-08, 1.9106855e-15, -5, 0, -12.5)
 mesh = SubResource("ArrayMesh_qsxwa")
-skeleton = NodePath("")
 surface_material_override/0 = SubResource("StandardMaterial3D_qx034")
 surface_material_override/1 = SubResource("StandardMaterial3D_m78vd")
 

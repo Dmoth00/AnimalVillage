@@ -1997,14 +1997,12 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.555457, -0.6799998, -19.02
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.79163, 0.35684013, 2.165741)
 visibility_range_end = 60.0
 mesh = SubResource("ArrayMesh_u7w30")
-skeleton = NodePath("")
 surface_material_override/0 = SubResource("StandardMaterial3D_7toy8")
 
 [node name="brushMesh_03" type="MeshInstance3D" parent="mesh" unique_id=1410692688]
 transform = Transform3D(1, 0, 0, 0, 0, -1, 0, 1, 0, 0.09093666, 0.41355038, 4.6315536)
 visibility_range_end = 50.0
 mesh = SubResource("ArrayMesh_g0ac1")
-skeleton = NodePath("")
 surface_material_override/0 = SubResource("StandardMaterial3D_qevbg")
 
 [node name="homebaseMesh_02" type="MeshInstance3D" parent="mesh" unique_id=1084428643]
@@ -2012,7 +2010,6 @@ transform = Transform3D(1, 0, 0, 0, 0, -1, 0, 1, 0, 0.24072838, 0.71171, 1.71427
 lod_bias = 50.0
 visibility_range_end = 50.0
 mesh = SubResource("ArrayMesh_cqwvq")
-skeleton = NodePath("")
 surface_material_override/0 = SubResource("StandardMaterial3D_bijie")
 surface_material_override/1 = SubResource("StandardMaterial3D_usd3r")
 surface_material_override/2 = SubResource("StandardMaterial3D_7faw1")
@@ -2021,7 +2018,6 @@ surface_material_override/2 = SubResource("StandardMaterial3D_7faw1")
 transform = Transform3D(1, 0, 0, 0, 0, -1, 0, 1, 0, 0.0030002594, -3.7989998, -0.028999329)
 visibility_range_end = 50.0
 mesh = SubResource("ArrayMesh_6vfcu")
-skeleton = NodePath("")
 surface_material_override/0 = SubResource("StandardMaterial3D_7toy8")
 surface_material_override/1 = SubResource("StandardMaterial3D_qcks0")
 surface_material_override/2 = SubResource("StandardMaterial3D_5fmyq")
@@ -2043,13 +2039,11 @@ transform = Transform3D(1, 0, 0, 0, -4.37114e-08, 1, 0, -1, -4.37114e-08, -5.663
 transform = Transform3D(1.2, 0, 0, 0, 0.8, 0, 0, 0, 1.2, 0, 0, 0)
 visibility_range_end = 50.0
 mesh = SubResource("ArrayMesh_yerwu")
-skeleton = NodePath("")
 
 [node name="leaves" type="MeshInstance3D" parent="mesh/wellMesh/tree00" unique_id=857691819]
 transform = Transform3D(1.2, 0, 0, 0, 0.584558, 0.270492, 0, -0.135246, 1.16912, 0, 1.56593, 0.0773239)
 visibility_range_end = 30.0
 mesh = SubResource("ArrayMesh_jxnfn")
-skeleton = NodePath("")
 
 [node name="StaticBody3D" type="StaticBody3D" parent="mesh/wellMesh/tree00" unique_id=342339195]
 
@@ -2061,7 +2055,6 @@ shape = SubResource("CylinderShape3D_a4cx0")
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.541321, 0.030820131, 16.849602)
 visibility_range_end = 50.0
 mesh = SubResource("ArrayMesh_bsawl")
-skeleton = NodePath("")
 surface_material_override/0 = SubResource("StandardMaterial3D_ei077")
 surface_material_override/1 = SubResource("StandardMaterial3D_kuthe")
 surface_material_override/2 = SubResource("StandardMaterial3D_4yych")
@@ -2083,13 +2076,11 @@ visibility_range_end = 20.0
 transform = Transform3D(0.999851, -0.0151348, -0.00833452, 0.0172779, 0.875831, 0.482309, 0, -0.482381, 0.875962, -0.181688, -0.300138, -4.30321)
 visibility_range_end = 20.0
 mesh = SubResource("QuadMesh_jnrcy")
-skeleton = NodePath("")
 
 [node name="gateMesh_00" type="MeshInstance3D" parent="mesh/townMesh_00" unique_id=1639433793]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.28982, -1.36471, 11.4959)
 visibility_range_end = 50.0
 mesh = SubResource("ArrayMesh_fepur")
-skeleton = NodePath("")
 surface_material_override/0 = SubResource("StandardMaterial3D_300cf")
 
 [node name="posters2" type="Node3D" parent="mesh/townMesh_00" unique_id=404303766]
@@ -2099,49 +2090,42 @@ transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, -2.111
 transform = Transform3D(0.114088, -0.042607, 0.992557, -3.50691e-09, 0.99908, 0.042887, -0.993471, -0.00489288, 0.113983, 0.0143185, 0.853984, 1.63319)
 visibility_range_end = 20.0
 mesh = SubResource("QuadMesh_dhoo7")
-skeleton = NodePath("")
 surface_material_override/0 = SubResource("StandardMaterial3D_j10te")
 
 [node name="MissingP_01" type="MeshInstance3D" parent="mesh/townMesh_00/posters2" unique_id=253508464]
 transform = Transform3D(0.108208, -0.0426352, 0.993214, -1.13046e-09, 0.99908, 0.042887, -0.994128, -0.0046407, 0.108108, 0.0679646, 0.693399, 0.903763)
 visibility_range_end = 20.0
 mesh = SubResource("QuadMesh_dhoo7")
-skeleton = NodePath("")
 surface_material_override/0 = SubResource("StandardMaterial3D_j10te")
 
 [node name="MissingP_02" type="MeshInstance3D" parent="mesh/townMesh_00/posters2" unique_id=1925471954]
 transform = Transform3D(0.0848778, -0.0427323, 0.995475, -1.87465e-09, 0.99908, 0.042887, -0.996391, -0.00364016, 0.0847997, 0.231913, 0.893201, -1.22828)
 visibility_range_end = 20.0
 mesh = SubResource("QuadMesh_dhoo7")
-skeleton = NodePath("")
 surface_material_override/0 = SubResource("StandardMaterial3D_j10te")
 
 [node name="MissingP_04" type="MeshInstance3D" parent="mesh/townMesh_00/posters2" unique_id=2012373811]
 transform = Transform3D(-4.36712e-08, -0.042887, 0.99908, -1.87465e-09, 0.99908, 0.042887, -1, 0, -4.37114e-08, 0.0673542, 0.898404, -3.98572)
 visibility_range_end = 20.0
 mesh = SubResource("QuadMesh_dhoo7")
-skeleton = NodePath("")
 surface_material_override/0 = SubResource("StandardMaterial3D_8hiwk")
 
 [node name="MissingP_03" type="MeshInstance3D" parent="mesh/townMesh_00/posters2" unique_id=1821597923]
 transform = Transform3D(-0.198, -0.042038, 0.9793, -2.50821e-09, 0.99908, 0.042887, -0.980202, 0.00849161, -0.197817, 0.034853, 0.612651, -4.98572)
 visibility_range_end = 20.0
 mesh = SubResource("QuadMesh_dhoo7")
-skeleton = NodePath("")
 surface_material_override/0 = SubResource("StandardMaterial3D_j10te")
 
 [node name="MissingP_05" type="MeshInstance3D" parent="mesh/townMesh_00/posters2" unique_id=1184004671]
 transform = Transform3D(-4.36712e-08, -0.042887, 0.99908, -1.87465e-09, 0.99908, 0.042887, -1, 0, -4.37114e-08, 0.0398731, 0.850585, -5.95187)
 visibility_range_end = 20.0
 mesh = SubResource("QuadMesh_dhoo7")
-skeleton = NodePath("")
 surface_material_override/0 = SubResource("StandardMaterial3D_j10te")
 
 [node name="townMesh_01" type="MeshInstance3D" parent="mesh" unique_id=1716078819]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -10.394, 0.04921031, 14.580704)
 visibility_range_end = 50.0
 mesh = SubResource("ArrayMesh_t10jq")
-skeleton = NodePath("")
 surface_material_override/0 = SubResource("StandardMaterial3D_7toy8")
 
 [node name="anim_curtains" type="AnimationPlayer" parent="mesh/townMesh_01" unique_id=98788396]
@@ -2155,7 +2139,6 @@ script = ExtResource("27_awasg")
 transform = Transform3D(1, 0, 0, 0, 0.399581, 0.916698, 0, -0.916698, 0.399581, 4.81672, -0.677682, 4.96295)
 visibility_range_end = 20.0
 mesh = SubResource("ArrayMesh_sdyf1")
-skeleton = NodePath("")
 surface_material_override/0 = SubResource("StandardMaterial3D_p1ict")
 
 [node name="posters" type="Node3D" parent="mesh/townMesh_01" unique_id=1982610675]
@@ -2165,49 +2148,42 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.00002, -0.342766, 10)
 transform = Transform3D(-4.36712e-08, -0.042887, 0.99908, -1.87465e-09, 0.99908, 0.042887, -1, 2.77541e-17, -4.37114e-08, 0.165651, 0.853984, 0.258949)
 visibility_range_end = 20.0
 mesh = SubResource("QuadMesh_dhoo7")
-skeleton = NodePath("")
 surface_material_override/0 = SubResource("StandardMaterial3D_j10te")
 
 [node name="MissingP_01" type="MeshInstance3D" parent="mesh/townMesh_01/posters" unique_id=472309866]
 transform = Transform3D(-4.36712e-08, -0.042887, 0.99908, -1.87465e-09, 0.99908, 0.042887, -1, 2.77541e-17, -4.37114e-08, 0.165651, 0.693399, -0.420635)
 visibility_range_end = 20.0
 mesh = SubResource("QuadMesh_dhoo7")
-skeleton = NodePath("")
 surface_material_override/0 = SubResource("StandardMaterial3D_j10te")
 
 [node name="MissingP_02" type="MeshInstance3D" parent="mesh/townMesh_01/posters" unique_id=601729762]
 transform = Transform3D(-4.36712e-08, -0.042887, 0.99908, -1.87465e-09, 0.99908, 0.042887, -1, 2.77541e-17, -4.37114e-08, 0.169062, 0.905469, -1.22828)
 visibility_range_end = 20.0
 mesh = SubResource("QuadMesh_dhoo7")
-skeleton = NodePath("")
 surface_material_override/0 = SubResource("StandardMaterial3D_j10te")
 
 [node name="MissingP_04" type="MeshInstance3D" parent="mesh/townMesh_01/posters" unique_id=1782993660]
 transform = Transform3D(-4.36712e-08, -0.042887, 0.99908, -1.87465e-09, 0.99908, 0.042887, -1, 2.77541e-17, -4.37114e-08, 0.174641, 0.898404, -3.98572)
 visibility_range_end = 20.0
 mesh = SubResource("QuadMesh_dhoo7")
-skeleton = NodePath("")
 surface_material_override/0 = SubResource("StandardMaterial3D_j10te")
 
 [node name="MissingP_03" type="MeshInstance3D" parent="mesh/townMesh_01/posters" unique_id=368801587]
 transform = Transform3D(-4.36712e-08, -0.042887, 0.99908, -1.87465e-09, 0.99908, 0.042887, -1, 2.77541e-17, -4.37114e-08, 0.169916, 0.612651, -4.98572)
 visibility_range_end = 20.0
 mesh = SubResource("QuadMesh_dhoo7")
-skeleton = NodePath("")
 surface_material_override/0 = SubResource("StandardMaterial3D_j10te")
 
 [node name="MissingP_05" type="MeshInstance3D" parent="mesh/townMesh_01/posters" unique_id=595515810]
 transform = Transform3D(-4.36712e-08, -0.042887, 0.99908, -1.87465e-09, 0.99908, 0.042887, -1, 2.77541e-17, -4.37114e-08, 0.171694, 0.850585, -5.56702)
 visibility_range_end = 20.0
 mesh = SubResource("QuadMesh_dhoo7")
-skeleton = NodePath("")
 surface_material_override/0 = SubResource("StandardMaterial3D_j10te")
 
 [node name="houseA" type="MeshInstance3D" parent="mesh/townMesh_01" unique_id=177670660]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.13672, -0.0487168, -2.62477)
 visibility_range_end = 50.0
 mesh = SubResource("ArrayMesh_y6mt8")
-skeleton = NodePath("")
 surface_material_override/0 = SubResource("StandardMaterial3D_kuthe")
 surface_material_override/1 = SubResource("StandardMaterial3D_8xsx3")
 surface_material_override/2 = SubResource("StandardMaterial3D_re4yj")
@@ -2223,14 +2199,12 @@ surface_material_override/11 = SubResource("StandardMaterial3D_322hk")
 transform = Transform3D(0.9961947, -0.087155774, 0, 0.087155774, 0.9961947, 0, 0, 0, 1, -1.48392, 4.42457, -0.945747)
 visibility_range_end = 20.0
 mesh = SubResource("ArrayMesh_b3an7")
-skeleton = NodePath("")
 surface_material_override/0 = SubResource("StandardMaterial3D_misex")
 
 [node name="ShedA4" type="MeshInstance3D" parent="mesh/townMesh_01" unique_id=581793853]
 transform = Transform3D(-0.9, -7.86805e-08, 3.43923e-15, -7.86805e-08, 0.9, -3.93403e-08, 0, -3.93403e-08, -0.9, 0.376428, -0.35429, 6.94467)
 visibility_range_end = 50.0
 mesh = ExtResource("35_ok7da")
-skeleton = NodePath("")
 surface_material_override/2 = SubResource("StandardMaterial3D_mkhi8")
 
 [node name="tree01" parent="mesh/townMesh_01" unique_id=913438589 instance=ExtResource("36_fuftv")]
@@ -2240,7 +2214,6 @@ transform = Transform3D(1.04108, 0.45209, 0, -0.45209, 1.04108, 0, 0, 0, 1.135, 
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9.663002, 1.3360004, -16.369995)
 visibility_range_end = 50.0
 mesh = SubResource("ArrayMesh_xjefc")
-skeleton = NodePath("")
 surface_material_override/0 = SubResource("StandardMaterial3D_8xsx3")
 surface_material_override/1 = SubResource("StandardMaterial3D_322hk")
 surface_material_override/2 = SubResource("StandardMaterial3D_pnnlc")
@@ -2250,14 +2223,12 @@ surface_material_override/3 = SubResource("StandardMaterial3D_wvsuo")
 transform = Transform3D(1.4247, 0.312849, 2.73501e-08, -2.42432e-15, -4.37114e-08, 2, 0.469273, -0.949803, -8.30344e-08, 0.126583, -2.27575, 4.8998)
 visibility_range_end = 20.0
 mesh = SubResource("ArrayMesh_wvapp")
-skeleton = NodePath("")
 surface_material_override/0 = SubResource("StandardMaterial3D_qstn7")
 
 [node name="IronBarsMesh4" type="MeshInstance3D" parent="mesh/HouseB" unique_id=1082592182]
 transform = Transform3D(1.47745, -0.159319, 0.133587, -0.120135, -0.0785434, 1.98738, -0.229601, -0.984098, -0.180245, 2.1107, -2.25401, 4.1799)
 visibility_range_end = 20.0
 mesh = SubResource("ArrayMesh_wvapp")
-skeleton = NodePath("")
 surface_material_override/0 = SubResource("StandardMaterial3D_qstn7")
 
 [node name="tree02" type="Node3D" parent="mesh/HouseB" unique_id=179808669]
@@ -2267,13 +2238,11 @@ transform = Transform3D(1, 0, 0, 0, 1, 4.37114e-08, 0, -4.37114e-08, 1, -5.32701
 transform = Transform3D(1.2, 0, 0, 0, 0.8, 0, 0, 0, 1.2, 0, 0, 0)
 visibility_range_end = 50.0
 mesh = SubResource("ArrayMesh_yerwu")
-skeleton = NodePath("")
 
 [node name="leaves" type="MeshInstance3D" parent="mesh/HouseB/tree02" unique_id=1666021569]
 transform = Transform3D(1.2, 0, 0, 0, 0.584558, 0.270492, 0, -0.135246, 1.16912, 0, 1.56593, 0.0773239)
 visibility_range_end = 20.0
 mesh = SubResource("ArrayMesh_jxnfn")
-skeleton = NodePath("")
 
 [node name="StaticBody3D" type="StaticBody3D" parent="mesh/HouseB/tree02" unique_id=364430198]
 
@@ -2285,7 +2254,6 @@ shape = SubResource("CylinderShape3D_a4cx0")
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16.660301, 0.5693803, -1.9041061)
 visibility_range_end = 50.0
 mesh = SubResource("ArrayMesh_gwb2b")
-skeleton = NodePath("")
 surface_material_override/0 = SubResource("StandardMaterial3D_8xsx3")
 surface_material_override/1 = SubResource("StandardMaterial3D_322hk")
 surface_material_override/2 = SubResource("StandardMaterial3D_pnnlc")
@@ -2296,7 +2264,6 @@ surface_material_override/4 = SubResource("StandardMaterial3D_ec6xa")
 transform = Transform3D(-4.37114e-08, 0, 1, 0, 1, 0, -1, 0, -4.37114e-08, 1.7234, -0.78035, 6.72765)
 visibility_range_end = 50.0
 mesh = SubResource("ArrayMesh_rkcdw")
-skeleton = NodePath("")
 surface_material_override/0 = SubResource("StandardMaterial3D_7faw1")
 surface_material_override/1 = SubResource("StandardMaterial3D_qevbg")
 
@@ -2304,7 +2271,6 @@ surface_material_override/1 = SubResource("StandardMaterial3D_qevbg")
 transform = Transform3D(-4.37114e-08, 0, 1, 0, 1, 0, -1, 0, -4.37114e-08, 1.7234, -0.78035, 4.72765)
 visibility_range_end = 50.0
 mesh = SubResource("ArrayMesh_rkcdw")
-skeleton = NodePath("")
 surface_material_override/0 = SubResource("StandardMaterial3D_7faw1")
 surface_material_override/1 = SubResource("StandardMaterial3D_qevbg")
 
@@ -2312,7 +2278,6 @@ surface_material_override/1 = SubResource("StandardMaterial3D_qevbg")
 transform = Transform3D(-4.37114e-08, 0, 1, 0, 1, 0, -1, 0, -4.37114e-08, 1.7234, -0.78035, 2.72765)
 visibility_range_end = 50.0
 mesh = SubResource("ArrayMesh_rkcdw")
-skeleton = NodePath("")
 surface_material_override/0 = SubResource("StandardMaterial3D_7faw1")
 surface_material_override/1 = SubResource("StandardMaterial3D_qevbg")
 
@@ -2320,7 +2285,6 @@ surface_material_override/1 = SubResource("StandardMaterial3D_qevbg")
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -13.2246, 1.3357201, -16.3703)
 visibility_range_end = 50.0
 mesh = SubResource("ArrayMesh_p4yux")
-skeleton = NodePath("")
 surface_material_override/0 = SubResource("StandardMaterial3D_8xsx3")
 surface_material_override/1 = SubResource("StandardMaterial3D_322hk")
 surface_material_override/2 = SubResource("StandardMaterial3D_pnnlc")

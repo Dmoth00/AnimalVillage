@@ -46,4 +46,3 @@ shadow_mesh = SubResource("ArrayMesh_h6dor")
 transform = Transform3D(1.5, 0, 0, 0, 1.5, 0, 0, 0, 1.5, 0, 0, 0)
 cast_shadow = 3
 mesh = SubResource("ArrayMesh_gxubu")
-skeleton = NodePath("")

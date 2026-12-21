@@ -834,155 +834,129 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.5, -2, -10)
 [node name="PipeWay00" type="MeshInstance3D" parent="mesh" unique_id=2044241662]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -1, -24.322824)
 mesh = SubResource("ArrayMesh_10bpy")
-skeleton = NodePath("")
 surface_material_override/0 = SubResource("StandardMaterial3D_08xri")
 
 [node name="Pipecap" type="MeshInstance3D" parent="mesh/PipeWay00" unique_id=110223695]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 2.8078156)
 mesh = SubResource("ArrayMesh_acjuq")
-skeleton = NodePath("")
 surface_material_override/0 = SubResource("StandardMaterial3D_n3h2a")
 surface_material_override/1 = SubResource("StandardMaterial3D_yi8yo")
 
 [node name="doorMetalMesh00" type="MeshInstance3D" parent="mesh/PipeWay00/Pipecap" unique_id=1227703705]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.5, -1, 0)
 mesh = SubResource("ArrayMesh_ipd6q")
-skeleton = NodePath("")
 surface_material_override/0 = SubResource("StandardMaterial3D_6hstm")
 
 [node name="Pipeshadow" type="MeshInstance3D" parent="mesh/PipeWay00" unique_id=854800940]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 2.1366978)
 mesh = SubResource("ArrayMesh_0fv7b")
-skeleton = NodePath("")
 surface_material_override/0 = SubResource("StandardMaterial3D_obvqe")
 
 [node name="PipeWay_Water" type="MeshInstance3D" parent="mesh/PipeWay00" unique_id=1130942838]
 transform = Transform3D(1.15, 0, -1.4210858e-14, 0, 1, 0, 1.6342486e-14, 0, 1, 0.008293867, -0.38009644, 0.1856041)
 mesh = SubResource("ArrayMesh_enl6q")
-skeleton = NodePath("")
 surface_material_override/0 = ExtResource("8_7xjuy")
 
 [node name="PipeWay01" type="MeshInstance3D" parent="mesh" unique_id=568702543]
 transform = Transform3D(-1, 2.5024349e-08, -9.807465e-08, -4.3711385e-08, 0.8660254, 0.37500006, 1.2575902e-07, 0.50000006, -0.649519, 0, -2.2427824, 23.3674)
 mesh = SubResource("ArrayMesh_n3h2a")
-skeleton = NodePath("")
 surface_material_override/0 = SubResource("StandardMaterial3D_08xri")
 
 [node name="Pipecap" type="MeshInstance3D" parent="mesh/PipeWay01" unique_id=428849526]
 transform = Transform3D(1, 2.5024349e-08, -4.3343448e-08, -2.5024342e-08, 1.0000001, -5.9604645e-08, 5.7791247e-08, 5.9604645e-08, 1.3333334, -3.4480536e-08, 0.04257202, 2.8002682)
 mesh = SubResource("ArrayMesh_0fv7b")
-skeleton = NodePath("")
 surface_material_override/0 = SubResource("StandardMaterial3D_lceho")
 
 [node name="Pipeshadow" type="MeshInstance3D" parent="mesh/PipeWay01" unique_id=410982837]
 transform = Transform3D(1, 0, -7.1054274e-15, 2.1316282e-14, 1, -5.9604645e-08, 0, 5.9604645e-08, 0.9999999, 0, 0, 2.02)
 mesh = SubResource("ArrayMesh_0fv7b")
-skeleton = NodePath("")
 surface_material_override/0 = SubResource("StandardMaterial3D_obvqe")
 
 [node name="PipeWay02" type="MeshInstance3D" parent="mesh" unique_id=529296014]
 transform = Transform3D(4.5298744e-08, 0, -0.6, 0, 0.6, 0, 0.6, 0, 4.5298744e-08, 17.80073, -0.729138, 8.46563)
 mesh = SubResource("ArrayMesh_tniq7")
-skeleton = NodePath("")
 surface_material_override/0 = SubResource("StandardMaterial3D_08xri")
 
 [node name="Pipecap" type="MeshInstance3D" parent="mesh/PipeWay02" unique_id=1475085623]
 transform = Transform3D(0.9999998, 0, 0, 0, 0.9999998, 0, 0, 0, 0.9999998, 0, 0, 2.734869)
 mesh = SubResource("ArrayMesh_0fv7b")
-skeleton = NodePath("")
 surface_material_override/0 = SubResource("StandardMaterial3D_acjuq")
 
 [node name="Pipeshadow" type="MeshInstance3D" parent="mesh/PipeWay02" unique_id=1044674874]
 transform = Transform3D(0.99999976, 0, -7.1054274e-15, 0, 0.99999976, 0, 7.1054274e-15, 0, 0.99999976, 0, 0, 2.2)
 mesh = SubResource("ArrayMesh_0fv7b")
-skeleton = NodePath("")
 surface_material_override/0 = SubResource("StandardMaterial3D_obvqe")
 
 [node name="PipeWay_Water" type="MeshInstance3D" parent="mesh/PipeWay02" unique_id=371442402]
 transform = Transform3D(1.15, 0, -1.4210858e-14, 0, 1, 0, 1.6342486e-14, 0, 1, 0.05932331, -0.5867907, 0.11057854)
 mesh = SubResource("ArrayMesh_obvqe")
-skeleton = NodePath("")
 surface_material_override/0 = ExtResource("8_7xjuy")
 
 [node name="PipeWay03" type="MeshInstance3D" parent="mesh" unique_id=15186352]
 transform = Transform3D(4.5298744e-08, 0, -0.6, 0, 0.6, 0, 0.6, 0, 4.5298744e-08, 17.80073, -0.729138, -8.53437)
 mesh = SubResource("ArrayMesh_te30j")
-skeleton = NodePath("")
 surface_material_override/0 = SubResource("StandardMaterial3D_08xri")
 
 [node name="Pipeshadow" type="MeshInstance3D" parent="mesh/PipeWay03" unique_id=440536062]
 transform = Transform3D(0.9999998, 0, 0, 0, 0.9999998, 0, 0, 0, 0.9999998, 0, 0, 2.2)
 mesh = SubResource("ArrayMesh_0fv7b")
-skeleton = NodePath("")
 surface_material_override/0 = SubResource("StandardMaterial3D_obvqe")
 
 [node name="Pipecap" type="MeshInstance3D" parent="mesh/PipeWay03" unique_id=1773250040]
 transform = Transform3D(0.9999998, 0, 0, 0, 0.9999998, 0, 0, 0, 0.9999998, 0, 0, 2.734869)
 mesh = SubResource("ArrayMesh_0fv7b")
-skeleton = NodePath("")
 surface_material_override/0 = SubResource("StandardMaterial3D_acjuq")
 
 [node name="PipeWay_Water" type="MeshInstance3D" parent="mesh/PipeWay03" unique_id=1459412365]
 transform = Transform3D(1.15, 0, -1.4210858e-14, 0, 1, 0, 1.6342486e-14, 0, 1, 0.05932331, -0.5867907, 0.11057854)
 mesh = SubResource("ArrayMesh_yi8yo")
-skeleton = NodePath("")
 surface_material_override/0 = ExtResource("8_7xjuy")
 
 [node name="PipeWay04" type="MeshInstance3D" parent="mesh" unique_id=1119625260]
 transform = Transform3D(7.1549238e-09, 0, 0.59999996, 0, 0.59999996, 0, -0.59999996, 0, 7.1549238e-09, -17.897316, -0.729138, -8.53437)
 mesh = SubResource("ArrayMesh_1nwmw")
-skeleton = NodePath("")
 surface_material_override/0 = SubResource("StandardMaterial3D_08xri")
 
 [node name="Pipecap" type="MeshInstance3D" parent="mesh/PipeWay04" unique_id=134658189]
 transform = Transform3D(0.9999998, 0, 0, 0, 0.9999998, 0, 0, 0, 0.9999998, 0, 0, 2.734869)
 mesh = SubResource("ArrayMesh_0fv7b")
-skeleton = NodePath("")
 surface_material_override/0 = SubResource("StandardMaterial3D_acjuq")
 
 [node name="Pipeshadow" type="MeshInstance3D" parent="mesh/PipeWay04" unique_id=1018953966]
 transform = Transform3D(0.99999976, 0, -7.1054274e-15, 0, 0.99999976, 0, 7.1054274e-15, 0, 0.99999976, 0, 0, 2.2)
 mesh = SubResource("ArrayMesh_0fv7b")
-skeleton = NodePath("")
 surface_material_override/0 = SubResource("StandardMaterial3D_obvqe")
 
 [node name="PipeWay_Water" type="MeshInstance3D" parent="mesh/PipeWay04" unique_id=1984869051]
 transform = Transform3D(1.15, 0, -1.4210858e-14, 0, 1, 0, 1.6342486e-14, 0, 1, 0.05932331, -0.5867907, 0.11057854)
 mesh = SubResource("ArrayMesh_6hstm")
-skeleton = NodePath("")
 surface_material_override/0 = ExtResource("8_7xjuy")
 
 [node name="PipeWay05" type="MeshInstance3D" parent="mesh" unique_id=522451627]
 transform = Transform3D(7.1549238e-09, 0, 0.59999996, 0, 0.59999996, 0, -0.59999996, 0, 7.1549238e-09, -17.897316, -0.729138, 8.46563)
 mesh = SubResource("ArrayMesh_q0neu")
-skeleton = NodePath("")
 surface_material_override/0 = SubResource("StandardMaterial3D_08xri")
 
 [node name="Pipecap" type="MeshInstance3D" parent="mesh/PipeWay05" unique_id=425954293]
 transform = Transform3D(0.9999998, 0, 0, 0, 0.9999998, 0, 0, 0, 0.9999998, 0, 0, 2.734869)
 mesh = SubResource("ArrayMesh_0fv7b")
-skeleton = NodePath("")
 surface_material_override/0 = SubResource("StandardMaterial3D_acjuq")
 
 [node name="Pipeshadow" type="MeshInstance3D" parent="mesh/PipeWay05" unique_id=1894648914]
 transform = Transform3D(0.99999976, 0, -7.1054274e-15, 0, 0.99999976, 0, 7.1054274e-15, 0, 0.99999976, 0, 0, 2.2)
 mesh = SubResource("ArrayMesh_0fv7b")
-skeleton = NodePath("")
 surface_material_override/0 = SubResource("StandardMaterial3D_obvqe")
 
 [node name="PipeWay_Water" type="MeshInstance3D" parent="mesh/PipeWay05" unique_id=2107556940]
 transform = Transform3D(1.15, 0, -1.4210858e-14, 0, 1, 0, 1.6342486e-14, 0, 1, 0.05932331, -0.5867907, 0.11057854)
 mesh = SubResource("ArrayMesh_lceho")
-skeleton = NodePath("")
 surface_material_override/0 = ExtResource("8_7xjuy")
 
 [node name="SewerHallA" type="MeshInstance3D" parent="mesh" unique_id=484247883]
 mesh = SubResource("ArrayMesh_vew2p")
-skeleton = NodePath("")
 
 [node name="SewerHallAWater" type="MeshInstance3D" parent="mesh" unique_id=173626067]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -1.5, 0)
 layers = 2
 mesh = SubResource("ArrayMesh_75bt8")
-skeleton = NodePath("")
 surface_material_override/0 = ExtResource("8_7xjuy")

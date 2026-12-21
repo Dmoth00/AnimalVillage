@@ -54,9 +54,6 @@ albedo_color = Color(0, 0, 0, 1)
 albedo_texture = ExtResource("2_22ige")
 billboard_mode = 3
 billboard_keep_scale = true
-particles_anim_h_frames = 1
-particles_anim_v_frames = 1
-particles_anim_loop = false
 
 [sub_resource type="QuadMesh" id="QuadMesh_enl6q"]
 material = SubResource("StandardMaterial3D_rwe0r")
@@ -140,4 +137,3 @@ skeleton = NodePath("chain")
 [node name="chain" type="MeshInstance3D" parent="lampshade" unique_id=1872561027]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.12878454, 0)
 mesh = SubResource("ArrayMesh_34qpu")
-skeleton = NodePath("")
