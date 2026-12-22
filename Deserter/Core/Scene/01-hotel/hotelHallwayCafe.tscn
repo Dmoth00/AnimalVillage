@@ -27,11 +27,11 @@
 [ext_resource type="Texture2D" uid="uid://ba7vdqj4xscaf" path="res://Assets/Mesh/Props/pillowTex.png" id="19_lukjt"]
 [ext_resource type="PackedScene" uid="uid://cifoa1413chdy" path="res://Core/Actors/NPC/Enviroment/examine_NPC.tscn" id="20_3t6ww"]
 [ext_resource type="Script" uid="uid://dij84ulvpfks4" path="res://Core/Actors/NPC/Enviroment/act_text.gd" id="20_gtqjw"]
-[ext_resource type="Script" path="res://Core/Scene/01-hotel/scripts/mermaid_key.gd" id="21_7poq5"]
-[ext_resource type="Script" path="res://Core/Scene/01-hotel/spin.gd" id="23_dfip7"]
+[ext_resource type="Script" uid="uid://b5v0x53xjkr3y" path="res://Core/Scene/01-hotel/scripts/mermaid_key.gd" id="21_7poq5"]
+[ext_resource type="Script" uid="uid://nyakrht0s31q" path="res://Core/Scene/01-hotel/spin.gd" id="23_dfip7"]
 [ext_resource type="Texture2D" uid="uid://bu2p50452e62a" path="res://Assets/Textures/DoorTex00b.png" id="23_ednim"]
 [ext_resource type="Script" uid="uid://djpkidhlke2pa" path="res://Core/System/camera_trigger.gd" id="24_7poq5"]
-[ext_resource type="Script" path="res://Core/Scene/01-hotel/cages_anim.gd" id="24_7vvqi"]
+[ext_resource type="Script" uid="uid://duqip7vgpuqgb" path="res://Core/Scene/01-hotel/cages_anim.gd" id="24_7vvqi"]
 [ext_resource type="AudioStream" uid="uid://dcy0155yfhaxs" path="res://Assets/Sounds/SFX/snd_mechanism00.wav" id="24_ig1cf"]
 [ext_resource type="PackedScene" uid="uid://c507kkemfblh5" path="res://Core/Actors/PickUps/item_bullets3.tscn" id="25_dfip7"]
 [ext_resource type="PackedScene" uid="uid://b2i4darlyhoie" path="res://Core/Actors/NPC/Enviroment/normal_lever.tscn" id="27_ig1cf"]
@@ -381,14 +381,9 @@ _surfaces = [{
 blend_shape_mode = 0
 shadow_mesh = SubResource("ArrayMesh_16l1y")
 
-[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_viej1"]
-load_path = "res://.godot/imported/WoodEdge00.png-2d9922a4fc7499e63c3bcc99bea43cbf.s3tc.ctex"
-
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_il1c8"]
-resource_name = "MatWood"
-cull_mode = 2
-albedo_texture = SubResource("CompressedTexture2D_viej1")
-uv1_scale = Vector3(6, 1, 1)
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_ye1mp"]
+albedo_texture = ExtResource("11_l2h48")
+metallic_specular = 0.0
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_gk5u5"]
 resource_name = "Material.002"
@@ -970,7 +965,6 @@ environment = ExtResource("1_cmump")
 [node name="BGM" type="AudioStreamPlayer" parent="." unique_id=320880422]
 stream = ExtResource("2_a3twh")
 volume_db = -7.0
-pitch_scale = 0.9
 autoplay = true
 
 [node name="col" type="StaticBody3D" parent="." unique_id=286516931]
@@ -1048,7 +1042,7 @@ mesh = SubResource("ArrayMesh_l1lh3")
 [node name="bar_bar" type="MeshInstance3D" parent="mesh" unique_id=1216390174]
 transform = Transform3D(4.5, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -2)
 mesh = SubResource("ArrayMesh_6kjj4")
-surface_material_override/0 = SubResource("StandardMaterial3D_il1c8")
+surface_material_override/0 = SubResource("StandardMaterial3D_ye1mp")
 
 [node name="shelfMesh00" type="MeshInstance3D" parent="mesh" unique_id=1576262499]
 transform = Transform3D(0.75, 0, 0, 0, 0.75, 0, 0, 0, 0.75, -2.397976, 0, -17.573456)

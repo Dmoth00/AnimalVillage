@@ -432,7 +432,6 @@ environment = ExtResource("8_kkars")
 [node name="BGM" type="AudioStreamPlayer" parent="." unique_id=95473572]
 stream = ExtResource("2_c7sbl")
 volume_db = -8.0
-pitch_scale = 0.8
 autoplay = true
 
 [node name="exits" type="Node3D" parent="." unique_id=778637747]

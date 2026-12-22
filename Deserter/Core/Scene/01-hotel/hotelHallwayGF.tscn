@@ -1535,7 +1535,6 @@ environment = ExtResource("1_htfkv")
 [node name="BGM" type="AudioStreamPlayer" parent="." unique_id=320880422]
 stream = ExtResource("2_qlbef")
 volume_db = -7.0
-pitch_scale = 0.9
 autoplay = true
 
 [node name="exits" type="Node3D" parent="." unique_id=1967809955]

@@ -56,14 +56,9 @@ _surfaces = [{
 blend_shape_mode = 0
 shadow_mesh = SubResource("ArrayMesh_rqiga")
 
-[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_ig1cf"]
-load_path = "res://.godot/imported/WoodEdge00.png-2d9922a4fc7499e63c3bcc99bea43cbf.s3tc.ctex"
-
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_pp1ld"]
-resource_name = "MatWood"
-cull_mode = 2
-albedo_texture = SubResource("CompressedTexture2D_ig1cf")
-uv1_scale = Vector3(6, 1, 1)
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_tbcjv"]
+albedo_texture = ExtResource("7_l024o")
+metallic_specular = 0.0
 
 [sub_resource type="Theme" id="Theme_qhi8p"]
 default_font = ExtResource("6_g4052")
@@ -92,7 +87,7 @@ shape = SubResource("CapsuleShape3D_8yc4w")
 [node name="mesh" parent="Butcher" unique_id=1393192592 instance=ExtResource("3_f7xrb")]
 transform = Transform3D(-1.0000001, 0, 0, 0, 1, 0, 0, 0, -1.0000001, 0, 0, 0)
 
-[node name="Skeleton3D" parent="Butcher/mesh/ButcherArm" parent_id_path=PackedInt32Array(1393192592, 1178157591) index="0" unique_id=1329427623]
+[node name="Skeleton3D" parent="Butcher/mesh/ButcherArm" parent_id_path=PackedInt32Array(1393192592, 498239402) index="0" unique_id=893729608]
 bones/2/rotation = Quaternion(-0.39906567, 0.0012200912, -0.0029729242, 0.91691667)
 bones/3/rotation = Quaternion(-0.55837613, 0.03747292, 0.060548477, 0.8265264)
 bones/4/rotation = Quaternion(0.44346204, -0.050650872, -0.057328522, 0.89302254)
@@ -138,13 +133,13 @@ bones/42/rotation = Quaternion(0.010279181, -0.23113947, -0.0024421958, 0.972863
 bones/43/position = Vector3(-0.103317976, -0.0024334989, -0.20515873)
 bones/44/position = Vector3(-0.025494626, 0.5659031, -0.05062472)
 
-[node name="skullMesh" parent="Butcher/mesh/ButcherArm/Skeleton3D/head" parent_id_path=PackedInt32Array(1393192592, 1378185196) index="0" unique_id=1636443427]
+[node name="skullMesh" parent="Butcher/mesh/ButcherArm/Skeleton3D/head" parent_id_path=PackedInt32Array(1393192592, 394032828) index="0" unique_id=1948257431]
 transform = Transform3D(1, 1.4495963e-14, -1.20257155e-14, 1.20257155e-14, 0, 1, 1.4495963e-14, -1, 0, 0, 0.2, -0.15)
 
-[node name="hammerMesh" parent="Butcher/mesh/ButcherArm/Skeleton3D/hand_r" parent_id_path=PackedInt32Array(1393192592, 1586153815) index="0" unique_id=1404016355]
+[node name="hammerMesh" parent="Butcher/mesh/ButcherArm/Skeleton3D/hand_r" parent_id_path=PackedInt32Array(1393192592, 1822511446) index="0" unique_id=9455407]
 visible = false
 
-[node name="ScissorMesh" parent="Butcher/mesh/ButcherArm/Skeleton3D/hand_l" parent_id_path=PackedInt32Array(1393192592, 754363604) index="1" unique_id=1675234112]
+[node name="ScissorMesh" parent="Butcher/mesh/ButcherArm/Skeleton3D/hand_l" parent_id_path=PackedInt32Array(1393192592, 1859369206) index="1" unique_id=666881499]
 visible = false
 
 [node name="lookAt" type="LookAtModifier3D" parent="Butcher/mesh/ButcherArm/Skeleton3D" index="4" unique_id=189174715]
@@ -165,7 +160,7 @@ secondary_limit_angle = 6.2831855
 secondary_damp_threshold = 1.0
 script = ExtResource("6_nso8p")
 
-[node name="AnimationPlayer" parent="Butcher/mesh" index="1" unique_id=2088290574]
+[node name="AnimationPlayer" parent="Butcher/mesh" index="1" unique_id=1926821343]
 autoplay = &"ButcherStand"
 
 [node name="eyesArea" type="Area3D" parent="Butcher" unique_id=1546438325]
@@ -189,7 +184,7 @@ shape = SubResource("BoxShape3D_gly2f")
 [node name="bar_bar" type="MeshInstance3D" parent="." unique_id=427882133]
 transform = Transform3D(4.5, 0, 0, 0, 1, 0, 0, 0, 1, -0.26817223, 0, 1.7614238)
 mesh = SubResource("ArrayMesh_1arbd")
-surface_material_override/0 = SubResource("StandardMaterial3D_pp1ld")
+surface_material_override/0 = SubResource("StandardMaterial3D_tbcjv")
 
 [node name="Light" type="SpotLight3D" parent="." unique_id=45048178]
 transform = Transform3D(0.49999997, -0.86602545, -3.7855177e-08, 0, -4.3711392e-08, 1, -0.86602545, -0.49999997, -2.1855692e-08, -0.4664201, 6.6698885, 0.66751283)

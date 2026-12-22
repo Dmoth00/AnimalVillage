@@ -448,7 +448,6 @@ environment = SubResource("Environment_ltj15")
 [node name="BGM" type="AudioStreamPlayer" parent="." unique_id=1615781393]
 stream = ExtResource("1_3fqif")
 volume_db = -10.0
-pitch_scale = 0.5
 autoplay = true
 
 [node name="meshes" type="Node" parent="." unique_id=1625281426]

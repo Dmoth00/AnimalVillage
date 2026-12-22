@@ -207,7 +207,6 @@ environment = ExtResource("1_w14tr")
 [node name="BGM" type="AudioStreamPlayer" parent="." unique_id=2057367433]
 stream = ExtResource("2_oktes")
 volume_db = -8.0
-pitch_scale = 0.8
 autoplay = true
 
 [node name="exits" type="Node" parent="." unique_id=1968838726]

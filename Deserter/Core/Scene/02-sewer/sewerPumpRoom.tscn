@@ -15,7 +15,9 @@
 [ext_resource type="Texture2D" uid="uid://2vmsvgnkrp8t" path="res://Assets/Textures/metalTex00.png" id="17_gh4p8"]
 [ext_resource type="Texture2D" uid="uid://uetpx38445r0" path="res://Assets/Mesh/Props/doorMetalTex00.png" id="17_pl2gw"]
 [ext_resource type="Texture2D" uid="uid://btvsahntgosh0" path="res://Assets/Mesh/Props/leverTex00.png" id="17_vx3df"]
+[ext_resource type="Texture2D" uid="uid://ctdik112r7syv" path="res://Assets/Textures/BrickTex02.png" id="17_yh1fw"]
 [ext_resource type="Texture2D" uid="uid://beo7ojtw26a6v" path="res://Assets/Mesh/Props/signsTex01.png" id="18_1xo8v"]
+[ext_resource type="Texture2D" uid="uid://cy5mypi5y7p8u" path="res://Assets/Textures/bricksNmap01.png" id="18_ksice"]
 [ext_resource type="Shader" uid="uid://c3pateri0aocu" path="res://Assets/Shaders/waterNeo.gdshader" id="18_sokfi"]
 [ext_resource type="Texture2D" uid="uid://vrgompeg0dtq" path="res://Assets/Textures/ChainlinkTex01.png" id="18_v7uaw"]
 [ext_resource type="Texture2D" uid="uid://b0tsbgwhdfc2r" path="res://Assets/Sprites/SmokeTex00.png" id="18_w1rpm"]
@@ -658,18 +660,11 @@ alpha_antialiasing_mode = 0
 cull_mode = 2
 albedo_texture = ExtResource("17_pl2gw")
 
-[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_dindt"]
-load_path = "res://.godot/imported/BrickTex02.png-a71694033f1d0f24fa95fdf23b6f5bf7.s3tc.ctex"
-
-[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_pxp0t"]
-load_path = "res://.godot/imported/bricksNmap01.png-0b43c5943ec8f12edc9268a39c9286e1.s3tc.ctex"
-
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_vx3df"]
-resource_name = "Material"
-cull_mode = 2
-albedo_texture = SubResource("CompressedTexture2D_dindt")
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_g53kw"]
+albedo_texture = ExtResource("17_yh1fw")
+metallic_specular = 0.0
 normal_enabled = true
-normal_texture = SubResource("CompressedTexture2D_pxp0t")
+normal_texture = ExtResource("18_ksice")
 uv1_scale = Vector3(6, 2, 1)
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_tum4l"]
@@ -1385,12 +1380,17 @@ surface_material_override/0 = SubResource("StandardMaterial3D_5p4vm")
 [node name="wall00" type="MeshInstance3D" parent="mesh" unique_id=1057209748]
 transform = Transform3D(-3.496911e-07, 0, -8, 0, 1.5, 0, 8, 0, -3.496911e-07, -7.1933527, 3.4514456, 0)
 mesh = ExtResource("20_lwudr")
-surface_material_override/0 = SubResource("StandardMaterial3D_vx3df")
+surface_material_override/0 = SubResource("StandardMaterial3D_g53kw")
 
 [node name="wall01" type="MeshInstance3D" parent="mesh" unique_id=544945465]
 transform = Transform3D(-3.496911e-07, 0, -8, 0, 1.5, 0, 8, 0, -3.496911e-07, 7.1798916, 3.451, 0)
 mesh = ExtResource("20_lwudr")
-surface_material_override/0 = SubResource("StandardMaterial3D_vx3df")
+surface_material_override/0 = SubResource("StandardMaterial3D_g53kw")
+
+[node name="wall02" type="MeshInstance3D" parent="mesh" unique_id=132197844]
+transform = Transform3D(8, 0, 0, 0, 1.5, 0, 0, 0, 8, 0, 3.3889406, -8)
+mesh = ExtResource("20_lwudr")
+surface_material_override/0 = SubResource("StandardMaterial3D_g53kw")
 
 [node name="plate" type="MeshInstance3D" parent="mesh" unique_id=809789759]
 transform = Transform3D(1.5, 0, 0, 0, 0.9396926, 0.34202015, 0, -0.34202015, 0.9396926, 0, -0.8968303, -2.617094)

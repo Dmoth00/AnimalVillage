@@ -966,13 +966,11 @@ _surfaces = [{
 blend_shape_mode = 0
 shadow_mesh = SubResource("ArrayMesh_5bfay")
 
-[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_xs0df"]
-load_path = "res://.godot/imported/metalTex02.png-5231a1622ef5c28733e51059bfe58fe2.s3tc.ctex"
-
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_3yolu"]
-resource_name = "rod"
-albedo_texture = SubResource("CompressedTexture2D_xs0df")
-roughness = 0.5
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_qvq6e"]
+albedo_texture = ExtResource("26_uy87a")
+albedo_texture_force_srgb = true
+metallic_specular = 0.0
+uv1_scale = Vector3(1, 4, 1)
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_c306e"]
 resource_name = "SoftMat"
@@ -1251,7 +1249,7 @@ surface_material_override/0 = SubResource("StandardMaterial3D_e4rr6")
 [node name="curtain_rod2" type="MeshInstance3D" parent="mesh/window" unique_id=1116172737]
 transform = Transform3D(-0.83333325, 7.36416e-08, -2.8659981e-08, -9.140552e-08, -0.34785318, -0.229367, -1.2893003e-07, -0.229367, 0.34785318, -0.23717213, 0.02327776, 0.60720825)
 mesh = SubResource("ArrayMesh_3u5nt")
-surface_material_override/0 = SubResource("StandardMaterial3D_3yolu")
+surface_material_override/0 = SubResource("StandardMaterial3D_qvq6e")
 
 [node name="teddyMesh" type="MeshInstance3D" parent="mesh" unique_id=1280868589]
 transform = Transform3D(0.70710677, 0, 0.70710677, 0, 1, 0, -0.70710677, 0, 0.70710677, -1.4949193, 0.94917107, -1.0094504)

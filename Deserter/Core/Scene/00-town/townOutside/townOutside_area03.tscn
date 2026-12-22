@@ -1255,13 +1255,8 @@ metallic_specular = 0.0
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_18d71"]
 albedo_texture = ExtResource("33_ecq4e")
 
-[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_pty6j"]
-load_path = "res://.godot/imported/BuildingTex00.png-be68015aeb67a180cc54632c06404b4e.s3tc.ctex"
-
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_ojblv"]
-resource_name = "buildingMat"
-cull_mode = 2
-albedo_texture = SubResource("CompressedTexture2D_pty6j")
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_js387"]
+albedo_texture = ExtResource("31_t3l5j")
 metallic_specular = 0.0
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_wsgkt"]
@@ -2191,7 +2186,7 @@ surface_material_override/3 = SubResource("StandardMaterial3D_18d71")
 surface_material_override/4 = SubResource("StandardMaterial3D_7faw1")
 surface_material_override/6 = SubResource("StandardMaterial3D_4yych")
 surface_material_override/8 = SubResource("StandardMaterial3D_7toy8")
-surface_material_override/9 = SubResource("StandardMaterial3D_ojblv")
+surface_material_override/9 = SubResource("StandardMaterial3D_js387")
 surface_material_override/10 = SubResource("StandardMaterial3D_wsgkt")
 surface_material_override/11 = SubResource("StandardMaterial3D_322hk")
 
