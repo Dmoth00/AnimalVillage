@@ -404,22 +404,6 @@ point_count = 2
 [sub_resource type="CurveTexture" id="CurveTexture_vgoir"]
 curve = SubResource("Curve_sgvys")
 
-[sub_resource type="Curve" id="Curve_fjqpy"]
-_limits = [0.0, 7.5, 0.0, 1.0]
-_data = [Vector2(0, 0), 0.0, 15.7205, 0, 0, Vector2(1, 7.5), 0.155599, 0.0, 0, 0]
-point_count = 2
-
-[sub_resource type="CurveTexture" id="CurveTexture_vsflr"]
-curve = SubResource("Curve_fjqpy")
-
-[sub_resource type="Curve" id="Curve_wvv0n"]
-_limits = [-360.0, 360.0, 0.0, 1.0]
-_data = [Vector2(0, -360), 0.0, 1008.0, 0, 0, Vector2(0.484018, 3.95605), 0.0, 0.0, 0, 0, Vector2(1, 11.8682), 0.0, 0.0, 0, 0]
-point_count = 3
-
-[sub_resource type="CurveTexture" id="CurveTexture_cnblu"]
-curve = SubResource("Curve_wvv0n")
-
 [sub_resource type="Gradient" id="Gradient_dexcp"]
 offsets = PackedFloat32Array(0, 0.701571)
 colors = PackedColorArray(1, 1, 1, 1, 0.081, 0.0936667, 0.1, 1)
@@ -434,14 +418,10 @@ curve = SubResource("Curve_x5m2u")
 emission_shape_scale = Vector3(0, 0, 0)
 angle_min = -90.0
 angle_max = 90.0
-angle_curve = SubResource("CurveTexture_vsflr")
 direction = Vector3(0, 0, -1)
 spread = 10.0
 initial_velocity_min = 1.5
 initial_velocity_max = 1.5
-angular_velocity_min = -1.00002
-angular_velocity_max = 0.999984
-angular_velocity_curve = SubResource("CurveTexture_cnblu")
 gravity = Vector3(0, 3, 0)
 damping_min = 4.0
 damping_max = 4.0
@@ -456,7 +436,6 @@ transparency = 2
 alpha_scissor_threshold = 0.35
 alpha_antialiasing_mode = 0
 blend_mode = 1
-shading_mode = 2
 diffuse_mode = 3
 specular_mode = 2
 disable_ambient_light = true

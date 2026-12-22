@@ -13,7 +13,7 @@ curve = SubResource("Curve_4ekoc")
 
 [sub_resource type="Curve" id="Curve_o154d"]
 _limits = [0.01, 4.0, 0.0, 1.0]
-_data = [Vector2(0, 0.0976925), 0.142535, 25.6061, 0, 0, Vector2(0.0593607, 3.25462), 7.68185, 7.68185, 0, 0, Vector2(0.995434, 0.0538464), -0.129761, 0.0, 0, 0]
+_data = [Vector2(0, 1.0508695), 0.142535, 25.6061, 0, 0, Vector2(0.0593607, 3.25462), 7.5122776, 7.5122776, 0, 0, Vector2(0.995434, 0.0538464), -0.129761, 0.0, 0, 0]
 point_count = 3
 
 [sub_resource type="CurveTexture" id="CurveTexture_78brg"]
@@ -60,7 +60,6 @@ gi_mode = 0
 emitting = false
 lifetime = 2.0
 one_shot = true
-preprocess = 0.08
 explosiveness = 1.0
 process_material = SubResource("ParticleProcessMaterial_lsfph")
 draw_pass_1 = SubResource("QuadMesh_1g3k0")
